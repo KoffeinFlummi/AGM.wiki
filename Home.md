@@ -1,7 +1,7 @@
-# Features
+## Features
 **done** _WIP_ planned
 
-## Medical & Fatigue
+### Medical & Fatigue
 * **pain effect**
 * _unconsciousness_
 * **more detailed damage model (hands, upper leg, forearm ...)**
@@ -15,7 +15,7 @@
 * better fatigue system
 * jumping
 
-## Logistics
+### Logistics
 * bolt cutters
 * vehicle magazine management
 * more detailed repair system
@@ -23,18 +23,18 @@
 * towing
 * cargo system
 
-## Map Tools
+### Map Tools
 * bigger coordinates
 * bigger compass
 * deactivate "jump to current position"
 * measurement tools
 
-## MP Synchronization
+### MP Synchronization
 * **wind**
 * **weather**
 * **time**
 
-## Aircraft
+### Aircraft
 * **everyone can eject**
 * fast roping
 * **manual switching of flare modes**
@@ -42,7 +42,7 @@
 * _realistic names_
 * rotor injuries
 
-## Ground Vehicles
+### Ground Vehicles
 * reactive armor
 * better destruction (no explosions due to small arms fire etc.)
 * realistic damage system (no deaths by tree)
@@ -52,21 +52,21 @@
 * _realistic names_
 * _softkill system_
 
-## Rockets/Missiles
+### Rockets/Missiles
 * _backblast_
 * _disposable weapons_
 * make AI launchers actually unguided
 * NLAW modes
 * various missile modes (Hellfire, Fire-&-Forget-Plus)
 
-## Interaction
+### Interaction
 * _show names_
 * send civilians away
 * take captives
 * search captives
 * dog tags
 
-## Weapons
+### Weapons
 * **realistic names**
 * **realistic stats**
 * **wind & humidity affect ballistics**
@@ -78,7 +78,7 @@
 * make magazine count unclear
 * 2D - optics
 
-## Misc
+### Misc
 * **IR-Strobes**
 * faster door opening
 * shrapnel
