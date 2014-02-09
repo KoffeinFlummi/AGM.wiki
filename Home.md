@@ -59,7 +59,7 @@ blablablablablaba
 * _softkill system_
 
 ### Rockets/Missiles
-* _backblast_
+* **backblast**
 * _disposable weapons_
 * make AI launchers actually unguided
 * NLAW modes
