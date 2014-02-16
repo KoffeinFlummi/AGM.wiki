@@ -18,8 +18,8 @@ blablablablablaba
 * _CPR_
 * blood transfusions (?)
 * _drag & carry people_
-* better fatigue system
-* jumping
+* _better fatigue system_
+* **jumping**
 
 ### Logistics
 * bolt cutters
@@ -45,7 +45,7 @@ blablablablablaba
 * fast roping
 * **manual switching of flare modes**
 * **radar warning receiver**
-* _realistic names_
+* **realistic names**
 * rotor injuries
 
 ### Ground Vehicles
@@ -55,7 +55,7 @@ blablablablablaba
 * realistic armament and ammo count
 * always select ammo types over action menu
 * _fire control system_
-* _realistic names_
+* **realistic names**
 * _softkill system_
 
 ### Rockets/Missiles
@@ -67,7 +67,7 @@ blablablablablaba
 
 ### Interaction
 * _show names_
-* send civilians away
+* **send civilians away**
 * take captives
 * search captives
 * dog tags
@@ -80,7 +80,7 @@ blablablablablaba
 * _weapon jamming_
 * _overheat_
 * barrel changes
-* weapon resting
+* _weapon resting_
 * make magazine count unclear
 * 2D - optics
 
