@@ -34,7 +34,6 @@ blablablablablaba
 * **bigger compass on map**
 * **deactivate "jump to current position"**
 * **faster zooming of compass on map**
-* measurement tools
 
 ### MP Synchronization
 * **wind**
