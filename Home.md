@@ -80,7 +80,7 @@ blablablablablaba
 * _weapon jamming_
 * _overheat_
 * barrel changes
-* _weapon resting_
+* **weapon resting**
 * make magazine count unclear
 * 2D - optics
 
