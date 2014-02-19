@@ -7,17 +7,17 @@ blablablablablaba
 ## Features
 **done** _WIP_ planned
 
-### Medical & Fatigue
+### Medical
 * **pain effect**
 * _unconsciousness_
 * **more detailed damage model (hands, upper leg, forearm ...)**
 * _bandages_
-* compresses
 * _epinephrine_
 * _morphine_
 * _CPR_
-* blood transfusions (?)
 * _drag & carry people_
+
+### Movement
 * _better fatigue system_
 * **jumping**
 
@@ -29,11 +29,11 @@ blablablablablaba
 * towing
 * cargo system
 
-### Map Tools
-* **bigger coordinates**
-* **bigger compass on map**
-* **deactivate "jump to current position"**
-* **faster zooming of compass on map**
+### Map Changes
+* **bigger coordinates & compass on map**  
+Compass bearings and grid coordinates are now actually readable. Compass scaling is also instant now, since some could find the bigger compass distracting.
+* **deactivate "jump to current position"**  
+This button worked even when showing the current position on the map was disabled in the difficulty settings.
 
 ### MP Synchronization
 * **wind**
@@ -41,11 +41,15 @@ blablablablablaba
 * **time**
 
 ### Aircraft
-* **everyone can eject**
+* **everyone can eject**  
+You can now eject from every seat in every vehicle.
 * fast roping
-* **manual switching of flare modes**
+* **manual switching of flare modes**  
+Just like in Arma 2, you can now switch between burst and single mode for flares, the latter one only firing 1 pair each.
 * **radar warning receiver**
-* **realistic names**
+You now get warnings when a missile is trying to lock onto your vehicle, and not just when the missile is already in flight.
+* **realistic names**  
+Wherever possible, aircraft now have their real-world names.
 * rotor injuries
 
 ### Ground Vehicles
@@ -56,10 +60,12 @@ blablablablablaba
 * always select ammo types over action menu
 * _fire control system_
 * **realistic names**
+Wherever possible, vehicles now have their real-world names. For some fictional vehicles, like the Sandstorm and the Cheetah, more fitting (in this case, Hebrew) names were chosen.
 * _softkill system_
 
 ### Rockets/Missiles
-* **backblast**
+* **backblast**  
+All launchers now create a backblast area, wounding units standing behind you. You will also be injured when firing launchers too close to a wall. The actual values are dependent on the weapon.
 * _disposable weapons_
 * make AI launchers actually unguided
 * NLAW modes
@@ -67,7 +73,8 @@ blablablablablaba
 
 ### Interaction
 * _show names_
-* **send civilians away**
+* **send civilians away**  
+You can now tell civilians to get away, or go prone.
 * take captives
 * search captives
 * dog tags
