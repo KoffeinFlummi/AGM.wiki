@@ -4,13 +4,75 @@ blablablablablaba
 ***
 
 
-## Features
-**done** _WIP_ planned
+## Features (finished)
 
 ### Medical
-* **pain effect**
+* **More Detailed Damage Model**  
+The damage a unit receives is now divided into head, torse, arms, forearms, shoulders, upper legs, legs and feet (left and right respectively).
+* **Pain Effect**  
+Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases over time.
+
+### Movement
+* **Jumping**  
+When running or sprinting, the standard vaulting animation is replaced with a jump.
+
+### Map Changes
+* **Bigger Coordinates & Compass**  
+Grid coordinates and compass bearings on the map are now actually readable. Compass scaling is also instant now, since some could find the bigger compass distracting.
+* **Deactivated "Jump to current position" - Button**  
+This button worked even when showing the current position on the map was disabled in the difficulty settings.
+
+### Aircraft
+* **Everyone Can Eject**  
+You can now eject from every seat in every vehicle.
+* **Flare Modes**  
+Just like in Arma 2, you can now switch between burst and single mode for flares, the latter one only firing 1 pair each.
+* **Better Radar Warnings**  
+You now get warnings when a missile is trying to lock onto your vehicle, and not just when the missile is already in flight.
+* **Realistic Names**  
+Wherever possible, aircraft now have their real-world names.
+
+### Ground Vehicles
+* **Realistic Names**  
+Wherever possible, vehicles now have their real-world names. For some fictional vehicles, like the Sandstorm and the Cheetah, more fitting (in this case, Hebrew) names were chosen.
+
+### Rockets/Missiles
+* **Backblast**  
+All launchers now create a backblast area, wounding units standing behind you. You will also be injured when firing launchers too close to a wall. The actual values are dependent on the weapon.
+
+### Interaction
+* **Send Civilians Away**  
+You can now tell civilians to get away, or go prone.
+
+### Weapons
+* **Realistic Names**  
+Whenever possible, weapons now have their real-world names. (taken from TMR)
+* **Realistic Stats**  
+Realistic fire rates and dispersions based on RL values (taken from TMR)
+* **Wind & Humidity Ballistics**  
+Wind and humidity now affect bullets in flight.
+* **Weapon Resting**  
+Rest your weapon (or deploy your bipod) on the ground, against walls etc.
+
+### Misc
+* **Attachable IR Strobes**  
+You can now attach IR strobes to your helmet and vehicles.
+* **Wind, Weather & Time Synchronization**  
+Time, wind and all weather-related values are now synchronized across server and clients.
+* **Wind Readout**  
+Check wind direction and strength whenever you open your compass.
+* **Adjustable NVG Contrast**  
+You can now adjust the contrast of your NVGs yourself.
+
+
+***
+
+
+## Features (WIP / planned)
+_WIP_ planned
+
+### Medical
 * _unconsciousness_
-* **more detailed damage model (hands, upper leg, forearm ...)**
 * _bandages_
 * _epinephrine_
 * _morphine_
@@ -19,7 +81,6 @@ blablablablablaba
 
 ### Movement
 * _better fatigue system_
-* **jumping**
 
 ### Logistics
 * bolt cutters
@@ -29,28 +90,8 @@ blablablablablaba
 * towing
 * cargo system
 
-### Map Changes
-* **bigger coordinates & compass on map**  
-Compass bearings and grid coordinates are now actually readable. Compass scaling is also instant now, since some could find the bigger compass distracting.
-* **deactivate "jump to current position"**  
-This button worked even when showing the current position on the map was disabled in the difficulty settings.
-
-### MP Synchronization
-* **wind**
-* **weather**
-* **time**
-
 ### Aircraft
-* **everyone can eject**  
-You can now eject from every seat in every vehicle.
 * fast roping
-* **manual switching of flare modes**  
-Just like in Arma 2, you can now switch between burst and single mode for flares, the latter one only firing 1 pair each.
-* **radar warning receiver**
-You now get warnings when a missile is trying to lock onto your vehicle, and not just when the missile is already in flight.
-* **realistic names**  
-Wherever possible, aircraft now have their real-world names.
-* rotor injuries
 
 ### Ground Vehicles
 * reactive armor
@@ -59,13 +100,9 @@ Wherever possible, aircraft now have their real-world names.
 * realistic armament and ammo count
 * always select ammo types over action menu
 * _fire control system_
-* **realistic names**
-Wherever possible, vehicles now have their real-world names. For some fictional vehicles, like the Sandstorm and the Cheetah, more fitting (in this case, Hebrew) names were chosen.
 * _softkill system_
 
 ### Rockets/Missiles
-* **backblast**  
-All launchers now create a backblast area, wounding units standing behind you. You will also be injured when firing launchers too close to a wall. The actual values are dependent on the weapon.
 * _disposable weapons_
 * make AI launchers actually unguided
 * NLAW modes
@@ -73,29 +110,19 @@ All launchers now create a backblast area, wounding units standing behind you. Y
 
 ### Interaction
 * _show names_
-* **send civilians away**  
-You can now tell civilians to get away, or go prone.
 * take captives
 * search captives
 * dog tags
 
 ### Weapons
-* **realistic names**
-* **realistic stats**
-* **wind & humidity affect ballistics**
-* **wind readout**
 * _weapon jamming_
 * _overheat_
 * barrel changes
-* **weapon resting**
 * make magazine count unclear
 * 2D - optics
 
 ### Misc
-* **IR-Strobes**
 * faster door opening
-* shrapnel
 * _hand signs_
-* _adjust NVG contrast_
 * tweak stance indicator
-* _better lasor range finding_
+* _better laser range finding_
