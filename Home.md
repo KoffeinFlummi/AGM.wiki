@@ -6,8 +6,9 @@ All the code is open-source, so everyone can contribute, or fork this repo and c
 You can already download the code and binarize it yourself if you want to try something out. We will offer binarized .pbos for download once we reach a level of features we feel is appropriate for a release.
 
 Below you can find lists with both the features that are already done, and those still WIP.
-[Features (finished)](#wiki-features-finished)
-[Features (WIP/planned)](#wiki-features-wip--planned)
+
+[Features (finished)](#wiki-features-finished)  
+[Features (WIP/planned)](#wiki-features-wip--planned)  
 
 ***
 
