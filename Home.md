@@ -1,3 +1,5 @@
+# BWA3 Realism
+
 The BWA3 Realism mod tries to achieve the maximum amount of realism in Arma 3, without sacrificing playability. The mod is also modular, so you can disable features that you don't want or are incompatible with other mods.
 All the code is open-source, so everyone can contribute, or fork this repo and customize it to their own needs.
 
