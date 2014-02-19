@@ -73,6 +73,8 @@ Time, wind and all weather-related values are now synchronized across server and
 Check wind direction and strength whenever you open your compass.
 * **Adjustable NVG Contrast**  
 You can now adjust the contrast of your NVGs yourself.
+* **Glasses**  
+Sunglasses etc. actually have an ingame effect now.
 
 
 ***
