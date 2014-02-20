@@ -25,6 +25,8 @@ Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases 
 ### Movement
 * **Jumping**  
 When running or sprinting, the standard vaulting animation is replaced with a jump.
+* **Better Slow Walking Animation**  
+The default animation with the left arm stupidly dangling around was replaced with one with the hand on the weapon.
 
 ### Map Changes
 * **Bigger Coordinates & Compass**  
