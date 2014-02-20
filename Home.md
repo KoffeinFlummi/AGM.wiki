@@ -18,65 +18,65 @@ Below you can find lists with both the features that are already done, and those
 
 ### Medical
 * **More Detailed Damage Model**  
-The damage a unit receives is now divided into head, torse, arms, forearms, shoulders, upper legs, legs and feet (left and right respectively).
+The damage a unit receives is now divided into head, torse, arms, forearms, shoulders, upper legs, legs and feet (left and right respectively).  
 * **Pain Effect**  
-Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases over time.
+Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases over time.  
 
 ### Movement
 * **Jumping**  
-When running or sprinting, the standard vaulting animation is replaced with a jump.
+When running or sprinting, the standard vaulting animation is replaced with a jump.  
 * **Better Slow Walking Animation**  
-The default animation with the left arm stupidly dangling around was replaced with one with the hand on the weapon.
+The default animation with the left arm stupidly dangling around was replaced with one with the hand on the weapon.  
 
 ### Map Changes
 * **Bigger Coordinates & Compass**  
-Grid coordinates and compass bearings on the map are now actually readable. Compass scaling is also instant now, since some could find the bigger compass distracting.
+Grid coordinates and compass bearings on the map are now actually readable. Compass scaling is also instant now, since some could find the bigger compass distracting.  
 * **Deactivated "Jump to current position" - Button**  
-This button worked even when showing the current position on the map was disabled in the difficulty settings.
+This button worked even when showing the current position on the map was disabled in the difficulty settings.  
 
 ### Aircraft
 * **Everyone Can Eject**  
-You can now eject from every seat in every vehicle.
+You can now eject from every seat in every vehicle.  
 * **Flare Modes**  
-Just like in Arma 2, you can now switch between burst and single mode for flares, the latter one only firing 1 pair each.
+Just like in Arma 2, you can now switch between burst and single mode for flares, the latter one only firing 1 pair each.  
 * **Better Radar Warnings**  
-You now get warnings when a missile is trying to lock onto your vehicle, and not just when the missile is already in flight.
+You now get warnings when a missile is trying to lock onto your vehicle, and not just when the missile is already in flight.  
 * **Realistic Names**  
-Wherever possible, aircraft now have their real-world names.
+Wherever possible, aircraft now have their real-world names.  
 
 ### Ground Vehicles
 * **Realistic Names**  
-Wherever possible, vehicles now have their real-world names. For some fictional vehicles, like the Sandstorm and the Cheetah, more fitting (in this case, Hebrew) names were chosen.
+Wherever possible, vehicles now have their real-world names. For some fictional vehicles, like the Sandstorm and the Cheetah, more fitting (in this case, Hebrew) names were chosen.  
 
 ### Rockets/Missiles
 * **Backblast**  
-All launchers now create a backblast area, wounding units standing behind you. You will also be injured when firing launchers too close to a wall. The actual values are dependent on the weapon.
+All launchers now create a backblast area, wounding units standing behind you. You will also be injured when firing launchers too close to a wall. The actual values are dependent on the weapon.  
 
 ### Interaction
 * **Send Civilians Away**  
-You can now tell civilians to get away, or go prone.
+You can now tell civilians to get away, or go prone.  
 
 ### Weapons
 * **Realistic Names**  
-Whenever possible, weapons now have their real-world names. (taken from TMR)
+Whenever possible, weapons now have their real-world names. (taken from TMR)  
 * **Realistic Stats**  
-Realistic fire rates and dispersions based on RL values (taken from TMR)
+Realistic fire rates and dispersions based on RL values (taken from TMR)  
 * **Wind & Humidity Ballistics**  
-Wind and humidity now affect bullets in flight.
+Wind and humidity now affect bullets in flight.  
 * **Weapon Resting**  
-Rest your weapon (or deploy your bipod) on the ground, against walls etc.
+Rest your weapon (or deploy your bipod) on the ground, against walls etc.  
 
 ### Misc
 * **Attachable IR Strobes**  
-You can now attach IR strobes to your helmet and vehicles.
+You can now attach IR strobes to your helmet and vehicles.  
 * **Wind, Weather & Time Synchronization**  
-Time, wind and all weather-related values are now synchronized across server and clients.
+Time, wind and all weather-related values are now synchronized across server and clients.  
 * **Wind Readout**  
-Check wind direction and strength whenever you open your compass.
+Check wind direction and strength whenever you open your compass.  
 * **Adjustable NVG Contrast**  
-You can now adjust the contrast of your NVGs yourself.
+You can now adjust the contrast of your NVGs yourself.  
 * **Glasses**  
-Sunglasses etc. actually have an ingame effect now.
+Sunglasses etc. actually have an ingame effect now.  
 
 
 ***
