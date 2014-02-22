@@ -53,6 +53,8 @@ Wherever possible, vehicles now have their real-world names. For some fictional 
 All launchers now create a backblast area, wounding units standing behind you. You will also be injured when firing launchers too close to a wall. The actual values are dependent on the weapon.  
 
 ### Interaction
+* **Show Names**  
+Show the names of the player you're looking at.  
 * **Send Civilians Away**  
 You can now tell civilians to get away, or go prone.  
 
@@ -123,7 +125,6 @@ _WIP_ planned
 * various missile modes (Hellfire, Fire-&-Forget-Plus)
 
 ### Interaction
-* _show names_
 * take captives
 * search captives
 * dog tags
