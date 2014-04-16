@@ -80,7 +80,7 @@ Rest your weapon (or deploy your bipod) on the ground, against walls etc.
 
 ### Misc
 * **Attachable IR Strobes**  
-You can now attach IR strobes to your helmet and vehicles.  
+You can now attach IR strobes to your helmet.  
 * **Wind Readout**  
 Check wind direction and strength whenever you open your compass.  
 * **Adjustable NVG Contrast**  
