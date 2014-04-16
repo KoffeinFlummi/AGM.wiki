@@ -61,7 +61,7 @@ All launchers now create a backblast area, wounding units standing behind you. Y
 ### Interaction
 * **Show Names**  
 Show the names of the player you're looking at.  
-* **Interaction Menu**
+* **Interaction Menu**  
 Use the new command rose style interaction menu to interact with others or yourself.
 * **Send Civilians Away**  
 You can now tell civilians to get away, or go prone.  
