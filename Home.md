@@ -21,7 +21,7 @@ Below you can find lists with both the features that are already done, and those
 The damage a unit receives is now divided into head, torse, left & right arm and left & right leg.  
 * **Pain Effect**  
 Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases over time and can be reduced with morphine. Too much morphine, however, will kill the patient.  
-* **Bloodloss*  
+* **Bloodloss**  
 A unit with untreated wounds lose blood until they are bandaged.  
 * **Unconsciousness**  
 When receiving alot of damage at once or losing too much blood, a unit falls unconscious. Unconscious unit can be "woken up" with epinephrine.  
