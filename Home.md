@@ -18,9 +18,15 @@ Below you can find lists with both the features that are already done, and those
 
 ### Medical
 * **More Detailed Damage Model**  
-The damage a unit receives is now divided into head, torse, arms, forearms, shoulders, upper legs, legs and feet (left and right respectively).  
+The damage a unit receives is now divided into head, torse, left & right arm and left & right leg.  
 * **Pain Effect**  
-Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases over time.  
+Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases over time and can be reduced with morphine. Too much morphine, however, will kill the patient.  
+* **Bloodloss*  
+A unit with untreated wounds lose blood until they are bandaged.  
+* **Unconsciousness**  
+When receiving alot of damage at once or losing too much blood, a unit falls unconscious. Unconscious unit can be "woken up" with epinephrine.  
+* **Patient Transport**  
+Unconscious units can be dragged and carried, and loaded into vehicles for transport.  
 
 ### Movement
 * **Jumping**  
@@ -55,8 +61,12 @@ All launchers now create a backblast area, wounding units standing behind you. Y
 ### Interaction
 * **Show Names**  
 Show the names of the player you're looking at.  
+* **Interaction Menu**
+Use the new command rose style interaction menu to interact with others or yourself.
 * **Send Civilians Away**  
 You can now tell civilians to get away, or go prone.  
+* **Gestures**  
+Use hand signals to communicate silently.  
 
 ### Weapons
 * **Realistic Names**  
@@ -64,15 +74,13 @@ Whenever possible, weapons now have their real-world names. (taken from TMR)
 * **Realistic Stats**  
 Realistic fire rates and dispersions based on RL values (taken from TMR)  
 * **Wind & Humidity Ballistics**  
-Wind and humidity now affect bullets in flight.  
+Wind and humidity now affect bullets in flight. AI are, to improve performance, exempt from this and instead have their aiming skill reduced based on the strength of the wind to imitate the effects.  
 * **Weapon Resting**  
 Rest your weapon (or deploy your bipod) on the ground, against walls etc.  
 
 ### Misc
 * **Attachable IR Strobes**  
 You can now attach IR strobes to your helmet and vehicles.  
-* **Wind, Weather & Time Synchronization**  
-Time, wind and all weather-related values are now synchronized across server and clients.  
 * **Wind Readout**  
 Check wind direction and strength whenever you open your compass.  
 * **Adjustable NVG Contrast**  
@@ -86,14 +94,6 @@ Sunglasses etc. actually have an ingame effect now.
 
 ## Features (WIP / planned)
 _WIP_ planned
-
-### Medical
-* _unconsciousness_
-* _bandages_
-* _epinephrine_
-* _morphine_
-* _CPR_
-* _drag & carry people_
 
 ### Movement
 * _better fatigue system_
@@ -110,11 +110,10 @@ _WIP_ planned
 * fast roping
 
 ### Ground Vehicles
-* reactive armor
-* better destruction (no explosions due to small arms fire etc.)
-* realistic damage system (no deaths by tree)
+* better destruction effects (no explosions due to small arms fire etc.)
+* realistic damage system; no deaths by tree (seriously BIS, why?)
 * realistic armament and ammo count
-* always select ammo types over action menu
+* always select ammo types over action menu, not using your `Select Weapon` key (as is the case in the vanilla APCs)
 * _fire control system_
 * _softkill system_
 
@@ -138,6 +137,5 @@ _WIP_ planned
 
 ### Misc
 * faster door opening
-* _hand signs_
 * tweak stance indicator
 * _better laser range finding_
