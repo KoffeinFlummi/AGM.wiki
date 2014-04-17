@@ -18,7 +18,7 @@ Below you can find lists with both the features that are already done, and those
 
 ### Medical
 * **More Detailed Damage Model**  
-The damage a unit receives is now divided into head, torse, left & right arm and left & right leg.  
+The damage a unit receives is now divided into head, torso, left & right arm and left & right leg.  
 * **Pain Effect**  
 Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases over time and can be reduced with morphine. Too much morphine, however, will kill the patient.  
 * **Bloodloss**  
