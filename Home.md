@@ -138,4 +138,5 @@ _WIP_ planned
 ### Misc
 * faster door opening
 * tweak stance indicator
+* ventral position backpacks
 * _better laser range finding_
