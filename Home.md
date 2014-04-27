@@ -117,6 +117,7 @@ _WIP_ planned
 * realistic armament and ammo count
 * always select ammo types over action menu, not using your `Select Weapon` key (as is the case in the vanilla APCs)
 * _softkill system_
+* _speed limiter_
 
 ### Rockets/Missiles
 * _disposable weapons_
