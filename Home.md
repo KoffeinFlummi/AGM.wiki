@@ -1,6 +1,6 @@
-# BWA3 Realism
+# Authentic Gameplay Modification
 
-The BWA3 Realism mod tries to achieve the maximum amount of realism possible in Arma 3 without sacrificing playability. The mod is modular, so you can disable features that you don't want or are incompatible with other mods.
+The AGM mod tries to achieve the maximum amount of authenticity possible in Arma 3 without sacrificing playability. The mod is modular, so you can disable features that you don't want or are incompatible with other mods.
 All the code is open-source, so everyone can contribute, or fork this repo and customize it to their own needs.
 
 You can already download the code and binarize it yourself if you want to try something out. We will offer binarized .pbos for download once we reach a level of features we feel is appropriate for a release.
