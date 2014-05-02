@@ -55,6 +55,7 @@ Wherever possible, aircraft now have their real-world names.
 Wherever possible, vehicles now have their real-world names. For some fictional vehicles, like the Sandstorm and the Cheetah, more fitting (in this case, Hebrew) names were chosen.  
 * **Fire Control System**  
 Tanks and APCs are equipped with a fire control system allowing the gunner to engage both stationary and moving targets by lazing them using `Tab`.  
+* **Speed limiter**
 
 ### Rockets/Missiles
 * **Backblast**  
@@ -117,7 +118,6 @@ _WIP_ planned
 * realistic armament and ammo count
 * always select ammo types over action menu, not using your `Select Weapon` key (as is the case in the vanilla APCs)
 * _softkill system_
-* _speed limiter_
 
 ### Rockets/Missiles
 * _disposable weapons_
