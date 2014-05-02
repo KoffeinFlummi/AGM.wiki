@@ -55,7 +55,7 @@ Wherever possible, aircraft now have their real-world names.
 Wherever possible, vehicles now have their real-world names. For some fictional vehicles, like the Sandstorm and the Cheetah, more fitting (in this case, Hebrew) names were chosen.  
 * **Fire Control System**  
 Tanks and APCs are equipped with a fire control system allowing the gunner to engage both stationary and moving targets by lazing them using `Tab`.  
-* **Speed limiter**
+* **Speed limiter**  
 Drivers of Cars and Tanks can limit their maximum speed to the vehicles current speed to simulate an easier handling of the gas pedal.
 
 ### Rockets/Missiles
