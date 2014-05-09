@@ -82,9 +82,7 @@ Wind and humidity now affect bullets in flight. AI are, to improve performance, 
 * **Weapon Resting**  
 Rest your weapon (or deploy your bipod) on the ground, against walls etc.  
 * **Weapon Jamming and Overheating**  
-All weapons have a specific chance to jam. A jammed weapon cannot be fired until the jam is cleared manually or a new magazine is loaded.
-Weapons will overheat if you fire a lot of bullets in a short amount of time. Overheated weapons will be less accurate and create a smoke puff effect depending on their temperature.
-Also, overheated weapons have a greatly increased chance to jam. To prevent jamming of weapons you will be firing a lot of bullets like machine guns, you can change their barrels if you have a spare barrel in your inventory.
+Weapons will overheat if you fire a lot of bullets in a short amount of time. Overheated weapons will be less accurate and create a smoke puff effect depending on their temperature. Extreme temperatures will even reduce the bullet velocity. With machine guns, you can change their barrels if you have a spare barrel in your inventory to negate these effects.
 
 ### Misc
 * **Attachable IR Strobes**  
