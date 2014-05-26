@@ -85,8 +85,6 @@ Rest your weapon (or deploy your bipod) on the ground, against walls etc.
 Weapons will overheat if you fire a lot of bullets in a short amount of time. Overheated weapons will be less accurate and create a smoke puff effect depending on their temperature. Extreme temperatures will even reduce the bullet velocity. With machine guns, you can change their barrels if you have a spare barrel in your inventory to negate these effects.
 
 ### Misc
-* **Attachable IR Strobes**  
-You can now attach IR strobes to your helmet.  
 * **Wind Readout**  
 Check wind direction and strength whenever you open your compass.  
 * **Adjustable NVG Contrast**  
@@ -141,4 +139,5 @@ _WIP_ planned
 * faster door opening
 * tweak stance indicator
 * ventral position backpacks
+* attachable IR strobes
 * _better laser range finding_
