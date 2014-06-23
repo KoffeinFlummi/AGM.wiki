@@ -90,7 +90,9 @@ Check wind direction and strength whenever you open your compass.
 * **Adjustable NVG Contrast**  
 You can now adjust the contrast of your NVGs yourself.  
 * **Glasses**  
-Sunglasses etc. actually have an ingame effect now.  
+Sunglasses etc. actually have an ingame effect now. 
+* **Open doors faster**
+Bind a key to open doors faster instead of opening the scroll menü.
 
 
 ***
@@ -136,7 +138,6 @@ _WIP_ planned
 * 2D - optics
 
 ### Misc
-* faster door opening
 * tweak stance indicator
 * ventral position backpacks
 * attachable IR strobes
