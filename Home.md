@@ -81,7 +81,7 @@ Realistic fire rates and dispersions based on RL values (taken from TMR)
 Wind and humidity now affect bullets in flight. AI are, to improve performance, exempt from this and instead have their aiming skill reduced based on the strength of the wind to imitate the effects.  
 * **Weapon Resting**  
 Rest your weapon (or deploy your bipod) on the ground, against walls etc.  
-* **Weapon Jamming and Overheating**  
+* **Overheating**  
 Weapons will overheat if you fire a lot of bullets in a short amount of time. Overheated weapons will be less accurate and create a smoke puff effect depending on their temperature. Extreme temperatures will even reduce the bullet velocity. With machine guns, you can change their barrels if you have a spare barrel in your inventory to negate these effects.
 
 ### Misc
