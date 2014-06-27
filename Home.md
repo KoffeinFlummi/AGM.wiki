@@ -16,6 +16,8 @@ Below you can find lists with both the features that are already done, and those
 
 ## Features (finished)
 
+!!! This list is not up2date with v0.91!
+
 ### Medical
 * **More Detailed Damage Model**  
 The damage a unit receives is now divided into head, torso, left & right arm and left & right leg.  
