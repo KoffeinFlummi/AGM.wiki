@@ -7,14 +7,13 @@ You can already download the code and binarize it yourself if you want to try so
 
 Below you can find lists with both the features that are already done, and those still WIP.
 
-[Features (finished)](#wiki-features-finished)  
-[Features (WIP/planned)](#wiki-features-wip--planned)  
+[Features](#wiki-features)
 
 
 ***
 
 
-## Features (finished)
+## Features
 
 !!! This list is not up2date with v0.91!
 
@@ -93,54 +92,5 @@ Check wind direction and strength whenever you open your compass.
 You can now adjust the contrast of your NVGs yourself.  
 * **Glasses**  
 Sunglasses etc. actually have an ingame effect now. 
-* **Open doors faster**
+* **Open doors faster**  
 Bind a key to open doors faster instead of opening the scroll menü.
-
-
-***
-
-
-## Features (WIP / planned)
-_WIP_ planned
-
-### Movement
-* _better fatigue system_
-
-### Logistics
-* bolt cutters
-* vehicle magazine management
-* more detailed repair system
-* _fuel cannisters_
-* towing
-* cargo system
-
-### Aircraft
-* fast roping
-
-### Ground Vehicles
-* better destruction effects (no explosions due to small arms fire etc.)
-* realistic damage system; no deaths by tree (seriously BIS, why?)
-* realistic armament and ammo count
-* always select ammo types over action menu, not using your `Select Weapon` key (as is the case in the vanilla APCs)
-* _softkill system_
-
-### Rockets/Missiles
-* _disposable weapons_
-* make AI launchers actually unguided
-* NLAW modes
-* various missile modes (Hellfire, Fire-&-Forget-Plus)
-
-### Interaction
-* take captives
-* search captives
-* dog tags
-
-### Weapons
-* make magazine count unclear
-* 2D - optics
-
-### Misc
-* tweak stance indicator
-* ventral position backpacks
-* attachable IR strobes
-* _better laser range finding_
