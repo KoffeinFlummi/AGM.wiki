@@ -5,9 +5,7 @@ All the code is open-source, so everyone can contribute, or fork this repo and c
 
 You can already download the code and binarize it yourself if you want to try something out. We will offer binarized .pbos for download once we reach a level of features we feel is appropriate for a release.
 
-Below you can find lists with both the features that are already done, and those still WIP.
-
-[Features](#wiki-features)
+Below you can find lists with the features that are already included. If you want to see what we have planned, simply look at the [feature requests on the issue tracker](https://github.com/KoffeinFlummi/AGM/issues?labels=feature+request&state=open).
 
 
 ***
