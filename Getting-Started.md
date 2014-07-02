@@ -1,5 +1,19 @@
 Downloaded AGM and have no idea where to start? This page serves as a document to help new players get started with things like the medical or fire control system.
 
+#### Table Of Contents
+- [Introduction](#introduction)
+- [Backblast](#backblast)
+- [Fire Control System](#fire-control-system)
+  - [Stationary Targets](#stationary-targets)
+  - [Moving Targets](#moving-targets)
+- [Grenade Throw Modes](#grenade-throw-modes)
+- [Medical System](#medical-system)
+  - [How It Works](#how-it-works)
+  - [Treatment Procedure](#treatment-procedure)
+  - [Customization](#customization)
+
+---
+
 ## Introduction
 
 Most functions that AGM adds can be accessed either over one of the two interaction menus or with a custom keybinds.
