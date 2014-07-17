@@ -1,4 +1,4 @@
-Want to make sure that your mod works with AGM features, or want to prevent it from colliding with an addon of your's? Read on.
+Want to make sure that your mod works with AGM features, or want to prevent it from colliding with an addon of yours? Read on.
 
 
 ### Backblast & Cannon Overpressure Zone
