@@ -3,7 +3,7 @@ Want to make sure that your mod works with AGM features, or want to prevent it f
 
 ### Backblast & Cannon Overpressure Zone
 
-The backblast of a launcher is handled by these 3 value:
+The backblast of a launcher is handled by these 3 values:
 ```
 AGM_Backblast_Angle = 60; // angle of the backblast area
 AGM_Backblast_Range = 10; // maximum range of the backblast
