@@ -80,7 +80,7 @@ The four main elements that AGM's medical introduces are:
 - unconsciousness
 - pain
 
-All interactions in the medical system are done with the interaction menu. Non-medics cannot - by default - not perform all actions, and take slower than trained medics.
+All interactions in the medical system are done with the interaction menu. Non-medics can - by default - not perform all actions, and take slower than trained medics.
 
 ### How It Works
 
