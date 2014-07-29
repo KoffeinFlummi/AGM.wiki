@@ -12,6 +12,7 @@ AGM_Box_Misc
 AGM_Clacker
 AGM_DefusalKit
 ```
+
 ## Hearing
 
 ```
@@ -25,7 +26,9 @@ AGM_EarBuds
 AGM_JerryCan
 AGM_SpareTrack
 AGM_SpareWheel
+AGM_UAVBattery
 ```
+
 ## Magazines
 
 ```
@@ -70,12 +73,6 @@ AGM_Bloodbag
 
 ```
 AGM_SpareBarrel
-```
-
-## UAVs
-
-```
-AGM_UAVBattery
 ```
 
 ## Vector
