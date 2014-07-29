@@ -6,12 +6,26 @@ Classnames for all items, magazines, boxes etc. AGM adds.
 AGM_Box_Misc
 ```
 
+## Explosives
+```
+// added in 0.93
+AGM_Clacker
+AGM_DefusalKit
+```
 ## Hearing
 
 ```
 AGM_EarBuds
 ```
 
+## Logistics
+
+```
+// added in 0.93
+AGM_JerryCan
+AGM_SpareTrack
+AGM_SpareWheel
+```
 ## Magazines
 
 ```
@@ -32,6 +46,13 @@ AGM_20Rnd_762x51_Mag_Tracer_Dim
 AGM_20Rnd_762x51_Mag_SD
 AGM_20Rnd_762x51_Mag_AP
 AGM_20Rnd_762x51_Mag_LR
+```
+
+## Map
+
+```
+// added in 0.93
+AGM_MapTools
 ```
 
 ## Medical
@@ -55,4 +76,16 @@ AGM_SpareBarrel
 
 ```
 AGM_UAVBattery
+```
+
+## Vector
+```
+// added in 0.93
+AGM_Vector
+```
+
+## Wind
+```
+// added in 0.93
+AGM_ItemKestrel
 ```
