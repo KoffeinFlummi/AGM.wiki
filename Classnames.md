@@ -22,11 +22,12 @@ AGM_EarBuds
 ## Logistics
 
 ```
+AGM_UAVBattery
+
 // added in 0.93
 AGM_JerryCan
 AGM_SpareTrack
 AGM_SpareWheel
-AGM_UAVBattery
 ```
 
 ## Magazines
