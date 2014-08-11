@@ -35,6 +35,7 @@ When lasing a target out of range, the closest possible value is used. The Fire 
 ### setCaptive
 
 Q: I am told setCaptive is not working because of AGM. Is this true and what pbo do I need to remove to fix this?
+
 A: https://github.com/KoffeinFlummi/AGM/issues/542 (requires AGM v0.93)
 
 more coming soon.
