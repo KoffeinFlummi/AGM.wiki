@@ -38,7 +38,5 @@ Q: I am told setCaptive is not working because of AGM. Is this true and what pbo
 
 A: https://github.com/KoffeinFlummi/AGM/issues/542 (requires AGM v0.93)
 
-more coming soon.
-
 
 more coming soon.
