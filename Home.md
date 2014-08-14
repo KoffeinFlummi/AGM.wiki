@@ -13,82 +13,251 @@ Below you can find lists with the features that are already included. If you wan
 
 ## Features
 
-!!! This list is not up2date with v0.91!
+This list shows the most prominent features of AGM, sorted by the PBO containing them
 
-### Medical
-* **More Detailed Damage Model**  
-The damage a unit receives is now divided into head, torso, left & right arm and left & right leg.  
-* **Pain Effect**  
-Units receive pain (http://www.youtube.com/watch?v=MjnuO7O1ZIE). Pain decreases over time and can be reduced with morphine. Too much morphine, however, will kill the patient.  
-* **Bloodloss**  
-Units with untreated wounds lose blood until they are bandaged.  
-* **Unconsciousness**  
-When receiving alot of damage at once or losing too much blood, a unit falls unconscious. Unconscious unit can be "woken up" with epinephrine.  
-* **Patient Transport**  
-Unconscious units can be dragged and carried, and loaded into vehicles for transport.  
+### AGM_AI  
+*Requires: AGM_Core*
 
-### Movement
-* **Jumping**  
-When running or sprinting, the standard vaulting animation is replaced with a jump.  
-* **Better Slow Walking Animation**  
-The default animation with the left arm stupidly dangling around was replaced with one with the hand on the weapon.  
+- Adjusts AI skill values to make for more interesting gameplay
 
-### Map Changes
-* **Bigger Coordinates & Compass**  
-Grid coordinates and compass bearings on the map are now actually readable. Compass scaling is also instant now, since some could find the bigger compass distracting.  
-* **Deactivated "Jump to current position" - Button**  
-This button worked even when showing the current position on the map was disabled in the difficulty settings.  
 
-### Aircraft
-* **Everyone Can Eject**  
-You can now eject from every seat in every vehicle.  
-* **Flare Modes**  
-Just like in Arma 2, you can now switch between burst and single mode for flares, the latter one only firing 1 pair each.  
-* **Better Radar Warnings**  
-You now get warnings when a missile is trying to lock onto your vehicle, and not just when the missile is already in flight.  
-* **Realistic Names**  
-Wherever possible, aircraft now have their real-world names.  
+### AGM_Aircraft  
+*Requires: AGM_Core*
 
-### Ground Vehicles
-* **Realistic Names**  
-Wherever possible, vehicles now have their real-world names. For some fictional vehicles, like the Sandstorm and the Cheetah, more fitting (in this case, Hebrew) names were chosen.  
-* **Fire Control System**  
-Tanks and APCs are equipped with a fire control system allowing the gunner to engage both stationary and moving targets by lazing them using `Tab`.  
-* **Speed limiter**  
-Drivers of Cars and Tanks can limit their maximum speed to the vehicles current speed to simulate an easier handling of the gas pedal.
+- Various adjustments to A2A, A2G and G2A munitions
+- Adds a semi-automatic flare mode
+- Changes the flight behaviour of various aircraft
+- Adds a laser marker to the copilot seat of the Wildcat
+- Fixes the HUD of the Comanche
+- Adds a HUD to the AH-9
 
-### Rockets/Missiles
-* **Backblast**  
-All launchers now create a backblast area, wounding units standing behind you. You will also be injured when firing launchers too close to a wall. The actual values are dependent on the weapon.  
 
-### Interaction
-* **Show Names**  
-Show the names of the player you're looking at.  
-* **Interaction Menu**  
-Use the new command rose style interaction menu to interact with others or yourself.
-* **Send Civilians Away**  
-You can now tell civilians to get away, or go prone.  
-* **Gestures**  
-Use hand signals to communicate silently.  
+### AGM_Attach  
+*Requires: AGM_Core, AGM_Interaction*
 
-### Weapons
-* **Realistic Names**  
-Whenever possible, weapons now have their real-world names. (taken from TMR)  
-* **Realistic Stats**  
-Realistic fire rates and dispersions based on RL values (taken from TMR)  
-* **Wind & Humidity Ballistics**  
-Wind and humidity now affect bullets in flight. AI are, to improve performance, exempt from this and instead have their aiming skill reduced based on the strength of the wind to imitate the effects.  
-* **Weapon Resting**  
-Rest your weapon (or deploy your bipod) on the ground, against walls etc.  
-* **Overheating**  
-Weapons will overheat if you fire a lot of bullets in a short amount of time. Overheated weapons will be less accurate and create a smoke puff effect depending on their temperature. Extreme temperatures will even reduce the bullet velocity. With machine guns, you can change their barrels if you have a spare barrel in your inventory to negate these effects.
+- Enables player to attach IR strobes and chemlights to themselves
 
-### Misc
-* **Wind Readout**  
-Check wind direction and strength whenever you open your compass.  
-* **Adjustable NVG Contrast**  
-You can now adjust the contrast of your NVGs yourself.  
-* **Glasses**  
-Sunglasses etc. actually have an ingame effect now. 
-* **Open doors faster**  
-Bind a key to open doors faster instead of opening the scroll menü.
+
+### AGM_Backblast  
+*Requires: AGM_Core*
+
+- Creates a backblast zone behind units firing AT weapons
+- Creates an overpressure zone in front of tank cannons
+
+
+### AGM_Ballistics  
+*Requires: AGM_Core*
+
+- Various changes to the different ammo types making them more realistic
+- Nerfs body armour to a more realistic level
+
+
+### AGM_Core  
+*Requires: CBA*
+
+No gameplay changes
+
+
+### AGM_Difficulties  
+*Requires: -*
+
+- Adjusts the default setting for the hardest difficulty setting to more closely resemble A2 settings
+
+
+### AGM_Explosives  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Enables more precise placement of explosives
+- Offers different trigger types
+- Enables attaching explosives to vehicles
+
+
+### AGM_FireControlSystem  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Offers a custom fire control system for tanks and helicopters
+- Enables engaging stationary and moving targets
+
+
+### AGM_GForces  
+*Requires: AGM_Core, (AGM_Medical)*
+
+- Introduces g-force simulation to jets and helicopters
+- If AGM_Medical is being used, supports GLOC (G-Force induced loss of consciousness)
+
+
+### AGM_Goggles  
+*Requires: AGM_Core*
+
+- Provides colour effects for sunglasses
+- Dust thrown up by helicopters, explosions and gunfire
+
+
+### AGM_Grenades  
+*Requires: AGM_Core*
+
+- Provides different modes for throwing grenades (high throw, roll...)
+- Adds hand flares
+- Buffs existing flares
+
+
+### AGM_Hearing  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Introduces hearing damage caused by explosions and large-caliber weapons
+- Adds ear plugs to mitigate that effect
+
+
+### AGM_Interaction  
+*Requires: AGM_Core*
+
+- Adds a new interaction system for yourself and other units/vehicles
+- Adds team and group management options (Join fire teams, leave your group etc.)
+- Provides interaction options with civilians (sending them away etc.)
+- Introduces a hotkey for door opening and incremental door opening
+- Adds gestures, the option of tapping someone on the shoulder and other small interaction options
+- Introduces a captivity system for taking and moving prisoners
+
+
+### AGM_Logistics  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Overhauls the repair system
+- Associates items with replacing tyres and tracks (cars come with a spare tyre)
+- Provides more options for refueling (jerrycans, draining fuel from one vehicle for another one etc.)
+- Enables cargo transport (load ammoboxes and static weapons into vehicles)
+- Advanced static weapons interaction (drag and rotate static weapons)
+- Adds the option to cut fences using the toolkit
+- Adds recharging UAVs with batteries
+
+
+### AGM_MagazineRepack  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Adds magazine repacking funtionality
+
+
+### AGM_Map  
+*Requires: AGM_Core*
+
+- Increases size of coordinates and compass on the map
+- Adds a map tool for easier measuring of distances
+- Adds a bluforce tracking module
+
+
+### AGM_Medical  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Introduces localized damage (head, torso, l. & r. leg, l. & r. arm)
+- Adds pain and morphine simulation
+- Introduces unconsciousness and bleeding
+- Enables patient transport (dragging, carrying, loading into vehicles)
+
+
+### AGM_Movement  
+*Requires: AGM_Core*
+
+- Minor animation tweaks like the addition of jumping
+- Fatigue enhancements, introducing blackouts and stumbling
+- Adds a weight display in the inventory
+
+
+### AGM_NightVision  
+*Requires: AGM_Core*
+
+- Adds a post-processing effect to NVGs making them more realistic
+- Enables the user to manually adjust NVG brightness
+
+
+### AGM_NoRadio  
+*Requires: AGM_Core*
+
+- Mutes the player's automatic callouts (Enemy man - 100m - Front)
+
+
+### AGM_Overheating  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Introduces weapon temperature simulation and weapon jamming
+- Hot weapons are more prone to jamming
+- Adds the ability to changes barrels on machine guns
+
+
+### AGM_Ragdolls  
+*Requires: AGM_Core*
+
+- Changes the ragdolls to react more to the force of shots and explosions
+
+
+### AGM_RealisticNames  
+*Requires: AGM_Core*
+
+- Changes the names of vehicles and weapons to their real-world counterparts whenever possible
+
+
+### AGM_Recoil  
+*Requires: AGM_Core*
+
+- Overhauls the recoil system reducing upwards recoil and introducing camshake when firing
+
+
+### AGM_Reload  
+*Requires: AGM_Core*
+
+- Hides the display showing your current ammo count and introducing an option to check your magazine
+
+
+### AGM_Respawn  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Adds a respawn module for mission makers
+
+
+### AGM_Resting  
+*Requires: AGM_Core*
+
+- Introduces weapon resting and bipod deployment
+
+
+### AGM_Smallarms  
+*Requires: AGM_Core*
+
+- Changes various weapon statistics to more true-to-life values
+
+
+### AGM_StriderFix  
+*Requires: AGM_Core*
+
+- Fixes the azimuth display on the commander optic of the Fennek/Strider
+
+
+### AGM_Thermals  
+*Requires: AGM_Core*
+
+- Adjusts the thermal properties of humans making them less like torches
+
+
+### AGM_Vector  
+*Requires: AGM_Core*
+
+- Adds the Vector IV rangefinder, including all real-life usage modes (distance between two points, angle between two points etc.)
+
+
+### AGM_Vehicles  
+*Requires: AGM_Core*
+
+- Adjusts various properties of vehicles and their armaments (fuel capacity etc.)
+
+
+### AGM_WeaponSelect  
+*Requires: AGM_Core*
+
+- Makes it possible to select weapons using your number keys 1-5
+- Adds the option to select leathal/non-lethal grenades using 6/7
+
+
+### AGM_Wind  
+*Requires: AGM_Core, AGM_Interaction*
+
+- Adds wind and humidity ballistics
+- Introduces the Kestrel wind measuring device
