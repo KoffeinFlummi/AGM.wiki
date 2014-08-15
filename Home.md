@@ -57,7 +57,7 @@ No gameplay changes
 
 
 ### AGM_Difficulties  
-*Requires: -*
+*Requires: AGM_Core*
 
 - Adjusts the default setting for the hardest difficulty setting to more closely resemble A2 settings
 
