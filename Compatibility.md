@@ -11,7 +11,7 @@ AGM_Backblast_Damage = 1; // maximum damage of the backblast
 ```
 The values above are the default values for any launcher properly inherited off of the right base class `Launcher_Base_F`. To disable backblast for your launcher alltogether, simply set `AGM_Backblast_Range` or `AGM_Backblast_Damage` to 0. The damage of the backblast decreases with range and angle.
 
-The overpressure zone created by tank cannons work similarly:
+The overpressure zone created by tank cannons works similarly:
 ```c++
 AGM_DangerZone_Angle = 90;
 AGM_DangerZone_Range = 50;
