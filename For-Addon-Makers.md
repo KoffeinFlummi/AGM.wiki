@@ -34,12 +34,15 @@ When lasing a target out of range, the closest possible value is used. The Fire 
 
 ### Weapon Jamming and Overheating simulation
 
-By default, all weapons inheriting from Rifle_Base_F and Rifle_Long_Base_F will have default values.
+By default, all weapons inheriting from `Rifle_Base_F` and `Rifle_Long_Base_F` will have default values.
 ```c++
     AGM_Jamming_Reliability = 0.004;    // 40 malfunctions on 10,000 rounds fired.
     AGM_Overheating_Increment = 0.012;  // How much the weapon heats up for every shot. Max temperature is 3. 250 shots for max temp.
     AGM_Overheating_Cooldown = 0.002;   // How fast the weapon cools down every second. 1500 seconds / 25 minutes for a complete cooldown from max temp.
     AGM_Overheating_Dispersion = 0.001; // Base dispersion in radians when the weapon is overheated. Increases the hotter the weapons gets.
+
+    AGM_clearJamAction = "GestureReloadMX";   // Custom jam clearing action. Default uses reload animation. Use empty string to undefine.
+    AGM_Overheating_allowSwapBarrel = 1;   // 1 to enable barrel swap. 0 to disable. Meant for machine guns where you can easily swap the barrel without dismantling the whole weapon.
 ```
 -.
 
