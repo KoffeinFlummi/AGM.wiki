@@ -44,7 +44,7 @@ By default, all weapons inheriting from `Rifle_Base_F` and `Rifle_Long_Base_F` w
     AGM_clearJamAction = "GestureReloadMX";   // Custom jam clearing action. Default uses reload animation. Use empty string to undefine.
     AGM_Overheating_allowSwapBarrel = 1;   // 1 to enable barrel swap. 0 to disable. Meant for machine guns where you can easily swap the barrel without dismantling the whole weapon.
 ```
--.
+Some of these entries require AGM v0.94.
 
 
 ### setCaptive
