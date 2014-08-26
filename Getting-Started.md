@@ -1,8 +1,7 @@
 Downloaded AGM and have no idea where to start? This page serves as a document to help new players get started with things like the medical or fire control system.
 
 #### Table Of Contents
--  
-*Part of: AGM_Attach* [Introduction](#introduction)
+- [Introduction](#introduction)
 - [Attaching Throwables](#attaching-throwables)
 - [Backblast](#backblast)
 - [Explosives System](#explosives-system)
@@ -79,7 +78,7 @@ For the M4 SLAM, you can choose between 2 additional modes: Side Attack and Bott
 
 After you have chosen a trigger type you will see the explosive float infront of you. If you hold down `Shift`, you can rotate it. Just adjust its position using your mouse and once you're happy, use the action menu to place it. Should you place it on a vehicle, it will automatically attach to that vehicle.
 
-*Note: The timer starts after when placing the mine, not after selecting it as the trigger*
+*Note: The timer starts when placing the mine, not after selecting it as the trigger*
 
 
 ### Setting Off Explosives
