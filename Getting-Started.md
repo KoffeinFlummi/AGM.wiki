@@ -11,13 +11,28 @@ Downloaded AGM and have no idea where to start? This page serves as a document t
 - [Fire Control System](#fire-control-system)
   - [Stationary Targets](#stationary-targets)
   - [Moving Targets](#moving-targets)
-- [Goggles System](#goggles-system)
-- [Hearing Damage](#hearing-damage)
+- [G-Forces](#g-forces)
+- [Goggle System](#goggle-system)
 - [Grenade Throw Modes](#grenade-throw-modes)
+- [Hearing Damage](#hearing-damage)
+- [Interaction](#interaction)
+- [Captivity System](#captivity-system)
+- [Logistics](#logistics)
+  - [Cargo Transport](#cargo-transport)
+  - [Repairing Vehicles](#repairing-vehicles)
+  - [Refueling Vehicles](#refueling-vehicles)
+  - [Static Weapon Interaction](#static-weapon-interaction)
+- [Magazine Repacking](#magazine-repacking)
+- [Map Tool](#map-tool)
 - [Medical System](#medical-system)
   - [How It Works](#how-it-works)
   - [Treatment Procedure](#treatment-procedure)
   - [Customization](#customization)
+- [Overheating & Weapon Jamming](#overheating--weapon-jamming)
+- [Checking Your Ammo](#checking-your-ammo)
+- [Weapon Resting](#weapon-resting)
+- [Vector 21](#vector-21)
+- [Wind](#wind)
 
 ---
 
@@ -149,6 +164,12 @@ Throws the grenade in a high arc, to allow lobbing grenades over walls right in 
 In this mode, the arc of the grenade starts in a straight line instead of an arbitrary upwards arc. This makes it easier to predict where the grenade is going to go. It does **not** magically make the grenade hit where you're aiming.
 
 
+### Hearing Damage  
+*Part of: AGM_Hearing*
+
+AGM adds (temporary!) hearing damage caused by explosions and high-caliber gun fire. To mitigate that, pick up some earplugs and equip them using "Earplugs In" in the self-interaction menu.
+
+
 ### Interaction  
 *Part of: AGM_Interaction*
 
@@ -244,12 +265,6 @@ It scales with the map, so you can use the rulers on the side to measure distanc
 This is extremely handy for e.g. marking a target that you know is x meters away to the SE or measuring the exact distance between two points of interest.
 
 
-### Hearing Damage  
-*Part of: AGM_Hearing*
-
-AGM adds (temporary!) hearing damage caused by explosions and high-caliber gun fire. To mitigate that, pick up some earplugs and equip them using "Earplugs In" in the self-interaction menu.
-
-
 ### Medical System  
 *Part of: AGM_Medical*
 
@@ -332,10 +347,10 @@ You can deploy your bipod or rest your weapon with `Tab` (by default) if there i
 Rested weapons have lower aimsway and recoil. Having a bipod increases that effect, but only if the surface you're resting on is below the weapon. If you rest your machine gun on the side of a wall, you just get the rested bonus even with a bipod.
 
 
-### The Vector Rangefinder  
+### Vector 21  
 *Part of: AGM_Vector*
 
-AGM adds a realistic depiction of the Vector 21 to the game. Unlike other rangefinders, it doesn't just magically show you the range to your target, but in exchange allows you to do alot of things with it that the other choices in Arma do not offer. The Vector's functions include, but are not limited to:
+AGM adds a realistic depiction of the Vector 21 rangefinder to the game. Unlike other rangefinders, it doesn't just magically show you the range to your target, but in exchange allows you to do alot of things with it that the other choices in Arma do not offer. The Vector's functions include, but are not limited to:
 
 - Distance to a target
 - Azimuth to a target
