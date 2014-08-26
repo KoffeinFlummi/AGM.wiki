@@ -21,7 +21,7 @@ Downloaded AGM and have no idea where to start? This page serves as a document t
 
 ---
 
-## Introduction  
+### Introduction  
 *Part of: AGM_Attach*
 
 Most functions that AGM adds can be accessed either over one of the two interaction menus or with a custom keybind.
@@ -35,7 +35,7 @@ If a certain item is mentioned here, it can most likely found in the "[AGM] Misc
 All the different functions will be explained below, in alphabetical order. It will also tell you the containing PBO for every feature, so you know e.g. what to remove if you don't like a feature.
 
 
-## Attaching Throwables  
+### Attaching Throwables  
 *Part of: AGM_Attach*
 
 You can attach certain throwables like chemlights and IR strobes to your body. This is useful to identify yourself at night to prevent friendly-fire incidents. To do so, use the self-interaction menu, select "Attach" and choose the item you want to attach to yourself.
@@ -43,7 +43,7 @@ You can attach certain throwables like chemlights and IR strobes to your body. T
 Once something is attached to you, there is a "Detach" option in the self-interaction menu to remove the item again.
 
 
-## Backblast  
+### Backblast  
 *Part of: AGM_Backblast*
 
 With AGM, AT weapons like the Titan or RPG create a backblast area behind them, wounding and even killing units standing behind the AT weapon at the moment of firing. The shooter himself can also be wounded if he is standing with his back too close to a wall.
@@ -53,7 +53,7 @@ The backblast area is a cone-shaped area behind the rear end of the AT weapon, w
 To avoid it, simply make sure that no one is behind you and that you have enough distance from any objects that might be behind you before firing.
 
 
-## Explosives System  
+### Explosives System  
 *Part of: AGM_Explosives*
 
 The explosives system completely replaces the system currently in place in Arma. The main elements it introduces are:
@@ -63,14 +63,14 @@ The explosives system completely replaces the system currently in place in Arma.
 - Attaching explosives to vehicles
 
 
-### Placing Explosives
+#### Placing Explosives
 
 To place a charge or mine you have in your inventory, select the self-interaction menu and choose "Place". You will then see a list of all the different explosives you have on you. Choose the one you want to place. You will then see a box prompting you to choose a trigger type. The options here depend on the type of explosive, but these are the most common ones:
 
 - **M57 Firing Device** (only available when you have one in your inventory)  
 Enables remote detonation up to ~100m.
 - **Timer**  
-Enables you to choose a time between a few seconds and 15m for the charge to off.
+Enables you to choose a time between a few seconds and 15m for the charge to go off.
 - **Pressure Plate / Magnetic Trigger**  
 Triggers the explosive once something/someone drives over/steps on it.
 
@@ -81,17 +81,17 @@ After you have chosen a trigger type you will see the explosive float infront of
 *Note: The timer starts when placing the mine, not after selecting it as the trigger*
 
 
-### Setting Off Explosives
+#### Setting Off Explosives
 
 If you have placed a remotely triggered explosive, you can detonate it using the "Detonate" option in the self-interaction menu. You will see a list of all the explosives linked to your clacker. Keep in mind that the M57's range is quite small.
 
 
-### Defusing explosives
+#### Defusing explosives
 
 If you want to defuse a mine or charge, approach it as much as you can and then open the **self**-interaction menu (this is due to a technicality in Arma) and choose the "Defuse" option. To do so, you must have a defusal kit in your inventory; not the normal toolkit.
 
 
-## Fire Control System  
+### Fire Control System  
 *Part of: AGM_FireControlSystem*
 
 AGM's fire control system allows gunners in tanks, heavy APCs and helicopters to easily engage stationary and moving targets.
@@ -99,7 +99,7 @@ AGM's fire control system allows gunners in tanks, heavy APCs and helicopters to
 For most vehicles, the minimum range for the FCS ranging system is 200m, the maximum distance 9990m and the interval of the measurement is 5m.
 
 
-### Stationary Targets
+#### Stationary Targets
 
 To engage a stationary target, press the `Lase Target` key (this is `Tab` by default) while looking directly at it. A hint message will pop up telling you the distance to the target. Now you are free to take the shot.
 
@@ -108,7 +108,7 @@ The FCS also calculates solutions for the other weapons and ammo types of your v
 You can also use `Page Up` and `Page Down` (by default) to manually adjust the range by 50m, if there's e.g. an obstacle preventing a decent lase.
 
 
-### Moving Targets
+#### Moving Targets
 
 To engage moving targets, aim at the target, press down the `Lase Target` key and hold it while keeping your reticle on the target. After about 1s, release the key while still aiming at the target. You are then free to take the shot.
 
@@ -117,7 +117,7 @@ To engage moving targets, aim at the target, press down the `Lase Target` key an
 Keep in mind that in order to hit a moving vehicle, it needs to have a constant speed and direction. If your target is driving in circles or constantly stopping, you might be better off manually leading the target.
 
 
-## G-Forces  
+### G-Forces  
 *Part of: AGM_GForces*
 
 AGM adds G-force simulation to jets and helicopters (although it rarely becomes an issue in helicopters). This manifests itself as a tunnel vision effect when flying tight turns (black for positive g-force; red for negative g-force).
@@ -127,7 +127,7 @@ If you're pulling too many Gs (and you're using AGM's medical system), you will 
 This effect is reduced both by pilot training (a jet pilot unit is less prone to g-forces than a normal rifleman) and by the uniform you're wearing (a proper pressure suit reduces the effect of positive g-force).
 
 
-## Goggle System  
+### Goggle System  
 *Part of: AGM_Goggles*
 
 With AGM, the glasses you're wearing have an effect on your vision. Most of them just slightly colour your vision, while others (like the diving goggles) obscure your screen slightly.
@@ -135,7 +135,7 @@ With AGM, the glasses you're wearing have an effect on your vision. Most of them
 The Goggles System also adds dust effects caused by helicopters, explosions and gunfire. You can clean your glasses using `Ctrl + Shift + T` (by default).
 
 
-## Grenade Throw Modes  
+### Grenade Throw Modes  
 *Part of: AGM_Grenades*
 
 To change grenade throwing modes, use `Alt + G` (by default). There are 4 options:
@@ -149,13 +149,13 @@ Throws the grenade in a high arc, to allow lobbing grenades over walls right in 
 In this mode, the arc of the grenade starts in a straight line instead of an arbitrary upwards arc. This makes it easier to predict where the grenade is going to go. It does **not** magically make the grenade hit where you're aiming.
 
 
-## Hearing Damage  
+### Hearing Damage  
 *Part of: AGM_Hearing*
 
 AGM adds (temporary!) hearing damage caused by explosions and high-caliber gun fire. To mitigate that, pick up some earplugs and equip them using "Earplugs In" in the self-interaction menu.
 
 
-## Medical System  
+### Medical System  
 *Part of: AGM_Medical*
 
 AGM's medical system is quite a bit more complex than Arma's default system, but not really difficult to grasp.
@@ -168,7 +168,7 @@ The four main elements that AGM's medical introduces are:
 
 All interactions in the medical system are done with the interaction menu. Non-medics can - by default - not perform all actions, and take slower than trained medics.
 
-### How It Works
+#### How It Works
 
 When hit, units start to lose blood depending on the severity of their wounds. Once the level of blood falls below a certain treshold, the unit will fall unconscious and eventually die. Units will also fall unconscious when sustaining large amounts of damage at once.
 
@@ -177,7 +177,7 @@ There is also a random chance that a unit will wake up by himself after a while.
 
 Should a unit be in pain, materializing itself with a chromatic aberration screen effect, can be given morphine.
 
-### Treatment Procedure
+#### Treatment Procedure
 
 The standard procedure for an unconscious casualty:
 
@@ -199,7 +199,7 @@ Use an epipen on the unit to wake him up. This usually can only be done by medic
 - **Administer morphine.**  
 Should the unit still be in pain, administer an injection of morphine. More than 3 injections in a short time could potentially cause the patient to overdose and die.
 
-### Customization
+#### Customization
 
 As the mission designer, you can place the medical module (Modules > AGM > Medical System) to customize a variety of things, like the bleeding speed, or whether or not non-medics should be allowed to use everything.
 
