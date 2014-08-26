@@ -149,6 +149,101 @@ Throws the grenade in a high arc, to allow lobbing grenades over walls right in 
 In this mode, the arc of the grenade starts in a straight line instead of an arbitrary upwards arc. This makes it easier to predict where the grenade is going to go. It does **not** magically make the grenade hit where you're aiming.
 
 
+### Interaction  
+*Part of: AGM_Interaction*
+
+There are various little ways to interact with others in AGM to be found in the (self-)interaction menu, like the following:
+
+- **Tapping on someones shoulder**  
+interaction menu >> Tap Shoulder
+- **Gestures**  
+self-interaction menu >> Gestures >> Hi / Cover / Stop ...
+- **Group Management**  
+self-interaction menu >> Group Management >> Leave Group / Become Leader ...  
+interaction menu >> Join Group
+- **Team Management**  
+self-interaction menu >> Team Management >> Join Fireteam Red / Leave Fireteam ...
+
+
+### Captivity System  
+*Part of: AGM_Interaction*
+
+With AGM, you can take people prisoner using the "Take Prisoner" option in the interaction menu. To have that option, you need to have cable ties on you.
+
+Once you've taken someone prisoner, you can escort them around using "Escort Prisoner" and load/unload them into/from vehicles using the interaction menu on the vehicle while escorting them.
+
+You can free them again using the "Free Prisoner" option in the interaction menu, but you won't get the cable ties back, so make sure to pack enough.
+
+
+### Logistics  
+*Part of (you guessed it): AGM_Logistics*
+
+AGM's logistics system adds or changes various aspects to/of the way Arma handles cargo, maintenance and vehicle refueling:
+
+- Loading ammo boxes and static weapons into vehicles
+- Refueling vehicles based on realistic values using both jerrycans and fuel vehicles
+- Repairing vehicles, including items for changing wheels and tracks
+- Dragging/Rotating static weapons for more precise placement
+
+
+#### Cargo Transport
+
+With AGM_Logistics, you can load a variety of objects inside vehicles, such as ammo boxes, static weapons, spare tyres and jerrycans. By default, most wheeled vehicles have a spare tyre and a jerrycan already on board.
+
+To load something into a vehicle, start dragging it (using interaction menu >> Drag on the object in question) and drag it to the vehicle in question. Then look at the vehicle and use interaction menu >> Load to load the box/weapon into the vehicle. Keep in mind that the capacity of a vehicle is limited and it might not all fit in there.
+
+To unload vehicle cargo, use the Unload option in the interaction menu of the vehicle. The object will be dropped near you.
+
+
+#### Repairing Vehicles
+
+Repairing a vehicle has been split into two parts (for ground vehicles):  
+- Repairing wheels/tracks
+- Repairing parts like the engine, fuel tank, the hull of the vehicle
+
+To repair a vehicle, you need either a toolkit in your inventory or a repair truck nearby.
+
+Start the process by checking the vehicle (interaction menu >> Repair >> Check Vehicle). This will give you an idea of what's broken and needs fixing.
+
+To repair wheels and tracks, you need the item associated with that (as pointed out above, a lot of vehicles have a spare one of these onboard by default). Wherever you get it from, drag it close to the vehicle, look at the vehicle, use interaction menu >> Repair >> Repair Wheel/Track and select the part you want to repair.
+
+You can also salvage disabled vehicles by removing wheels using interaction menu >> Repair >> Remove Wheel.
+
+To repair the other parts of the vehicle you just need the toolkit. Just go up to the vehicle and use interaction menu >> Repair >> Repair XXX.
+
+
+#### Refueling Vehicles
+
+There are 2 ways to refuel a vehicle: Using a jerrycan, or using a fuel vehicle or installation. To check either the remaining fuel in a vehicle, or the remaining fuel carried by something like the Fuel HEMTT, use interaction menu >> Check Fuel / Check Fuel Cargo.
+
+Most cars come with a filled jerrycan by default, which you can unload using the method above. You can the carry it and, while you carry it, use the self-interaction menu to check it's contents and use the interaction menu on other vehicles to refuel them. If the jerrycan is not completely filled, you can also drain fuel from other vehicles.
+
+Since jerrycans would be a bit small to refuel a tank, you can just directly use the interaction menu to refuel a vehicle if a gas station or fuel truck is nearby. You can use the same method to replenish the cargo of a fuel truck.
+
+
+#### Static Weapon Interaction
+
+AGM's Logistics system also adds a few ways to manipulate static weapons. You can now drag them using the interaction menu, allowing you to move or rotate it, or use the "Rotate CCW" and "Rotate CW" shortcuts in the interaction menu, if you want to quickly adjust the angle of the weapon.
+
+
+### Magazine Repacking  
+*Part of: AGM_MagazineRepack*
+
+AGM adds magazine repacking functionality to the game. If you have 2 or more half-filled magazines of the same type in your inventory, you can use self-interaction menu >> Repack Magazines to consolidate them into fewer, filled magazines.
+
+The time it takes to repack depends on the amount of bullets that require repacking.
+
+
+### Map Tool  
+*Part of: AGM_Map*
+
+AGM adds a map tool to the game. To use it, simply put the item in your inventory and open your map. You might not initially see it, but if you zoom out you usually find it at the bottom left of the map (depends on the map).
+
+It scales with the map, so you can use the rulers on the side to measure distance. To drag it, use your mouse and to rotate it, use `Ctrl` + your mouse.
+
+This is extremely handy for e.g. marking a target that you know is x meters away to the SE or measuring the exact distance between two points of interest.
+
+
 ### Hearing Damage  
 *Part of: AGM_Hearing*
 
@@ -175,7 +270,7 @@ When hit, units start to lose blood depending on the severity of their wounds. O
 To stop the bleeding, the combat life saver needs to bandage every wounded limb. Unconscious units can be "woken up" with Epipens. Should a unit have lost a lot of blood, it might be necessary to replace the lost blood with a blood bag before being able to wake unconscious units up.
 There is also a random chance that a unit will wake up by himself after a while.
 
-Should a unit be in pain, materializing itself with a chromatic aberration screen effect, can be given morphine.
+Should a unit be in pain, materializing itself with a chromatic aberration screen effect, he can be given morphine.
 
 #### Treatment Procedure
 
@@ -207,3 +302,62 @@ You can also set individual units as medics by using the following init line:
 `this setVariable ["AGM_IsMedic", true];`
 
 You can also use this on vehicles, to turn them into medical vehicles.
+
+
+### Overheating & Weapon Jamming  
+*Part of: AGM_Overheating*
+
+With AGM, weapons increase in temperature with sustained fire and lose accuracy the hotter they get. With extreme temperatures the weapon becomes increasingly likely to jam. While this can happen with a cold weapon as well, it is extremely rare and usually only happens with machine guns after a few hundred rounds.
+
+You can check the temperature of your weapon using self-interaction menu >> Check Weapon Temperature. Should a jam occur, you can clear it using `Shift + R` (by default).
+
+With machine guns you also have the option to swap out a hot barrel for a new one. This requires you to have the spare barrel in your inventory and can be done using self-interaction menu >> Swap Barrel.
+
+
+### Checking Your Ammo  
+*Part of: AGM_Reload*
+
+With AGM, the standard ammo counter in the top right is hidden for infantry weapons, making it necessary to check your ammunition using `Ctrl + R` (by default) to get an estimation of the remaining rounds in your magazine. The same information will pop up after reloading.
+
+Keep in mind that in Arma you can check the ammo count of a weapon with transparent magazines by simply looking at it.
+
+
+### Weapon Resting  
+*Part of: AGM_Resting*
+
+AGM makes it possible to rest your weapon on various surfaces (like rocks, window sills etc.) and against walls and to deploy the bipod on weapons that have one.
+
+You can deploy your bipod or rest your weapon with `Tab` (by default) if there is a suitable surface available. If you move away from the surface, the weapon will automatically be unrested.
+
+Rested weapons have lower aimsway and recoil. Having a bipod increases that effect, but only if the surface you're resting on is below the weapon. If you rest your machine gun on the side of a wall, you just get the rested bonus even with a bipod.
+
+
+### The Vector Rangefinder  
+*Part of: AGM_Vector*
+
+AGM adds a realistic depiction of the Vector 21 to the game. Unlike other rangefinders, it doesn't just magically show you the range to your target, but in exchange allows you to do alot of things with it that the other choices in Arma do not offer. The Vector's functions include, but are not limited to:
+
+- Distance to a target
+- Azimuth to a target
+- Horizontal and vertical distance to a target
+- Distance between 2 targets
+- Angle between 2 targets
+- Switching between feet and meters
+- Switching between degrees and mils  
+...
+
+The Vector is controlled with 2 keys: the azimuth key and the range key; `Tab` and `R` by default. First you bring it up like every other binocular in the game and the, while looking through it you can access all the different functions.
+
+To show the range to a target, hold down `R` until a red circle appears, then release it.
+
+To show the azimuth to a target, simply how down `Tab`.
+
+If you want to use the more advanced functions of the vector, you can refer to the real-life manual [here](https://github.com/KoffeinFlummi/AGM/blob/master/.devfiles/Vector_USMC.pdf?raw=true).
+
+
+### Wind  
+*Part of: AGM_Wind*
+
+With AGM, wind influences the flight path of bullets and other projectiles and thus has to be accounted for. You can view the current strength of the wind either by opening you compass (You will see an arrow and text indicating roughly both wind and direction; This would be the equivalent of holding your finger up) or using the Kestrel.
+
+To use the Kestrel, you have to have it in your inventory. You can then access it using the self-interaction menu.
