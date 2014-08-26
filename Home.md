@@ -5,6 +5,8 @@ All the code is open-source, so everyone can contribute, or fork this repo and c
 
 Below you can find lists with the features that are already included. If you want to see what we have planned, simply look at the [feature requests on the issue tracker](https://github.com/KoffeinFlummi/AGM/issues?labels=feature+request&state=open).
 
+If you downloaded AGM, but have no idea where to start, visit [this page](https://github.com/KoffeinFlummi/AGM/wiki/Getting-Started).
+
 
 ***
 
