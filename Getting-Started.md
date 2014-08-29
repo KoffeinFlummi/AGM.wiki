@@ -1,4 +1,4 @@
-Downloaded AGM and have no idea where to start? This page serves as a document to help new players get started with things like the medical or fire control system.
+Downloaded AGM and have no idea where to start? This page serves as a document to help new players get started with things like the medical system, or how to change a tyre.
 
 #### Table Of Contents
 - [Introduction](#introduction)
