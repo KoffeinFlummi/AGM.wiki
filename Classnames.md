@@ -24,12 +24,19 @@ AGM_HandFlare_Yellow
 // added in 0.94
 AGM_M84
 ```
+
 ## Hearing
 
 ```
 AGM_EarBuds
 ```
 
+## Interaction
+
+```
+// added in 0.93
+AGM_CableTie
+```
 ## Logistics
 
 ```
