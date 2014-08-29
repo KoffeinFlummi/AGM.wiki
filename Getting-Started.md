@@ -4,6 +4,7 @@ Downloaded AGM and have no idea where to start? This page serves as a document t
 - [Introduction](#introduction)
 - [Attaching Throwables](#attaching-throwables)
 - [Backblast](#backblast)
+- [Ballistics](#ballistics)
 - [Explosives System](#explosives-system)
   - [Placing Explosives](#placing-explosives)
   - [Setting Off Explosives](#setting-off-explosives)
@@ -65,6 +66,19 @@ With AGM, AT weapons like the Titan or RPG create a backblast area behind them, 
 The backblast area is a cone-shaped area behind the rear end of the AT weapon, with the damage caused being dependent on the distance and angle to the shooter. The same also applies to the cone-shaped overpressure area in front of tank cannons.
 
 To avoid it, simply make sure that no one is behind you and that you have enough distance from any objects that might be behind you before firing.
+
+
+### Ballistics  
+*Part of: AGM_Ballistics*
+
+- real values for projectile muzzle velocity and estimated air friction
+- removes the exaggerated protection from bullets soldiers get from uniforms, especially from CSATs uniforms
+- removes malus NATO, some AAF and CSAT officers get vs explosion damage
+- tweaks protection values of plate carriers and vests against projectiles to more authentic levels
+- tweaks Sound Supressors to reflect a more realistic behavior
+- adds various ammunits types: AP (Armored piercing), SD (Sub-sonic) and IR-DIM (infrared tracers) in all common callibers
+- adds different Flash Supressors for almost all weapons
+- enables all MX variants to use 30 and 100 Round magazines respectively
 
 
 ### Explosives System  
