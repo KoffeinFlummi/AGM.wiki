@@ -360,11 +360,11 @@ AGM adds a realistic depiction of the Vector 21 rangefinder to the game. Unlike 
 - Switching between degrees and mils  
 ...
 
-The Vector is controlled with 2 keys: the azimuth key and the range key; `Tab` and `R` by default. First you bring it up like every other binocular in the game and the, while looking through it you can access all the different functions.
+The Vector is controlled with 2 keys: the azimuth key and the range key; `Tab` and `R` by default. First you bring it up like every other binocular in the game and then, while looking through it you can access all the different functions.
 
 To show the range to a target, hold down `R` until a red circle appears, then release it.
 
-To show the azimuth to a target, simply how down `Tab`.
+To show the azimuth to a target, simply hold down `Tab`.
 
 If you want to use the more advanced functions of the vector, you can refer to the real-life manual [here](https://github.com/KoffeinFlummi/AGM/blob/master/.devfiles/Vector_USMC.pdf?raw=true).
 
