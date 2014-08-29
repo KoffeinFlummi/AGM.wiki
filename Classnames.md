@@ -13,6 +13,14 @@ AGM_Clacker
 AGM_DefusalKit
 ```
 
+## Grenades
+```
+// added in 0.93
+AGM_HandFlare_Green
+AGM_HandFlare_Red
+AGM_HandFlare_White
+AGM_HandFlare_Yellow
+```
 ## Hearing
 
 ```
