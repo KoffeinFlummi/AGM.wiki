@@ -36,8 +36,7 @@ Downloaded AGM and have no idea where to start? This page serves as a document t
 
 ---
 
-### Introduction  
-*Part of: AGM_Attach*
+### Introduction
 
 Most functions that AGM adds can be accessed either over one of the two interaction menus or with a custom keybind.
 
