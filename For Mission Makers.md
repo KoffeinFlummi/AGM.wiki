@@ -27,7 +27,11 @@ AGM has a lot to offer for mission makers.
 
 When adding the "BlueForceTracking" to your mission it adds map markers to every group on the players side and refreshes them in certain configurable interval (in seconds). The module takes the group type into account and uses the proper NATO icon for each marker.
 
-`Default Interval: 5`
+**Settings:**
+
+1. Interval (Number)<br>
+How often the markers should be refreshed (in seconds).<br>
+`Default value: 5`
 
 [image map]
 
@@ -40,7 +44,11 @@ If you are worried that players haven't updated AGM to the version you're using 
 * Warn permanent
 * Kick
 
-`Default action: Warn once`
+**Settings:**
+
+1. Action (Option)<br>
+What to do with people who do not have the right PBOs.<br>
+`Default value: "Warn once"`
 
 ### 1.3 Fatigue System (deprecated)
 **Warning**
@@ -207,9 +215,9 @@ Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542
 <hr>
 
 ## 3. Mission Tools
-### 3.1 AGM Rally Points
 
-*Part of AGM_Respawn*
+### 3.1 AGM Rally Points
+*Part of: AGM_Respawn*
 
 AGM Rally Points is a two way teleport system between to positions. Usually this is used to transport units that have died during a mission back to the front line. The rally points are portrayed by flagpoles (West, East and Independant flagpoles are available) that have a "Base" and an "Exit" version.
 
