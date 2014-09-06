@@ -52,7 +52,7 @@ What to do with people who do not have the right PBOs.<br>
 
 ### 1.3 Fatigue System (deprecated)
 **Warning**
-*This module is deprecated and only in there not to break older missions that have used this module.*
+*This module is deprecated and only in there not to break older missions that have used this module. It will be removed in a future update.*
 
 ### 1.4 Interaction
 
@@ -174,6 +174,15 @@ AGM_Interaction_fnc_addInteractionSelf
 AGM_Interaction_fnc_removeInteraction
 AGM_Interaction_fnc_removeInteractionSelf
 ```
+
+
+```
+[object/object type, displayName, distance, condition, statement, showDisabled, priority] call AGM_Interaction_fnc_addInteraction;
+
+[displayName, condition, statement, showDisabled, priority] call AGM_Interaction_fnc_addSelfInteraction;
+```
+
+
 Example:
 ```javascript
 My_ID = ["Test action", {true}, "hint 'Test'", true] call AGM_Interaction_fnc_addInteractionSelf;
