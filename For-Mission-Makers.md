@@ -43,9 +43,13 @@ If you are worried that players haven't updated AGM to the version you're using 
 
 [image editor]
 
-This module allows you to set the distance (in meters) at which player name tags become visible.
+This module allows you to tweak the settings for player names tags.
 
-`Default distance: 5`
+**Settings**
+
+1. Player Names View Distance (Number)<br>
+Sets the distance (in meters) at which player name tags become visible.
+`Default value: 5`
 
 ### Medical System
 
