@@ -3,7 +3,7 @@ AGM has a lot to offer for mission makers.
 #### Table of contents
 
 1. [Modules](#modules)
-  1. [BlueForceTracking](#BlueForceTracking)
+  1. [BlueForceTracking](#blueforcetracking)
   2. [Check PBOs](#Check-PBOs)
   3. [Fatigue System (deprecated)](#Fatigue-System-(deprecated))
   4. [Interaction](#interaction)
