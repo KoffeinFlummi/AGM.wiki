@@ -19,8 +19,8 @@ AGM has a lot to offer for mission makers.
   6. [Replacing the setCaptive command](#replacing-the-setCaptive-command)
 3. [Mission Tools]
 
-## Modules
-### BlueForceTracking
+## 1. Modules
+### 1.1 BlueForceTracking
 
 [image editor]
 
@@ -30,7 +30,7 @@ When adding the "BlueForceTracking" to your mission it adds map markers to every
 
 [image map]
 
-### Check PBOs
+### 1.2 Check PBOs
 
 [image editor]
 
@@ -41,11 +41,11 @@ If you are worried that players haven't updated AGM to the version you're using 
 
 `Default action: Warn once`
 
-### Fatigue System (deprecated)
+### 1.3 Fatigue System (deprecated)
 **Warning**
 *This module is deprecated and only in there not to break older missions that have used this module.*
 
-### Interaction
+### 1.4 Interaction
 
 [image editor]
 
@@ -57,7 +57,7 @@ This module allows you to tweak the settings for player names tags.
 Sets the distance (in meters) at which player name tags become visible.<br>
 `Default value: 5`
 
-### Medical System
+### 1.5 Medical System
 
 [image editor]
 
@@ -96,7 +96,7 @@ Use one bandage to heal the entire body.<br>
 Allow all players to use chat while unconcious? Admin can always use the chat regardless.<br>
 `Default value: No`
 
-### Respawn System
+### 1.6 Respawn System
 
 [image editor]
 
@@ -114,15 +114,16 @@ Remove player bodies after respawn.<br>
 The amount of time (in seconds) after that a unit's body gets removed.<br>
 `Default value: 90`
 
-### LSD Vehicles
+### 1.7 LSD Vehicles
 
-And then there's the "LSD Vehicles" that does 'something' to all vehicles synced to that module.
+And then there's the "LSD Vehicles" module &hellip; it does 'something' to all vehicles synced to that module.
 http://youtu.be/X3e0LTexEok
 
+<hr>
 
-## Scripting Functions
+## 2. Scripting Functions
 
-### Defining a unit as a medic
+### 2.1 Defining a unit as a medic
 
 You can also set individual units as medics by using the following init line:
 
@@ -131,14 +132,14 @@ You can also set individual units as medics by using the following init line:
 You can also use this on vehicles, to turn them into medical vehicles.
 
 
-### Defining a unit as an EOD
+### 2.2 Defining a unit as an EOD
 
 You can set individual units as EOD by using the following init line:
 
 `this setVariable ["AGM_IsEOD", true];`
 
 
-### Defining a unit as a pilot
+### 2.3 Defining a unit as a pilot
 
 You can define set the g-loc resistance setting for any given unit by using the following init line:
 
@@ -147,12 +148,12 @@ You can define set the g-loc resistance setting for any given unit by using the 
 were `0.75` is the default value used for Arma3 pilot classes.
 
 
-### Allowing objects to be draggable
+### 2.4 Allowing objects to be draggable
 
 Put `[this, false] call AGM_Drag_fnc_makeDraggable;` on the init field of the object.
 
 
-### Adding custom options to interaction menus
+### 2.5 Adding custom options to interaction menus
 
 It is possible to add your own actions to the Interaction and Self Interaction Menu.
 ```javascript
@@ -182,7 +183,7 @@ if (isServer) then {
 };
 ```
 
-### Replacing the setCaptive command
+### 2.6 Replacing the setCaptive command
 
 Q: I am told setCaptive is not working because of AGM. Is this true and what pbo do I need to remove to fix this?
 
@@ -201,3 +202,9 @@ _isHandcuffed = "MyTag_Handcuffed" in ([_unit] call AGM_Interaction_fnc_getCapti
 ```
 
 Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542 (requires AGM v0.93)
+
+<hr>
+
+## 3. Mission Tools
+### 3.1 AGM Rally Points
+*Part of AGM_Respawn*
