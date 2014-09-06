@@ -4,18 +4,18 @@ AGM has a lot to offer for mission makers.
 
 1. [Modules](#modules)
   1. [BlueForceTracking](#blueforcetracking)
-  2. [Check PBOs](#Check-PBOs)
-  3. [Fatigue System (deprecated)](#Fatigue-System-(deprecated))
+  2. [Check PBOs](#check-pbos)
+  3. [Fatigue System (deprecated)](#fatigue-system-(deprecated))
   4. [Interaction](#interaction)
   5. [Medical System](#medical-system)
   6. [Respawn System](#respawn-system)
   7. [LSD Vehicles](#lsd-vehicles)
 2. [Scripting functions](#scripting-functions)
-  1. [Defining a unit as a medic](#Defining-a-unit-as-a-medic)
-  2. [Defining a unit as an EOD](#Defining-a-unit-as-an-EOD)
-  3. [Defining a unit as a pilot](#Defining-a-unit-as-a-pilot)
-  4. [Allowing objects to be draggable](#Allowing-objects-to-be-draggable)
-  5. [Adding custom options to interaction menus](#Adding-custom-options-to-interaction-menus)
+  1. [Defining a unit as a medic](#defining-a-unit-as-a-medic)
+  2. [Defining a unit as an EOD](#defining-a-unit-as-an-eod)
+  3. [Defining a unit as a pilot](#defining-a-unit-as-a-pilot)
+  4. [Allowing objects to be draggable](#allowing-objects-to-be-draggable)
+  5. [Adding custom options to interaction menus](#adding-custom-options-to-interaction-menus)
 3. [Mission Tools]
 
 ## Modules
