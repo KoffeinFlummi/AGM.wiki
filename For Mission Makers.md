@@ -45,10 +45,10 @@ If you are worried that players haven't updated AGM to the version you're using 
 
 This module allows you to tweak the settings for player names tags.
 
-**Settings**
+**Settings:**
 
 1. Player Names View Distance (Number)<br>
-Sets the distance (in meters) at which player name tags become visible.
+Sets the distance (in meters) at which player name tags become visible.<br>
 `Default value: 5`
 
 ### Medical System
@@ -97,6 +97,7 @@ Allow all players to use chat while unconcious? Admin can always use the chat re
 The "Respawn System" enables players to respawn with the gear they had before dying and to remove bodies of players after a configurable interval (in seconds).
 
 **Settings:**
+
 1. Save Gear? (Boolean)<br>
 Respawn with the gear a player had just before his death.<br>
 `Default value: No`
