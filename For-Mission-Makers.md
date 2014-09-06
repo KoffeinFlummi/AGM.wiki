@@ -2,22 +2,23 @@ AGM has a lot to offer for mission makers.
 
 #### Table of contents
 
-1. [Modules](#modules)
-  1. [BlueForceTracking](#blueforcetracking)
-  2. [Check PBOs](#check-pbos)
-  3. [Fatigue System (deprecated)](#fatigue-system-(deprecated))
-  4. [Interaction](#interaction)
-  5. [Medical System](#medical-system)
-  6. [Respawn System](#respawn-system)
-  7. [LSD Vehicles](#lsd-vehicles)
-2. [Scripting functions](#scripting-functions)
-  1. [Defining a unit as a medic](#defining-a-unit-as-a-medic)
-  2. [Defining a unit as an EOD](#defining-a-unit-as-an-eod)
-  3. [Defining a unit as a pilot](#defining-a-unit-as-a-pilot)
-  4. [Allowing objects to be draggable](#allowing-objects-to-be-draggable)
-  5. [Adding custom options to interaction menus](#adding-custom-options-to-interaction-menus)
-  6. [Replacing the setCaptive command](#replacing-the-setCaptive-command)
-3. [Mission Tools]
+1. [Modules](#1-modules)
+  1. [BlueForceTracking](#11-blueforcetracking)
+  2. [Check PBOs](#12-check-pbos)
+  3. [Fatigue System (deprecated)](#13-fatigue-system-(deprecated))
+  4. [Interaction](#14-interaction)
+  5. [Medical System](#15-medical-system)
+  6. [Respawn System](#16-respawn-system)
+  7. [LSD Vehicles](#17-lsd-vehicles)
+2. [Scripting functions](#2-scripting-functions)
+  1. [Defining a unit as a medic](#21-defining-a-unit-as-a-medic)
+  2. [Defining a unit as an EOD](#22-defining-a-unit-as-an-eod)
+  3. [Defining a unit as a pilot](#23-defining-a-unit-as-a-pilot)
+  4. [Allowing objects to be draggable](#24-allowing-objects-to-be-draggable)
+  5. [Adding custom options to interaction menus](#25-adding-custom-options-to-interaction-menus)
+  6. [Replacing the setCaptive command](#26-replacing-the-setCaptive-command)
+3. [Mission Tools](#3-mission-tools)
+  1. [AGM Rally Points](#31-agm-rally-points)
 
 ## 1. Modules
 ### 1.1 BlueForceTracking
@@ -207,4 +208,30 @@ Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542
 
 ## 3. Mission Tools
 ### 3.1 AGM Rally Points
+
 *Part of AGM_Respawn*
+
+AGM Rally Points is a two way teleport system between to positions. Usually this is used to transport units that have died during a mission back to the front line. The rally points are portrayed by flagpoles (West, East and Independant flagpoles are available) that have a "Base" and an "Exit" version.
+
+They can be found in the editor under: "Empty" >> "AGM Respawn"
+
+**Classnames:**
+* `AGM_Rallypoint_West`, `AGM_RallypointExit_West`
+* `AGM_Rallypoint_East`, `AGM_RallypointExit_East`
+* `AGM_Rallypoint_Independent`, `AGM_RallypointExit_Independent`
+
+Using the Interaction Menu on a rally point offers the ability to teleport from one flagpole to the other flagpole and vice versa.
+
+If you want to change the texture of the flag use this line:
+```javascript
+this setFlagTexture 'path\to\my\texture\my_awesome_clan_logo.paa';
+```
+
+*Note: You can't place more than one rally point of the same type.*
+
+
+**Unconfirmed**
+
+It is possible to move the rally point exit using the Self Interaction Menu. To enable units to move them add this to the unit's init line:
+
+`this setVariable ['AGM_canMoveRallypoint', true];`
