@@ -53,7 +53,7 @@ This module allows you to set the distance (in meters) at which player name tags
 
 When using the medical system AGM offers you probably want to fine tune some aspects of the wounding, healing or gameplay mechanics and fit them to your needs. The "Medical System" module offers a lot of settings to do just that.
 
-The following is a list of all the settings you can change:
+**Settings:**
 
 1. Bleeding Speed Coefficient (Number)<br>
 Multiplier for the rate of bleeding.<br>
@@ -82,4 +82,28 @@ Make unconscious units invulnerable.<br>
 9. Single Bandage (Boolean)<br>
 Use one bandage to heal the entire body.<br>
 `Default value: No`
+10. Unconscious can chat? (Boolean)<br>
+Allow all players to use chat while unconcious? Admin can always use the chat regardless.<br>
+`Default value: No`
 
+### Respawn System
+
+[image editor]
+
+The "Respawn System" enables players to respawn with the gear they had before dying and to remove bodies of players after a configurable interval (in seconds).
+
+**Settings:**
+1. Save Gear? (Boolean)<br>
+Respawn with the gear a player had just before his death.<br>
+`Default value: No`
+2. Remove bodies? (Boolean)<br>
+Remove player bodies after respawn.<br>
+`Default value: No`
+3. Time to remove bodies. (Number)<br>
+The amount of time (in seconds) after that a unit's body gets removed.<br>
+`Default value: 90`
+
+### LSD Vehicles
+
+And then there's the "LSD Vehicles" that does 'something' to all vehicles synced to that module.
+http://youtu.be/X3e0LTexEok
