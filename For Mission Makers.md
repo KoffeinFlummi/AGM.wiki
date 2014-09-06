@@ -1,17 +1,22 @@
 AGM has a lot to offer for mission makers.
 
-### Table of contents
+#### Table of contents
 
-1. Modules
-  1. BlueForceTracking
-  2. Check PBOs
-  3. Fatigue System (deprecated)
-  4. Interaction
-  5. Medical System
-  6. Respawn System
-  7. LSD Vehicles
-2. Scripting functions
-3. Mission Tools
+1. [Modules](#modules)
+  1. [BlueForceTracking](#BlueForceTracking)
+  2. [Check PBOs](#Check-PBOs)
+  3. [Fatigue System (deprecated)](#Fatigue-System-(deprecated))
+  4. [Interaction](#interaction)
+  5. [Medical System](#medical-system)
+  6. [Respawn System](#respawn-system)
+  7. [LSD Vehicles](#lsd-vehicles)
+2. [Scripting functions](#scripting-functions)
+  1. [Defining a unit as a medic](#Defining-a-unit-as-a-medic)
+  2. [Defining a unit as an EOD](#Defining-a-unit-as-an-EOD)
+  3. [Defining a unit as a pilot](#Defining-a-unit-as-a-pilot)
+  4. [Allowing objects to be draggable](#Allowing-objects-to-be-draggable)
+  5. [Adding custom options to interaction menus](#Adding-custom-options-to-interaction-menus)
+3. [Mission Tools]
 
 ## Modules
 ### BlueForceTracking
@@ -112,3 +117,66 @@ The amount of time (in seconds) after that a unit's body gets removed.<br>
 
 And then there's the "LSD Vehicles" that does 'something' to all vehicles synced to that module.
 http://youtu.be/X3e0LTexEok
+
+
+## Scripting Functions
+
+### Defining a unit as a medic
+
+You can also set individual units as medics by using the following init line:
+
+`this setVariable ["AGM_IsMedic", true];`
+
+You can also use this on vehicles, to turn them into medical vehicles.
+
+
+### Defining a unit as an EOD
+
+You can set individual units as EOD by using the following init line:
+
+`this setVariable ["AGM_IsEOD", true];`
+
+
+### Defining a unit as a pilot
+
+You can define set the g-loc resistance setting for any given unit by using the following init line:
+
+`this setVariable ["AGM_GForceCoef", 0.75];`
+
+were `0.75` is the default value used for Arma3 pilot classes.
+
+
+### Allowing objects to be draggable
+
+Put `[this, false] call AGM_Drag_fnc_makeDraggable;` on the init field of the object.
+
+
+### Adding custom options to interaction menus
+
+It is possible to add your own actions to the Interaction and Self Interaction Menu.
+```javascript
+// Those will return an ID.
+AGM_Interaction_fnc_addInteraction
+AGM_Interaction_fnc_addInteractionSelf
+
+// The ID can be used to remove an action.
+AGM_Interaction_fnc_removeInteraction
+AGM_Interaction_fnc_removeInteractionSelf
+```
+Example:
+```javascript
+My_ID = ["Test action", {true}, "hint 'Test'", true] call AGM_Interaction_fnc_addInteractionSelf;
+
+[My_ID] call AGM_Interaction_fnc_removeInteractionSelf;
+```
+
+To decrease traffic in MP the conditions and statements used with `AGM_Interaction_fnc_addInteraction` should be compiled on every machine on mission start.
+
+```javascript
+My_Condition = {...};
+My_Script = {...};
+...
+if (isServer) then {
+  [tank_A, "My action name", 10, "My_Condition", "My_Script", 0] call AGM_Interaction_fnc_addInteraction;
+};
+```

@@ -50,7 +50,7 @@ If a certain item is mentioned here, it can most likely found in the "[AGM] Misc
 All the different functions will be explained below, in alphabetical order. It will also tell you the containing PBO for every feature, so you know e.g. what to remove if you don't like a feature.
 
 
-### Attaching Throwables  
+### Attaching Throwables
 *Part of: AGM_Attach*
 
 You can attach certain throwables like chemlights and IR strobes to your body. This is useful to identify yourself at night to prevent friendly-fire incidents. To do so, use the self-interaction menu, select "Attach" and choose the item you want to attach to yourself.
@@ -58,7 +58,7 @@ You can attach certain throwables like chemlights and IR strobes to your body. T
 Once something is attached to you, there is a "Detach" option in the self-interaction menu to remove the item again.
 
 
-### Backblast  
+### Backblast
 *Part of: AGM_Backblast*
 
 With AGM, AT weapons like the Titan or RPG create a backblast area behind them, wounding and even killing units standing behind the AT weapon at the moment of firing. The shooter himself can also be wounded if he is standing with his back too close to a wall.
@@ -68,7 +68,7 @@ The backblast area is a cone-shaped area behind the rear end of the AT weapon, w
 To avoid it, simply make sure that no one is behind you and that you have enough distance from any objects that might be behind you before firing.
 
 
-### Ballistics  
+### Ballistics
 *Part of: AGM_Ballistics*
 
 - real values for projectile muzzle velocity and estimated air friction
@@ -81,7 +81,7 @@ To avoid it, simply make sure that no one is behind you and that you have enough
 - enables all MX variants to use 30 and 100 Round magazines respectively
 
 
-### Explosives System  
+### Explosives System
 *Part of: AGM_Explosives*
 
 The explosives system completely replaces the system currently in place in Arma. The main elements it introduces are:
@@ -95,11 +95,11 @@ The explosives system completely replaces the system currently in place in Arma.
 
 To place a charge or mine you have in your inventory, select the self-interaction menu and choose "Place". You will then see a list of all the different explosives you have on you. Choose the one you want to place. You will then see a box prompting you to choose a trigger type. The options here depend on the type of explosive, but these are the most common ones:
 
-- **M57 Firing Device** (only available when you have one in your inventory)  
+- **M57 Firing Device** (only available when you have one in your inventory)
 Enables remote detonation up to ~100m.
-- **Timer**  
+- **Timer**
 Enables you to choose a time between a few seconds and 15m for the charge to go off.
-- **Pressure Plate / Magnetic Trigger**  
+- **Pressure Plate / Magnetic Trigger**
 Triggers the explosive once something/someone drives over/steps on it.
 
 For the M4 SLAM, you can choose between 2 additional modes: Side Attack and Bottom Attack. In side attack, the slam essentially works like an RPG that's triggered when something drives by, while in bottom attack it works more like a traditional landmine.
@@ -119,7 +119,7 @@ If you have placed a remotely triggered explosive, you can detonate it using the
 If you want to defuse a mine or charge, approach it as much as you can and then open the **self**-interaction menu (this is due to a technicality in Arma) and choose the "Defuse" option. To do so, you must have a defusal kit in your inventory; not the normal toolkit.
 
 
-### Fire Control System  
+### Fire Control System
 *Part of: AGM_FireControlSystem*
 
 AGM's fire control system allows gunners in tanks, heavy APCs and helicopters to easily engage stationary and moving targets.
@@ -145,7 +145,7 @@ To engage moving targets, aim at the target, press down the `Lase Target` key an
 Keep in mind that in order to hit a moving vehicle, it needs to have a constant speed and direction. If your target is driving in circles or constantly stopping, you might be better off manually leading the target.
 
 
-### G-Forces  
+### G-Forces
 *Part of: AGM_GForces*
 
 AGM adds G-force simulation to jets and helicopters (although it rarely becomes an issue in helicopters). This manifests itself as a tunnel vision effect when flying tight turns (black for positive g-force; red for negative g-force).
@@ -155,7 +155,7 @@ If you're pulling too many Gs (and you're using AGM's medical system), you will 
 This effect is reduced both by pilot training (a jet pilot unit is less prone to g-forces than a normal rifleman) and by the uniform you're wearing (a proper pressure suit reduces the effect of positive g-force).
 
 
-### Goggle System  
+### Goggle System
 *Part of: AGM_Goggles*
 
 With AGM, the glasses you're wearing have an effect on your vision. Most of them just slightly colour your vision, while others (like the diving goggles) obscure your screen slightly.
@@ -163,69 +163,45 @@ With AGM, the glasses you're wearing have an effect on your vision. Most of them
 The Goggles System also adds dust effects caused by helicopters, explosions and gunfire. You can clean your glasses using `Ctrl + Shift + T` (by default).
 
 
-### Grenade Throw Modes  
+### Grenade Throw Modes
 *Part of: AGM_Grenades*
 
 To change grenade throwing modes, use `Alt + G` (by default). There are 4 options:
-- **Normal Throw**  
+- **Normal Throw**
 Just like normal Arma.
-- **High Throw**  
+- **High Throw**
 Throws the grenade in a high arc, to allow lobbing grenades over walls right in front of you etc.
-- **Drop Grenade**  
+- **Drop Grenade**
 ...
-- **Precise Throw**  
+- **Precise Throw**
 In this mode, the arc of the grenade starts in a straight line instead of an arbitrary upwards arc. This makes it easier to predict where the grenade is going to go. It does **not** magically make the grenade hit where you're aiming.
 
 
-### Hearing Damage  
+### Hearing Damage
 *Part of: AGM_Hearing*
 
 AGM adds (temporary!) hearing damage caused by explosions and high-caliber gun fire. To mitigate that, pick up some earplugs and equip them using "Earplugs In" in the self-interaction menu.
 
 
-### Interaction  
+### Interaction
 *Part of: AGM_Interaction*
 
 There are various little ways to interact with others in AGM to be found in the (self-)interaction menu, like the following:
 
-- **Tapping on someones shoulder**  
+- **Tapping on someones shoulder**
 interaction menu >> Tap Shoulder
-- **Gestures**  
+- **Gestures**
 self-interaction menu >> Gestures >> Hi / Cover / Stop ...
-- **Group Management**  
-self-interaction menu >> Group Management >> Leave Group / Become Leader ...  
+- **Group Management**
+self-interaction menu >> Group Management >> Leave Group / Become Leader ...
 interaction menu >> Join Group
-- **Team Management**  
+- **Team Management**
 self-interaction menu >> Team Management >> Join Fireteam Red / Leave Fireteam ...
 
 #### For Mission makers
-It is possible to add your own actions to the Interaction and Self Interaction Menu.
-```javascript
-// Those will return an ID.
-AGM_Interaction_fnc_addInteraction
-AGM_Interaction_fnc_addInteractionSelf
 
-// The ID can be used to remove an action.
-AGM_Interaction_fnc_removeInteraction
-AGM_Interaction_fnc_removeInteractionSelf
-```
-Example:
-```javascript
-My_ID = ["Test action", {true}, "hint 'Test'", true] call AGM_Interaction_fnc_addInteractionSelf;
 
-[My_ID] call AGM_Interaction_fnc_removeInteractionSelf;
-
-// Note: To decrease traffic in MP the conditions and statements used with "AGM_Interaction_fnc_addInteraction" should be compiled on every machine on mission start.
-
-My_Condition = {...};
-My_Script = {...};
-...
-if (isServer) then {
-  [tank_A, "My action name", 10, "My_Condition", "My_Script", 0] call AGM_Interaction_fnc_addInteraction;
-};
-```
-
-### Captivity System  
+### Captivity System
 *Part of: AGM_Interaction*
 
 With AGM, you can take people prisoner using the "Take Prisoner" option in the interaction menu. To have that option, you need to have cable ties on you.
@@ -235,7 +211,7 @@ Once you've taken someone prisoner, you can escort them around using "Escort Pri
 You can free them again using the "Free Prisoner" option in the interaction menu, but you won't get the cable ties back, so make sure to pack enough.
 
 
-### Logistics  
+### Logistics
 *Part of (you guessed it): AGM_Logistics*
 
 AGM's logistics system adds or changes various aspects to/of the way Arma handles cargo, maintenance and vehicle refueling:
@@ -257,7 +233,7 @@ To unload vehicle cargo, use the Unload option in the interaction menu of the ve
 
 #### Repairing Vehicles
 
-Repairing a vehicle has been split into two parts (for ground vehicles):  
+Repairing a vehicle has been split into two parts (for ground vehicles):
 - Repairing wheels/tracks
 - Repairing parts like the engine, fuel tank, the hull of the vehicle
 
@@ -286,7 +262,7 @@ Since jerrycans would be a bit small to refuel a tank, you can just directly use
 AGM's Logistics system also adds a few ways to manipulate static weapons. You can now drag them using the interaction menu, allowing you to move or rotate it, or use the "Rotate CCW" and "Rotate CW" shortcuts in the interaction menu, if you want to quickly adjust the angle of the weapon.
 
 
-### Magazine Repacking  
+### Magazine Repacking
 *Part of: AGM_MagazineRepack*
 
 AGM adds magazine repacking functionality to the game. If you have 2 or more half-filled magazines of the same type in your inventory, you can use self-interaction menu >> Repack Magazines to consolidate them into fewer, filled magazines.
@@ -294,7 +270,7 @@ AGM adds magazine repacking functionality to the game. If you have 2 or more hal
 The time it takes to repack depends on the amount of bullets that require repacking.
 
 
-### Map Tool  
+### Map Tool
 *Part of: AGM_Map*
 
 AGM adds a map tool to the game. To use it, simply put the item in your inventory and open your map. You might not initially see it, but if you zoom out you usually find it at the bottom left of the map (depends on the map).
@@ -304,7 +280,7 @@ It scales with the map, so you can use the rulers on the side to measure distanc
 This is extremely handy for e.g. marking a target that you know is x meters away to the SE or measuring the exact distance between two points of interest.
 
 
-### Medical System  
+### Medical System
 *Part of: AGM_Medical*
 
 AGM's medical system is quite a bit more complex than Arma's default system, but not really difficult to grasp.
@@ -330,35 +306,30 @@ Should a unit be in pain, materializing itself with a chromatic aberration scree
 
 The standard procedure for an unconscious casualty:
 
-- **Get the unit out of harms way.**  
+- **Get the unit out of harms way.**
 This can either be done using a fireman's carry, or simply dragging the unit. Units can also be loaded into vehicles with free passenger seats by interacting with the vehicle while carrying/dragging a unit. If you load a bleeding unit into a medical vehicle, they will not lose blood while they remain in the vehicle.
 
-- **Diagnose the unit.**  
+- **Diagnose the unit.**
 Find out what is wrong with the patient using the diagnose function.
 
-- **Bandage.**  
+- **Bandage.**
 Bandage any wounds, prioritizing heavy injuries over lighter ones, to stop the bloodloss.
 
-- **Compensate for bloodloss.**  
+- **Compensate for bloodloss.**
 This is rarely necessary, but if the unit has lost a lot of blood, replace it with a blood bag. This usually can only be done by medics.
 
-- **Apply epinephrine.**  
+- **Apply epinephrine.**
 Use an epipen on the unit to wake him up. This usually can only be done by medics.
 
-- **Administer morphine.**  
+- **Administer morphine.**
 Should the unit still be in pain, administer an injection of morphine. More than 3 injections in a short time could potentially cause the patient to overdose and die.
 
 #### Customization
 
-As the mission designer, you can place the medical module (Modules > AGM > Medical System) to customize a variety of things, like the bleeding speed, or whether or not non-medics should be allowed to use everything.
-
-You can also set individual units as medics by using the following init line:  
-`this setVariable ["AGM_IsMedic", true];`
-
-You can also use this on vehicles, to turn them into medical vehicles.
+As the mission designer, you can place the medical module (Modules > AGM > Medical System) to customize a variety of things, like the bleeding speed, or whether or not non-medics should be allowed to use everything. For more information check the [For Mission Makers](https://github.com/KoffeinFlummi/AGM/wiki/For-Mission-Makers) page.
 
 
-### Overheating & Weapon Jamming  
+### Overheating & Weapon Jamming
 *Part of: AGM_Overheating*
 
 With AGM, weapons increase in temperature with sustained fire and lose accuracy the hotter they get. With extreme temperatures the weapon becomes increasingly likely to jam. While this can happen with a cold weapon as well, it is extremely rare and usually only happens with machine guns after a few hundred rounds.
@@ -368,7 +339,7 @@ You can check the temperature of your weapon using self-interaction menu >> Chec
 With machine guns you also have the option to swap out a hot barrel for a new one. This requires you to have the spare barrel in your inventory and can be done using self-interaction menu >> Swap Barrel.
 
 
-### Checking Your Ammo  
+### Checking Your Ammo
 *Part of: AGM_Reload*
 
 With AGM, the standard ammo counter in the top right is hidden for infantry weapons, making it necessary to check your ammunition using `Ctrl + R` (by default) to get an estimation of the remaining rounds in your magazine. The same information will pop up after reloading.
@@ -376,7 +347,7 @@ With AGM, the standard ammo counter in the top right is hidden for infantry weap
 Keep in mind that in Arma you can check the ammo count of a weapon with transparent magazines by simply looking at it.
 
 
-### Weapon Resting  
+### Weapon Resting
 *Part of: AGM_Resting*
 
 AGM makes it possible to rest your weapon on various surfaces (like rocks, window sills etc.) and against walls and to deploy the bipod on weapons that have one.
@@ -386,7 +357,7 @@ You can deploy your bipod or rest your weapon with `Tab` (by default) if there i
 Rested weapons have lower aimsway and recoil. Having a bipod increases that effect, but only if the surface you're resting on is below the weapon. If you rest your machine gun on the side of a wall, you just get the rested bonus even with a bipod.
 
 
-### Vector 21  
+### Vector 21
 *Part of: AGM_Vector*
 
 AGM adds a realistic depiction of the Vector 21 rangefinder to the game. Unlike other rangefinders, it doesn't just magically show you the range to your target, but in exchange allows you to do alot of things with it that the other choices in Arma do not offer. The Vector's functions include, but are not limited to:
@@ -397,7 +368,7 @@ AGM adds a realistic depiction of the Vector 21 rangefinder to the game. Unlike 
 - Distance between 2 targets
 - Angle between 2 targets
 - Switching between feet and meters
-- Switching between degrees and mils  
+- Switching between degrees and mils
 ...
 
 The Vector is controlled with 2 keys: the azimuth key and the range key; `Tab` and `R` by default. First you bring it up like every other binocular in the game and then, while looking through it you can access all the different functions.
@@ -409,7 +380,7 @@ To show the azimuth to a target, simply hold down `Tab`.
 If you want to use the more advanced functions of the vector, you can refer to the real-life manual [here](https://github.com/KoffeinFlummi/AGM/blob/master/.devfiles/Vector_USMC.pdf?raw=true).
 
 
-### Wind  
+### Wind
 *Part of: AGM_Wind*
 
 With AGM, wind influences the flight path of bullets and other projectiles and thus has to be accounted for. You can view the current strength of the wind either by opening you compass (You will see an arrow and text indicating roughly both wind and direction; This would be the equivalent of holding your finger up) or using the Kestrel.
