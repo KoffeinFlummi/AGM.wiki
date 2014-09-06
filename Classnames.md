@@ -2,6 +2,35 @@ Classnames for all items, magazines, boxes etc. AGM adds.
 
 # List
 
+## Ballistics
+
+```
+AGM_30Rnd_65x39_caseless_mag_Tracer_Dim
+AGM_30Rnd_65x39_caseless_mag_SD
+AGM_30Rnd_65x39_caseless_mag_AP
+
+AGM_30Rnd_65x39_caseless_green_mag_Tracer_Dim
+AGM_30Rnd_65x39_caseless_green_mag_SD
+AGM_30Rnd_65x39_caseless_green_mag_AP
+
+AGM_30Rnd_556x45_Stanag_Tracer_Dim
+AGM_30Rnd_556x45_Stanag_SD
+AGM_30Rnd_556x45_Stanag_AP
+
+AGM_20Rnd_762x51_Mag_Tracer
+AGM_20Rnd_762x51_Mag_Tracer_Dim
+AGM_20Rnd_762x51_Mag_SD
+AGM_20Rnd_762x51_Mag_AP
+AGM_20Rnd_762x51_Mag_LR
+
+// added in 0.94
+AGM_muzzle_mzls_H
+AGM_muzzle_mzls_B
+AGM_muzzle_mzls_L
+AGM_muzzle_mzls_smg_01
+AGM_muzzle_mzls_smg_02
+```
+
 ## Core
 
 ```
@@ -13,6 +42,9 @@ AGM_Box_Misc
 // added in 0.93
 AGM_Clacker
 AGM_DefusalKit
+
+// added in 0.94
+AGM_M26_Clacker
 ```
 
 ## Grenades
@@ -48,29 +80,13 @@ AGM_UAVBattery
 AGM_JerryCan
 AGM_SpareTrack
 AGM_SpareWheel
+
+// added in 0.94
+AGM_SandbagBarrier_Crate
+AGM_RazorWire_Crate
 ```
 
-## Magazines
 
-```
-AGM_30Rnd_65x39_caseless_mag_Tracer_Dim
-AGM_30Rnd_65x39_caseless_mag_SD
-AGM_30Rnd_65x39_caseless_mag_AP
-
-AGM_30Rnd_65x39_caseless_green_mag_Tracer_Dim
-AGM_30Rnd_65x39_caseless_green_mag_SD
-AGM_30Rnd_65x39_caseless_green_mag_AP
-
-AGM_30Rnd_556x45_Stanag_Tracer_Dim
-AGM_30Rnd_556x45_Stanag_SD
-AGM_30Rnd_556x45_Stanag_AP
-
-AGM_20Rnd_762x51_Mag_Tracer
-AGM_20Rnd_762x51_Mag_Tracer_Dim
-AGM_20Rnd_762x51_Mag_SD
-AGM_20Rnd_762x51_Mag_AP
-AGM_20Rnd_762x51_Mag_LR
-```
 
 ## Map
 
