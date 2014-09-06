@@ -16,6 +16,7 @@ AGM has a lot to offer for mission makers.
   3. [Defining a unit as a pilot](#defining-a-unit-as-a-pilot)
   4. [Allowing objects to be draggable](#allowing-objects-to-be-draggable)
   5. [Adding custom options to interaction menus](#adding-custom-options-to-interaction-menus)
+  6. [Replacing the setCaptive command](#replacing-the-setCaptive-command)
 3. [Mission Tools]
 
 ## Modules
@@ -180,3 +181,23 @@ if (isServer) then {
   [tank_A, "My action name", 10, "My_Condition", "My_Script", 0] call AGM_Interaction_fnc_addInteraction;
 };
 ```
+
+### Replacing the setCaptive command
+
+Q: I am told setCaptive is not working because of AGM. Is this true and what pbo do I need to remove to fix this?
+
+A: Set captive is used in arma to prevent a unit from being shot at by the opposing faction. AGM, as other medical addons, needs it to ensure unconcious units are no longer attacked. To maintain compatibility between the different uses of the command, we have a special function to replace it on custom missions, which supports multiple simultaneous reasons for unit to be not shot at.
+
+Instead of using the vanilla setCaptive command, use the AGM variant. Syntax: (e.g. Handcuffing)
+```
+// to handcuff
+[this, "MyTag_Handcuffed", true] call AGM_Interaction_fnc_setCaptivityStatus;
+
+// to uncuff
+[this, "MyTag_Handcuffed", false] call AGM_Interaction_fnc_setCaptivityStatus;
+
+// is this unit handcuffed?
+_isHandcuffed = "MyTag_Handcuffed" in ([_unit] call AGM_Interaction_fnc_getCaptivityStatus);
+```
+
+Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542 (requires AGM v0.93)
