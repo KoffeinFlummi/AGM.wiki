@@ -17,6 +17,7 @@ AGM has a lot to offer for mission makers.
   4. [Allowing objects to be draggable](#24-allowing-objects-to-be-draggable)
   5. [Adding custom options to interaction menus](#25-adding-custom-options-to-interaction-menus)
   6. [Replacing the setCaptive command](#26-replacing-the-setCaptive-command)
+  7. [Allowing AI units to fall unconcious](#27-allowing-ai-units-to-fall-unconcious)
 3. [Mission Tools](#3-mission-tools)
   1. [AGM Rally Points](#31-agm-rally-points)
 
@@ -220,6 +221,14 @@ _isHandcuffed = "MyTag_Handcuffed" in ([_unit] call AGM_Interaction_fnc_getCapti
 ```
 
 Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542 (requires AGM v0.93)
+
+### 2.7 Allowing AI units to fall unconcious
+
+Normally unconciousness is only simulated on AGM for players, so AI units die instantly when knocked out. However, it is possible to enable unconciousness for certain AI units setting the following variable on init field:
+
+`this setVariable ["AGM_AllowUnconcious", true];`
+
+This is useful for AI teammates in SP and VIPs in Coop MP missions.
 
 <hr>
 
