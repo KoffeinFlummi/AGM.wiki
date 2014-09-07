@@ -198,9 +198,6 @@ interaction menu >> Join Group
 - **Team Management**
 self-interaction menu >> Team Management >> Join Fireteam Red / Leave Fireteam ...
 
-#### For Mission makers
-
-
 ### Captivity System
 *Part of: AGM_Interaction*
 
