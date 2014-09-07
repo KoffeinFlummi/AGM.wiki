@@ -28,7 +28,7 @@ AGM has a lot to offer for mission makers.
 
 [image editor]
 
-When adding the "BlueForceTracking" to your mission it adds map markers to every group on the players side and refreshes them in certain configurable interval (in seconds). The module takes the group type into account and uses the proper NATO icon for each marker.
+When adding the "BlueForceTracking" module to your mission it adds map markers to every group on the players side and refreshes them in certain configurable interval (in seconds). The module takes the group type into account and uses the proper NATO icon for each marker.
 
 **Settings:**
 
@@ -132,7 +132,7 @@ Allow all players to use chat while unconcious? Admin can always use the chat re
 
 [image editor]
 
-The "Respawn System" enables players to respawn with the gear they had before dying and to remove bodies of players after a configurable interval (in seconds).
+The "Respawn System" module enables players to respawn with the gear they had before dying and to remove bodies of players after a configurable interval (in seconds).
 
 **Settings:**
 
