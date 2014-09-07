@@ -5,11 +5,12 @@ AGM has a lot to offer for mission makers.
 1. [Modules](#1-modules)
   1. [BlueForceTracking](#11-blueforcetracking)
   2. [Check PBOs](#12-check-pbos)
-  3. [Fatigue System (deprecated)](#13-fatigue-system-(deprecated))
-  4. [Interaction](#14-interaction)
-  5. [Medical System](#15-medical-system)
-  6. [Respawn System](#16-respawn-system)
-  7. [LSD Vehicles](#17-lsd-vehicles)
+  3. [Explosive System](#13-explosive-system)
+  4. [Fatigue System (deprecated)](#14-fatigue-system-(deprecated))
+  5. [Interaction](#15-interaction)
+  6. [Medical System](#16-medical-system)
+  7. [Respawn System](#17-respawn-system)
+  8. [LSD Vehicles](#18-lsd-vehicles)
 2. [Scripting functions](#2-scripting-functions)
   1. [Defining a unit as a medic](#21-defining-a-unit-as-a-medic)
   2. [Defining a unit as an EOD](#22-defining-a-unit-as-an-eod)
@@ -23,6 +24,7 @@ AGM has a lot to offer for mission makers.
 
 ## 1. Modules
 ### 1.1 BlueForceTracking
+*Part of: AGM_Map*
 
 [image editor]
 
@@ -37,6 +39,7 @@ How often the markers should be refreshed (in seconds).<br>
 [image map]
 
 ### 1.2 Check PBOs
+*Part of: AGM_Core*
 
 [image editor]
 
@@ -51,11 +54,28 @@ If you are worried that players haven't updated AGM to the version you're using 
 What to do with people who do not have the right PBOs.<br>
 `Default value: "Warn once"`
 
-### 1.3 Fatigue System (deprecated)
+### 1.3 Explosive System
+*Part of: AGM_Explosive*
+
+[image editor]
+
+The "Explosive System" module lets you tweak the settings for the new explosive system that AGM introduces.
+
+**Settings:**
+
+1. Require explosive specialists? (Boolean)<br>
+Require explosive specialists to disable explosives.<br>
+`Default value: No`
+2. Punish non-specialists? (Boolean)<br>
+Increase the time it takes to complete actions for non-specialists.<br>
+`Default value: Yes`
+
+### 1.4 Fatigue System (deprecated)
 **Warning**
 *This module is deprecated and only in there not to break older missions that have used this module. It will be removed in a future update.*
 
-### 1.4 Interaction
+### 1.5 Interaction
+*Part of: AGM_Interaction*
 
 [image editor]
 
@@ -67,7 +87,8 @@ This module allows you to tweak the settings for player names tags.
 Sets the distance (in meters) at which player name tags become visible.<br>
 `Default value: 5`
 
-### 1.5 Medical System
+### 1.6 Medical System
+*Part of: AGM_Medical*
 
 [image editor]
 
@@ -106,7 +127,8 @@ Use one bandage to heal the entire body.<br>
 Allow all players to use chat while unconcious? Admin can always use the chat regardless.<br>
 `Default value: No`
 
-### 1.6 Respawn System
+### 1.7 Respawn System
+*Part of: AGM_Respawn*
 
 [image editor]
 
@@ -124,7 +146,8 @@ Remove player bodies after respawn.<br>
 The amount of time (in seconds) after that a unit's body gets removed.<br>
 `Default value: 90`
 
-### 1.7 LSD Vehicles
+### 1.8 LSD Vehicles
+*Part of: AGM_Core*
 
 And then there's the "LSD Vehicles" module &hellip; it does 'something' to all vehicles synced to that module.
 http://youtu.be/X3e0LTexEok
