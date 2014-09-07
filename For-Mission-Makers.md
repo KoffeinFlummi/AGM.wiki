@@ -281,6 +281,7 @@ this setFlagTexture 'path\to\my\texture\my_awesome_clan_logo.paa';
 
 **Unconfirmed**
 
-It is possible to move the rally point exit using the Self Interaction Menu. To enable units to move them add this to the unit's init line:
+Team leaders are able to move the rally point exit using the Self Interaction Menu. 
+To enable other units to move them add this to the unit's init line:
 
-`this setVariable ['AGM_canMoveRallypoint', true];`
+`this setVariable ['AGM_canMoveRallypoint', true, true];`
