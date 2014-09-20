@@ -1,5 +1,10 @@
 Want to make sure that your mod works with AGM features, or want to prevent it from colliding with an addon of yours? Read on.
 
+#### Table of contents
+* [Backblast & Cannon Overpressure Zone](#backblast--cannon-overpressure-zone)
+* [Fire Control System](#fire-control-system)
+* [Weapon Jamming and Overheating simulation](#weapon-jamming-and-overheating-simulation)
+* ["Deploy bipod" instead of resting]()
 
 ### Backblast & Cannon Overpressure Zone
 
@@ -46,7 +51,7 @@ By default, all weapons inheriting from `Rifle_Base_F` and `Rifle_Long_Base_F` w
 ```
 Some of these entries require AGM v0.94.
 
-### Have weapons "deploy bipod" instead of resting
+### "Deploy bipod" instead of resting
 
 This requires the addon makers to add a line to their weapons class.
 ```
