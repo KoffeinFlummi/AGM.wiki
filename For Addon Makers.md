@@ -46,4 +46,13 @@ By default, all weapons inheriting from `Rifle_Base_F` and `Rifle_Long_Base_F` w
 ```
 Some of these entries require AGM v0.94.
 
+### Have weapons "deploy bipod" instead of resting
+
+This requires the addon makers to add a line to their weapons class.
+```
+class Rifle_Base_F;
+class MY_Gun : Rifle_Base_F {
+    AGM_Bipod = 1;
+};
+```
 more coming soon.
