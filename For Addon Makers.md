@@ -4,7 +4,7 @@ Want to make sure that your mod works with AGM features, or want to prevent it f
 * [Backblast & Cannon Overpressure Zone](#backblast--cannon-overpressure-zone)
 * [Fire Control System](#fire-control-system)
 * [Weapon Jamming and Overheating simulation](#weapon-jamming-and-overheating-simulation)
-* ["Deploy bipod" instead of resting]()
+* ["Deploy bipod" instead of resting](#deploy-bipod-instead-of-resting)
 
 ### Backblast & Cannon Overpressure Zone
 
