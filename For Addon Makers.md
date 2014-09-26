@@ -54,7 +54,7 @@ Some of these entries require AGM v0.94.
 ### "Deploy bipod" instead of resting
 
 This requires the addon makers to add a line to their weapons class.
-```
+```c++
 class Rifle_Base_F;
 class MY_Gun : Rifle_Base_F {
     AGM_Bipod = 1;
