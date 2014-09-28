@@ -1,5 +1,5 @@
 #### Table Of Contents
-- [AGM_Core_fnc_addActionEventHandler](#AGM_Core_fnc_addActionEventHandler)
+- [AGM_Core_fnc_addActionEventHandler](#agm_core_fnc_addactioneventhandler)
 - [AGM_Core_fnc_removeActionEventHandler](#AGM_Core_fnc_removeActionEventHandler)
 - [AGM_Core_fnc_addCameraEventHandler](#AGM_Core_fnc_addCameraEventHandler)
 - [AGM_Core_fnc_removeCameraEventHandler](#AGM_Core_fnc_removeCameraEventHandler)
