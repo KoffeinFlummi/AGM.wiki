@@ -32,7 +32,7 @@ Math:
   - [toBin](#agm_core_fnc_tobin)
   - [toHex](#agm_core_fnc_tohex)
   - [toNumber](#agm_core_fnc_tonumber)
-  - [numberToDigitsString](#agm_core_fnc_numbertodigits)
+  - [numberToDigits](#agm_core_fnc_numbertodigits)
   - [numberToDigitsString](#agm_core_fnc_numbertodigitsstring)
 
 ---
