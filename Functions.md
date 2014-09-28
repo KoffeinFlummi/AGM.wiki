@@ -1,4 +1,4 @@
-## AGM_Core_fnc_addActionEventHandler
+### AGM_Core_fnc_addActionEventHandler
 
 Author: commy2
 
@@ -14,5 +14,5 @@ Argument:
 Return value:
  * ID of the action (used to remove it later).
 
-
+~~~
 
