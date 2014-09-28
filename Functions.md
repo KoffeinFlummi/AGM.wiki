@@ -2,7 +2,8 @@
 
 Author: commy2
 
-Description: Add an addAction event to a unit. Used to handle multiple addAction events. Global arguments, local effects. Does only work for player controlled units.
+Description:
+Add an addAction event to a unit. Used to handle multiple addAction events. Global arguments, local effects. Does only work for player controlled units.
 
 Argument:
  * 0: Unit the action should be assigned to (Object)
