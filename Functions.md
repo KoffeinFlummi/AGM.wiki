@@ -1,29 +1,39 @@
 #### Table Of Contents
-- [addActionEventHandler](#agm_core_fnc_addactioneventhandler)
-- [removeActionEventHandler](#agm_core_fnc_removeactioneventhandler)
-- [addCameraEventHandler](#agm_core_fnc_addcameraeventhandler)
-- [removeCameraEventHandler](#agm_core_fnc_removecameraeventhandler)
-- [addCustomEventHandler](#agm_core_fnc_addcustomeventhandler)
-- [callCustomEventHandlers](#agm_core_fnc_callcustomeventhandlers)
-- [removeCustomEventHandler](#agm_core_fnc_removecustomeventhandler)
-- [addScrollWheelEventHandler](#agm_core_fnc_addscrollwheeleventhandler)
-- [removeScrollWheelEventHandler](#agm_core_fnc_removescrollwheeleventhandler)
-- [addInteraction](#agm_interaction_fnc_addinteraction)
-- [removeInteraction](#agm_interaction_fnc_removeinteraction)
-- [addInteractionSelf](#agm_interaction_fnc_addinteractionself)
-- [removeInteractionSelf](#agm_interaction_fnc_removeinteractionself)
-- [changeProjectileDirection](#agm_core_fnc_changeprojectiledirection)
-- [codeToString](#agm_core_fnc_codetostring)
-- [displayTextStructured](#agm_core_fnc_displaytextstructured)
-- [displayTextPicture](#agm_core_fnc_displaytextpicture)
-- [execRemoteFnc](#agm_core_fnc_execremotefnc)
-- [filter](#agm_core_fnc_filter)
-- [map](#agm_core_fnc_map)
-- [getBinocular](#agm_core_fnc_getbinocular)
-- [progressBar](#agm_core_fnc_progressbar)
-- [toBin](#agm_core_fnc_tobin)
-- [toHex](#agm_core_fnc_tohex)
-- [toNumber](#agm_core_fnc_tonumber)
+
+Eventhandler:
+  - [addActionEventHandler](#agm_core_fnc_addactioneventhandler)
+  - [removeActionEventHandler](#agm_core_fnc_removeactioneventhandler)
+  - [addCameraEventHandler](#agm_core_fnc_addcameraeventhandler)
+  - [removeCameraEventHandler](#agm_core_fnc_removecameraeventhandler)
+  - [addCustomEventHandler](#agm_core_fnc_addcustomeventhandler)
+  - [callCustomEventHandlers](#agm_core_fnc_callcustomeventhandlers)
+  - [removeCustomEventHandler](#agm_core_fnc_removecustomeventhandler)
+  - [addScrollWheelEventHandler](#agm_core_fnc_addscrollwheeleventhandler)
+  - [removeScrollWheelEventHandler](#agm_core_fnc_removescrollwheeleventhandler)
+
+Interaction Menu:
+  - [addInteraction](#agm_interaction_fnc_addinteraction)
+  - [removeInteraction](#agm_interaction_fnc_removeinteraction)
+  - [addInteractionSelf](#agm_interaction_fnc_addinteractionself)
+  - [removeInteractionSelf](#agm_interaction_fnc_removeinteractionself)
+
+Misc:
+  - [changeProjectileDirection](#agm_core_fnc_changeprojectiledirection)
+  - [codeToString](#agm_core_fnc_codetostring)
+  - [displayTextStructured](#agm_core_fnc_displaytextstructured)
+  - [displayTextPicture](#agm_core_fnc_displaytextpicture)
+  - [execRemoteFnc](#agm_core_fnc_execremotefnc)
+  - [filter](#agm_core_fnc_filter)
+  - [map](#agm_core_fnc_map)
+  - [getBinocular](#agm_core_fnc_getbinocular)
+  - [progressBar](#agm_core_fnc_progressbar)
+
+Math:
+  - [toBin](#agm_core_fnc_tobin)
+  - [toHex](#agm_core_fnc_tohex)
+  - [toNumber](#agm_core_fnc_tonumber)
+  - [numberToDigitsString](#agm_core_fnc_numbertodigits)
+  - [numberToDigitsString](#agm_core_fnc_numbertodigitsstring)
 
 ---
 
