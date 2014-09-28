@@ -254,5 +254,157 @@ Description:
 
 ---
 
-### 
+### AGM_Core_fnc_changeProjectileDirection
 
+Author: commy2
+
+Description:
+ * Adjust a projectiles velocity and dir + up vector.
+
+Argument:
+ * 0: Projectile (Object, CfgAmmo)
+ * 1: Adjust azimuth this much. (Number)
+ * 2: Adjust inclination this much. (Number)
+ * 3: Adjust projectile speed this much. In m/s. (Number, optional default: 0 m/s)
+
+Return value:
+ * None.
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_codeToString
+
+Author: commy2
+
+Description:
+ * Removes the brackets around a code and returns the code as a string. It does nothing if the code is already a string.
+
+Argument:
+ * 0: Code (Code or String)
+
+Return value:
+ * Code (String)
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_displayTextStructured
+
+Author: commy2
+
+Description:
+ * Display a structured text.
+
+Argument:
+ * 0: Text (Anything)
+ * 1: Size of the textbox (Number, optional default: 1)
+
+Return value:
+ * Nothing
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_displayTextPicture
+
+Author: commy2
+
+Description:
+ * Display a structured text with image.
+
+Argument:
+ * 0: Text (Anything)
+ * 1: Image (String)
+ * 
+Return value:
+ * Nothing
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_execRemoteFnc
+
+Author: commy2
+
+Description:
+ * Execute a function on a remote machine in mp.
+
+Argument:
+ * 0: Function arguments (Array)
+ * 1: Function to execute, has to be defined on the remote machine first (String)
+ * 2: The function will be executed where this unit is local OR the mode were this function should be executed. (Object OR Number, optional default: 2)
+ * 		Mode 0: execute on this machine only
+ * 		Mode 1: execute on server
+ * 		Mode 2: execute on all clients + server
+ * 		Mode 3: execute on dedicated only
+
+Return value:
+ * Nothing
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_filter
+
+Author: KoffeinFlummi
+
+Description:
+ * Filters array and removes every element not fitting the condition
+
+Arguments:
+ * 0: Array to be filtered.
+ * 1: Code to be evaluated.
+ *
+Return Value:
+ * Final array
+
+Example:
+ * `[[0,1,2,3,4], {_this > 2}] call AGM_Core_fnc_filter ==> [3,4]`
+
+---
+
+### AGM_Core_fnc_map
+
+Author: KoffeinFlummi
+
+Description:
+ * Applies given code to every element in an array, LIKE SOMETHING SQF SHOULD HAVE BY DEFAULT.
+
+Arguments:
+ * 0: Array to be thingied.
+ * 1: Code to be applied to every element.
+
+Return Value:
+ * Final array
+
+Example:
+ * `[["2", "gobblecock", "25"], {parseNumber _this}] call AGM_Core_fnc_map ==> [2, 0, 25]`
+
+---
+
+### AGM_Core_fnc_getBinocular
+
+Author: commy2
+
+Description:
+ * Returns the binocular of the unit. Empty string is returned, if the unit has no binocular.
+
+Argument:
+ * 0: Player (Object)
+
+Return value:
+ * Binocular (String)
+
+Example:
+ * `[player] call AGM_Core_fnc_getBinocular;`
