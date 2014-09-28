@@ -475,8 +475,7 @@ Example:
 
 ### AGM_Core_fnc_toNumber
 
-Author:
- * Garth de Wet (LH)
+Author: Garth de Wet (LH)
 
 Description:
  * Takes a string/number and returns the number.
