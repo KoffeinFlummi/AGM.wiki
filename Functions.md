@@ -39,4 +39,116 @@ Example:
 
 ---
 
+### AGM_Core_fnc_addCameraEventHandler
+
+Author: commy2
+
+Description:
+Add a camera view event handler. The event script is called when the camera view changes.
+The argument of the called function is stored in the _this variable and has as first element the new camera mode. Possible arguments are ["INTERNAL"], ["EXTERNAL"], ["GUNNER"] and ["GROUP"].
+
+Argument:
+ * 0: Code to execute (Code or String)
+
+Return value:
+ * ID of the event script (used to remove it later).
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_removeCameraEventHandler
+
+Author: commy2
+
+Description:
+Remove a camera view event handler.
+
+Argument:
+ * 0: ID of the event handler (Number)
+
+Return value:
+ * None.
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_addCustomEventHandler
+
+Author: commy2
+
+Description:
+Add a custom event to a unit. The event scripts are called by AGM_Core_fnc_callCustomEventHandlers.
+
+Argument:
+ * 0: Object the event should be assigned to (Object)
+ * 1: Name of the event (String)
+ * 2: Code to execute (Code or String)
+
+Return value:
+ * ID of the event script (used to remove it later).
+
+Example: 
+ * tbd
+
+---
+
+### AGM_Core_fnc_removeCustomEventHandler
+
+Author: commy2
+
+Description:
+Remove a custom event handler from an object.
+
+Argument:
+ * 0: Unit the event handler is assigned to (Object)
+ * 1: Name of the event (String)
+ * 2: ID of the event handler (Number)
+
+Return value:
+ * None.
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_addScrollWheelEventHandler
+
+Author: commy2
+
+Description:
+Add an event handler that executes every time the scroll wheel is used. This is needed, because adding a MouseZ display event handler to display 46 will break in save games. Argument will be [Interval] where 'Interval' is a number.
+
+Argument:
+ * 0: Code to execute (Code or String)
+
+Return value:
+ * ID of the event script (used to remove it later).
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_removeScrollWheelEventHandler
+
+Author: commy2
+
+Decription:
+Remove a scroll wheel event handler.
+
+Argument:
+ * 0: ID of the event handler (Number)
+
+Return value:
+ * None.
+
+Example:
+ * tbd
+
+---
 
