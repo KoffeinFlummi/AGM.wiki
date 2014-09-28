@@ -468,7 +468,8 @@ Return value:
  * Nothing
 
 Example:
- * tbd
+ * `[5, [player], "{hint str (_this select 0)}", "Example progress bar"] call AGM_Core_fnc_progressBar;`
+ * `[5, [player], "{hint str (_this select 0)}", "Example progress bar", "{hint 'Aboted'}"] call AGM_Core_fnc_progressBar;`
 
 ---
 
