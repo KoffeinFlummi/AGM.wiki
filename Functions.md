@@ -14,5 +14,29 @@ Argument:
 Return value:
  * ID of the action (used to remove it later).
 
+Example:
+ * tbd
+
 ---
+
+### AGM_Core_fnc_removeActionEventHandler
+
+Author: commy2
+
+Description:
+Remove an addAction event from a unit.
+
+Argument:
+ * 0: Unit the action is assigned to (Object)
+ * 1: Name of the action, e.g. "DefaultAction" (String)
+ * 2: ID of the action (Number)
+
+Return value:
+ * None.
+
+Example:
+ * tbd
+
+---
+
 
