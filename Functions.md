@@ -408,3 +408,88 @@ Return value:
 
 Example:
  * `[player] call AGM_Core_fnc_getBinocular;`
+
+---
+
+### AGM_Core_fnc_progressBar
+
+Author: commy2
+
+Description:
+ * Draw progress bar and execute given function if succesful.
+
+Argument:
+ * 0: Duration of the action (Number)
+ * 1: Arguments of the callback function (Array)
+ * 2: Callback function name (String)
+ * 3: Title of the loading bar (String)
+ * 4: Name of the function that is called when the action is aborted via ESC (String, optional)
+
+Return value:
+ * Nothing
+
+Example:
+ * tbd
+
+---
+
+### AGM_Core_fnc_toBin
+
+Author: commy2
+
+Description:
+ * Converts number to binary number
+
+Arguments:
+ * 0: A number
+ * 1: Min length of the return value (optional)
+
+Return Value:
+ * A binary number, String
+
+Example:
+ * `[5] call AGM_Core_fnc_toBin; -> "101"`
+ * `[5, 8] call AGM_Core_fnc_toBin; -> "00000101"`
+
+---
+
+### AGM_Core_fnc_toHex
+
+Author: commy2
+
+Description:
+ * Converts number to hexadecimal number
+
+Arguments:
+ * 0: A number
+ * 1: Min length of the return value (optional)
+
+Return Value:
+ * A hexadecimal number, String
+
+Example:
+ * `[255] call AGM_Core_fnc_toHex; -> "FF"`
+ * `[255, 8] call AGM_Core_fnc_toHex; -> "00FF"`
+
+---
+
+### AGM_Core_fnc_toNumber
+
+Author:
+ * Garth de Wet (LH)
+
+Description:
+ * Takes a string/number and returns the number.
+
+Arguments:
+ * 0: TYPE - Value to attempt to convert to number or if number simply return number.
+
+Return Value:
+ * NUMBER
+
+Example:
+ * `_number = ["102"] call AGM_Core_fnc_toNumber;`
+
+---
+
+
