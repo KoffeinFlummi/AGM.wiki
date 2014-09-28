@@ -491,4 +491,45 @@ Example:
 
 ---
 
+### AGM_Core_fnc_numberToDigits
+
+Author: commy2
+
+Description:
+ * Transforms a number to an array of the correspondending digits.
+
+Argument:
+ * 0: Number to 'digitize' (Number)
+ * 1: Set the minimal length of the returned array. Useful for getting left hand zeroes. (Number, optional)
+
+Return value:
+ * Digits. The maximum count is six digits. (Array)
+
+Example:
+ * `[120] call AGM_Core_fnc_numberToDigits; -> [1,2,0]`
+ * `[120, 4] call AGM_Core_fnc_numberToDigits; -> [0,1,2,0]`
+
+---
+
+### AGM_Core_fnc_numberToDigitsString
+
+Author: commy2
+
+Description:
+ * Transforms a number to an string of the correspondending digits.
+
+Argument:
+ * 0: Number to 'digitize' (Number)
+ * 1: Set the minimal length of the returned string. Useful for getting left hand zeroes. (Number, optional)
+
+Return value:
+ * Digits. The maximum length is six digits. (String)
+
+Example:
+ * `[120] call AGM_Core_fnc_numberToDigitsString; -> "120"`
+ * `[120, 4] call AGM_Core_fnc_numberToDigitsString; -> "0120"`
+
+---
+
+###
 
