@@ -96,6 +96,25 @@ Example:
 
 ---
 
+### AGM_Core_fnc_callCustomEventHandlers
+
+Author: commy2
+
+Description:
+ * Execute all custom event script assigned to this object.
+
+Argument:
+ * 0: Object the event handlers are assigned to (Object)
+ * 1: Name of the event (String)
+
+Return value:
+ * ID of the event script (used to remove it later).
+
+Example:
+ * tbd
+
+---
+
 ### AGM_Core_fnc_removeCustomEventHandler
 
 Author: commy2
