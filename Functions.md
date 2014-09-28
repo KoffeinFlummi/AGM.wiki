@@ -3,7 +3,7 @@
 Author: commy2
 
 Description:
-Add an addAction event to a unit. Used to handle multiple addAction events. Global arguments, local effects. Does only work for player controlled units.
+ * Add an addAction event to a unit. Used to handle multiple addAction events. Global arguments, local effects. Does only work for player controlled units.
 
 Argument:
  * 0: Unit the action should be assigned to (Object)
@@ -24,7 +24,7 @@ Example:
 Author: commy2
 
 Description:
-Remove an addAction event from a unit.
+ * Remove an addAction event from a unit.
 
 Argument:
  * 0: Unit the action is assigned to (Object)
@@ -44,7 +44,7 @@ Example:
 Author: commy2
 
 Description:
-Add a camera view event handler. The event script is called when the camera view changes.
+ * Add a camera view event handler. The event script is called when the camera view changes.
 The argument of the called function is stored in the _this variable and has as first element the new camera mode. Possible arguments are ["INTERNAL"], ["EXTERNAL"], ["GUNNER"] and ["GROUP"].
 
 Argument:
@@ -63,7 +63,7 @@ Example:
 Author: commy2
 
 Description:
-Remove a camera view event handler.
+ * Remove a camera view event handler.
 
 Argument:
  * 0: ID of the event handler (Number)
@@ -81,7 +81,7 @@ Example:
 Author: commy2
 
 Description:
-Add a custom event to a unit. The event scripts are called by AGM_Core_fnc_callCustomEventHandlers.
+ * Add a custom event to a unit. The event scripts are called by AGM_Core_fnc_callCustomEventHandlers.
 
 Argument:
  * 0: Object the event should be assigned to (Object)
@@ -101,7 +101,7 @@ Example:
 Author: commy2
 
 Description:
-Remove a custom event handler from an object.
+ * Remove a custom event handler from an object.
 
 Argument:
  * 0: Unit the event handler is assigned to (Object)
@@ -121,7 +121,7 @@ Example:
 Author: commy2
 
 Description:
-Add an event handler that executes every time the scroll wheel is used. This is needed, because adding a MouseZ display event handler to display 46 will break in save games. Argument will be [Interval] where 'Interval' is a number.
+ * Add an event handler that executes every time the scroll wheel is used. This is needed, because adding a MouseZ display event handler to display 46 will break in save games. Argument will be [Interval] where 'Interval' is a number.
 
 Argument:
  * 0: Code to execute (Code or String)
@@ -139,7 +139,7 @@ Example:
 Author: commy2
 
 Decription:
-Remove a scroll wheel event handler.
+ * Remove a scroll wheel event handler.
 
 Argument:
  * 0: ID of the event handler (Number)
