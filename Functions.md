@@ -152,3 +152,88 @@ Example:
 
 ---
 
+### AGM_Interaction_fnc_addInteraction
+
+Author: commy2
+
+Description:
+ * Add an AGM action to an object. Note: This function is global.
+
+Argument:
+ * 0: Object the action should be assigned to (Object)
+ * 1: Name of the action shown in the menu (String)
+ * 2: Distance the player can be away from the object (Number)
+ * 3: Condition (Code or String)
+ * 4: Statement (Code or String)
+ * 5: Show the action even if the conditon is not met (Bool or Number)
+ * 6: Priority (Number, optional default: 0)
+
+Return value:
+ * ID of the action (used to remove it later).
+
+Example:
+ * tbd
+
+---
+
+### AGM_Interaction_fnc_removeInteraction
+
+Author: commy2
+
+Description:
+ * Remove an AGM action from an object. Note: This function is global.
+
+Argument:
+ * 0: Object (Object)
+ * 1: ID of the action (Number)
+
+Return value:
+ * None.
+
+Example:
+ * tbd
+
+---
+
+### AGM_Interaction_fnc_addInteractionSelf
+
+Author: commy2
+
+Description:
+ * Add an AGM self action to the player. Execute this on the local machine of the player.
+
+Argument:
+ * 0: Name of the action shown in the menu (String)
+ * 1: Condition (Code or String)
+ * 2: Statement (Code or String)
+ * 3: Show the action even if the conditon is not met (Bool or Number)
+ * 4: Priority (Number, optional default: 0)
+
+Return value:
+ * ID of the action (used to remove it later).
+
+Example:
+ * tbd
+
+---
+
+### AGM_Interaction_fnc_removeInteractionSelf
+
+Author: commy2
+
+Decription:
+ * Remove an AGM self action from the player.
+
+Argument:
+ * 0: ID of the action (Number)
+
+Return value:
+ * None.
+
+Description:
+ * tbd
+
+---
+
+### 
+
