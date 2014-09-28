@@ -230,7 +230,7 @@ Return value:
  * ID of the action (used to remove it later).
 
 Example:
- * tbd
+ * `MY_Interaction_ID = [tank, "Test Action", {true}, {hint "This is a tank"}, true] call AGM_Interaction_fnc_addInteractionSelf;`
 
 ---
 
@@ -249,7 +249,7 @@ Return value:
  * None.
 
 Example:
- * tbd
+ * `[tank, MY_Interaction_ID] call AGM_Interaction_fnc_removeInteractionSelf;`
 
 ---
 
@@ -271,7 +271,7 @@ Return value:
  * ID of the action (used to remove it later).
 
 Example:
- * tbd
+ * `MY_SelfInteraction_ID = ["Test Interaction", {true}, {hint "Test"}, true] call AGM_Interaction_fnc_addInteractionSelf;`
 
 ---
 
@@ -288,8 +288,8 @@ Argument:
 Return value:
  * None.
 
-Description:
- * tbd
+Example:
+ * `[MY_SelfInteraction_ID] call AGM_Interaction_fnc_removeInteractionSelf;`
 
 ---
 
