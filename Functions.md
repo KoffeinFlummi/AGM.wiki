@@ -1,6 +1,7 @@
 ## AGM_Core_fnc_addActionEventHandler
 
 Author: commy2
+
 Description: Add an addAction event to a unit. Used to handle multiple addAction events. Global arguments, local effects. Does only work for player controlled units.
 
 Argument:
