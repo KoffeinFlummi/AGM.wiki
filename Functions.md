@@ -4,7 +4,7 @@
 - [AGM_Core_fnc_addCameraEventHandler](#agm_core_fnc_addcameraeventhandler)
 - [AGM_Core_fnc_removeCameraEventHandler](#agm_core_fnc_removecameraeventhandler)
 - [AGM_Core_fnc_addCustomEventHandler](#agm_core_fnc_addcustomeventhandler)
-- [AGM_Core_fnc_callCustomEventHandlers](#agm_core_fnc_callcustomeventhandler)
+- [AGM_Core_fnc_callCustomEventHandlers](#agm_core_fnc_callcustomeventhandlers)
 - [AGM_Core_fnc_removeCustomEventHandler](#agm_core_fnc_removecustomeventhandler)
 - [AGM_Core_fnc_addScrollWheelEventHandler](#agm_core_fnc_addscrollwheeleventhandler)
 - [AGM_Core_fnc_removeScrollWheelEventHandler](#agm_core_fnc_removescrollwheeleventhandler)
