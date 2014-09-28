@@ -14,5 +14,5 @@ Argument:
 Return value:
  * ID of the action (used to remove it later).
 
-~~~
+---
 
