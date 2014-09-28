@@ -1,3 +1,32 @@
+#### Table Of Contents
+- [AGM_Core_fnc_addActionEventHandler](#AGM_Core_fnc_addActionEventHandler)
+- [AGM_Core_fnc_removeActionEventHandler](#AGM_Core_fnc_removeActionEventHandler)
+- [AGM_Core_fnc_addCameraEventHandler](#AGM_Core_fnc_addCameraEventHandler)
+- [AGM_Core_fnc_removeCameraEventHandler](#AGM_Core_fnc_removeCameraEventHandler)
+- [AGM_Core_fnc_addCustomEventHandler](#AGM_Core_fnc_addCustomEventHandler)
+- [AGM_Core_fnc_callCustomEventHandlers](#AGM_Core_fnc_callCustomEventHandlers)
+- [AGM_Core_fnc_removeCustomEventHandler](#AGM_Core_fnc_removeCustomEventHandler)
+- [AGM_Core_fnc_addScrollWheelEventHandler](#AGM_Core_fnc_addScrollWheelEventHandler)
+- [AGM_Core_fnc_removeScrollWheelEventHandler](#AGM_Core_fnc_removeScrollWheelEventHandler)
+- [AGM_Interaction_fnc_addInteraction](#AGM_Interaction_fnc_addInteraction)
+- [AGM_Interaction_fnc_removeInteraction](#AGM_Interaction_fnc_removeInteraction)
+- [AGM_Interaction_fnc_addInteractionSelf](#AGM_Interaction_fnc_addInteractionSelf)
+- [AGM_Interaction_fnc_removeInteractionSelf](#AGM_Interaction_fnc_removeInteractionSelf)
+- [AGM_Core_fnc_changeProjectileDirection](#AGM_Core_fnc_changeProjectileDirection)
+- [AGM_Core_fnc_codeToString](#AGM_Core_fnc_codeToString)
+- [AGM_Core_fnc_displayTextStructured](#AGM_Core_fnc_displayTextStructured)
+- [AGM_Core_fnc_displayTextPicture](#AGM_Core_fnc_displayTextPicture)
+- [AGM_Core_fnc_execRemoteFnc](#AGM_Core_fnc_execRemoteFnc)
+- [AGM_Core_fnc_filter](#AGM_Core_fnc_filter)
+- [AGM_Core_fnc_map](#AGM_Core_fnc_map)
+- [AGM_Core_fnc_getBinocular](#AGM_Core_fnc_getBinocular)
+- [AGM_Core_fnc_progressBar](#AGM_Core_fnc_progressBar)
+- [AGM_Core_fnc_toBin](#AGM_Core_fnc_toBin)
+- [AGM_Core_fnc_toHex](#AGM_Core_fnc_toHex)
+- [AGM_Core_fnc_toNumber](#AGM_Core_fnc_toNumber)
+
+---
+
 ### AGM_Core_fnc_addActionEventHandler
 
 Author: commy2
