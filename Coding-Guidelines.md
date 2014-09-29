@@ -15,7 +15,7 @@ class Something: Or {
 
 #### Reasoning
 
-Tabs can be tricky sometimes, especially when it comes to sharing code with others. Additionally, a lot of people tend to forget when using tabs when they're aligning things after the first character, which causes things to fall apart when viewing the code at different tab lengths. Only 2 spaces because class structures can get quite deep, and 4 spaces would cause the code to take the entirety of your monitor.
+Tabs can be tricky sometimes, especially when it comes to sharing code with others. Additionally, a lot of people tend to forget they're using tabs when they're aligning things after the first character, which causes things to fall apart when viewing the code at different tab lengths. Only 2 spaces because class structures can get quite deep, and 4 spaces would cause the code to take the entirety of your monitor.
 
 
 ### Braces
