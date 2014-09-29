@@ -37,6 +37,8 @@ Math:
 
 Logistics:
   - [getPosLoadable](#agm_logistics_fnc_getposloadable)
+  - [makeDraggable](#agm_drag_fnc_makeDraggable)
+  - [makeUndraggable](#agm_drag_fnc_makeUndraggable)
 
 ---
 
@@ -587,7 +589,45 @@ Argument:
 Return value:
  * Position of the object or transport (Position 3D).
 
-Example: `[ammo_crate] call AGM_Logistics_fnc_getPosLoadable`
+Example: `[ammo_crate] call AGM_Logistics_fnc_getPosLoadable;`
+
+---
+
+### AGM_Drag_fnc_makeDraggable
+
+Author: L-H
+
+Description:
+ * Initialises an object for drag usage. Ensure it is only run on one client or the server.
+	
+Argument:
+ * 0: OBJECT - Object (static weapon, crate, etc.)
+ * 1: BOOLEAN - Weight accounting if a crate (Default: true)
+
+Return Value:
+ * Nothing
+	
+Example:
+ * `if (isServer) then {this call AGM_Drag_fnc_makeDraggable;};`
+
+---
+
+### AGM_Drag_fnc_makeUndraggable
+ 	
+Author: L-H
+
+Description:
+ * Makes an object undraggable. Also reverses the effects of a AGM_Drag_fnc_makeDraggable call.
+	
+Argument:
+ * 0: OBJECT - Object (static weapon, crate, etc.)
+ * 1: BOOLEAN - Weight accounting if a crate (Default: true)
+
+Return Value:
+ * Nothing
+ 	
+ Example:
+ * `[StaticWeapon2] call AGM_Drag_fnc_makeUndraggable;`
 
 ---
 
