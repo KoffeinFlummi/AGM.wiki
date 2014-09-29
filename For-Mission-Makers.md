@@ -118,8 +118,6 @@ Allow all players to use chat while unconcious? Admin can always use the chat re
 ### 1.7 Respawn System
 *Part of: AGM_Respawn*
 
-[image editor]
-
 The "Respawn System" module enables players to respawn with the gear they had before dying and to remove bodies of players after a configurable interval (in seconds).
 
 **Settings:**
