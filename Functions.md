@@ -37,8 +37,8 @@ Math:
 
 Logistics:
   - [getPosLoadable](#agm_logistics_fnc_getposloadable)
-  - [makeDraggable](#agm_drag_fnc_makeDraggable)
-  - [makeUndraggable](#agm_drag_fnc_makeUndraggable)
+  - [makeDraggable](#agm_drag_fnc_makedraggable)
+  - [makeUndraggable](#agm_drag_fnc_makeundraggable)
 
 ---
 
