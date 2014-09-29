@@ -26,8 +26,6 @@ AGM has a lot to offer for mission makers.
 ### 1.1 BlueForceTracking
 *Part of: AGM_Map*
 
-[image editor]
-
 When adding the "BlueForceTracking" module to your mission it adds map markers to every group on the players side and refreshes them in certain configurable interval (in seconds). The module takes the group type into account and uses the proper NATO icon for each marker.
 
 **Settings:**
@@ -36,12 +34,8 @@ When adding the "BlueForceTracking" module to your mission it adds map markers t
 How often the markers should be refreshed (in seconds).<br>
 `Default value: 5`
 
-[image map]
-
 ### 1.2 Check PBOs
 *Part of: AGM_Core*
-
-[image editor]
 
 If you are worried that players haven't updated AGM to the version you're using on the server, you can place the "Check PBOs" module on your map. You can choose one of three posible actions that are being executed when a player joins that has a wrong version of AGM:
 * Warn once
@@ -56,8 +50,6 @@ What to do with people who do not have the right PBOs.<br>
 
 ### 1.3 Explosive System
 *Part of: AGM_Explosive*
-
-[image editor]
 
 The "Explosive System" module lets you tweak the settings for the new explosive system that AGM introduces.
 
@@ -77,8 +69,6 @@ Increase the time it takes to complete actions for non-specialists.<br>
 ### 1.5 Interaction
 *Part of: AGM_Interaction*
 
-[image editor]
-
 This module allows you to tweak the settings for player names tags.
 
 **Settings:**
@@ -89,8 +79,6 @@ Sets the distance (in meters) at which player name tags become visible.<br>
 
 ### 1.6 Medical System
 *Part of: AGM_Medical*
-
-[image editor]
 
 When using the medical system AGM offers you probably want to fine tune some aspects of the wounding, healing or gameplay mechanics and fit them to your needs. The "Medical System" module offers a lot of settings to do just that.
 
