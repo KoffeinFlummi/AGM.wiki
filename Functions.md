@@ -35,6 +35,9 @@ Math:
   - [numberToDigits](#agm_core_fnc_numbertodigits)
   - [numberToDigitsString](#agm_core_fnc_numbertodigitsstring)
 
+Logistics:
+  - [getPosLoadable](#agm_logistics_fnc_getposloadable)
+
 ---
 
 ### AGM_Core_fnc_addActionEventHandler
@@ -571,5 +574,21 @@ Example:
 
 ---
 
-###
+### AGM_Logistics_fnc_getPosLoadable
 
+Author: PabstMirror
+
+Description:
+ * Returns the position of the object, OR he position of the transport in case the object is loaded into cargo.
+
+Argument:
+ * 0: Any object (Object)
+
+Return value:
+ * Position of the object or transport (Position 3D).
+
+Example: `[ammo_crate] call AGM_Logistics_fnc_getPosLoadable`
+
+---
+
+###
