@@ -259,9 +259,6 @@ this setFlagTexture 'path\to\my\texture\my_awesome_clan_logo.paa';
 
 *Note: You can't place more than one rally point of the same type.*
 
-
-**Unconfirmed**
-
 Team leaders are able to move the rally point exit using the Self Interaction Menu. 
 To enable other units to move them add this to the unit's init line:
 
