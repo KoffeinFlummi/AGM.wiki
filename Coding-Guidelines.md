@@ -52,6 +52,16 @@ class Something : Or {
   };
 ```
 
+When using `if`/`else`, it is encouraged to put `else` on the same line as the closing bracket to save space:
+
+```c++
+if (alive player) then {
+  player setDamage 1;
+} else {
+  hint ":(";
+};
+```
+
 In cases where you , e.g, have a lot of one-liner classes, it is allowed to use something like this to save space:
 
 ```c++
