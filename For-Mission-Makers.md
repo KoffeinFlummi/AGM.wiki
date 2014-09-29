@@ -189,32 +189,13 @@ Put `[this, false] call AGM_Drag_fnc_makeDraggable;` on the init field of the ob
 ### 2.5 Adding custom options to interaction menus
 
 It is possible to add your own actions to the Interaction and Self Interaction Menu.
-```javascript
-// Those will return an ID.
-AGM_Interaction_fnc_addInteraction
-AGM_Interaction_fnc_addInteractionSelf
 
-// The ID can be used to remove an action.
-AGM_Interaction_fnc_removeInteraction
-AGM_Interaction_fnc_removeInteractionSelf
-```
+* [`AGM_Interaction_fnc_addInteraction`](https://github.com/KoffeinFlummi/AGM/wiki/Functions#agm_interaction_fnc_addinteraction)
+* [`AGM_Interaction_fnc_removeInteraction`](https://github.com/KoffeinFlummi/AGM/wiki/Functions#agm_interaction_fnc_removeinteraction)
+* [`AGM_Interaction_fnc_addInteractionSelf`](https://github.com/KoffeinFlummi/AGM/wiki/Functions#agm_interaction_fnc_addinteractionself)
+* [`AGM_Interaction_fnc_removeInteractionSelf`](https://github.com/KoffeinFlummi/AGM/wiki/Functions#agm_interaction_fnc_removeinteractionself)
 
-
-```
-[object/object type, displayName, distance, condition, statement, showDisabled, priority] call AGM_Interaction_fnc_addInteraction;
-
-[displayName, condition, statement, showDisabled, priority] call AGM_Interaction_fnc_addSelfInteraction;
-```
-
-
-Example:
-```javascript
-My_ID = ["Test action", {true}, "hint 'Test'", true] call AGM_Interaction_fnc_addInteractionSelf;
-
-[My_ID] call AGM_Interaction_fnc_removeInteractionSelf;
-```
-
-To decrease traffic in MP the conditions and statements used with `AGM_Interaction_fnc_addInteraction` should be compiled on every machine on mission start.
+*Note: To decrease traffic in MP the conditions and statements used with `AGM_Interaction_fnc_addInteraction` should be compiled on every machine on mission start:*
 
 ```javascript
 My_Condition = {...};
