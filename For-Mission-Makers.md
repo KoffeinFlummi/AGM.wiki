@@ -6,7 +6,7 @@ AGM has a lot to offer for mission makers.
   1. [BlueForceTracking](#11-blueforcetracking)
   2. [Check PBOs](#12-check-pbos)
   3. [Explosive System](#13-explosive-system)
-  4. [Fatigue System (deprecated)](#14-fatigue-system-(deprecated))
+  4. [Fatigue System (deprecated)](#14-fatigue-system-deprecated)
   5. [Interaction](#15-interaction)
   6. [Medical System](#16-medical-system)
   7. [Respawn System](#17-respawn-system)
@@ -64,7 +64,7 @@ Increase the time it takes to complete actions for non-specialists.<br>
 
 ### 1.4 Fatigue System (deprecated)
 **Warning**
-*This module is deprecated and only in there not to break older missions that have used this module. It will be removed in a future update.*
+*This module is deprecated and only in there not to break older missions that have used this module. It will be removed in a future update. It serves no purpose.*
 
 ### 1.5 Interaction
 *Part of: AGM_Interaction*
