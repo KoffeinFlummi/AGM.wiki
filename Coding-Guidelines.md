@@ -72,7 +72,7 @@ class Three {foo = 3;};
 
 #### Reasoning
 
-Putting the opening bracket in it's own line wastes a lot of space, and keeping the closing bracket on the same level as the keyword makes it easier to recognize what exactly the bracket loses.
+Putting the opening bracket in it's own line wastes a lot of space, and keeping the closing bracket on the same level as the keyword makes it easier to recognize what exactly the bracket closes.
 
 
 ### Variables
