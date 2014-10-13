@@ -226,7 +226,7 @@ This is useful for AI teammates in SP and VIPs in Coop MP missions.
 
 ### 2.8 Adding Logistic items to vehicles
 
-It is possible to add more [Logistic items](https://github.com/KoffeinFlummi/AGM/wiki/Classnames#logistics) (like jerry cans and spare parts (not the UAV-Battery, though)) to a vehicle.
+It is possible to add more [Logistic items](https://github.com/KoffeinFlummi/AGM/wiki/Classnames#logistics) (like jerry cans and spare parts) to a vehicle.
 To do so you need to use something like the following:
 
 ```javascript
