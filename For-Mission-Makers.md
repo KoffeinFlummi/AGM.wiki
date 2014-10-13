@@ -242,7 +242,7 @@ _myVehicle spawn {
     [_this, _item] call AGM_Logistics_fnc_initLoadedObject;
   };
   
-  // adds 6 spare wheels
+  // adds 6 jerry cans
   for "_i" from 0 to 5 do {
     _item = ['AGM_JerryCan', [-1000, -1000, 100]] call AGM_Logistics_fnc_spawnObject;
     [_this, _item] call AGM_Logistics_fnc_initLoadedObject;
