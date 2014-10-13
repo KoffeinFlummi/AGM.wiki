@@ -19,6 +19,7 @@ AGM has a lot to offer for mission makers.
   5. [Adding custom options to interaction menus](#25-adding-custom-options-to-interaction-menus)
   6. [Replacing the setCaptive command](#26-replacing-the-setCaptive-command)
   7. [Allowing AI units to fall unconcious](#27-allowing-ai-units-to-fall-unconcious)
+  8. [Adding Logistic items to vehicles](#28-adding-logistic-items-to-vehicles)
 3. [Mission Tools](#3-mission-tools)
   1. [AGM Rally Points](#31-agm-rally-points)
 
@@ -199,7 +200,8 @@ Q: I am told setCaptive is not working because of AGM. Is this true and what pbo
 A: Set captive is used in arma to prevent a unit from being shot at by the opposing faction. AGM, as other medical addons, needs it to ensure unconcious units are no longer attacked. To maintain compatibility between the different uses of the command, we have a special function to replace it on custom missions, which supports multiple simultaneous reasons for unit to be not shot at.
 
 Instead of using the vanilla setCaptive command, use the AGM variant. Syntax: (e.g. Handcuffing)
-```
+
+```javascript
 // to handcuff
 [this, "MyTag_Handcuffed", true] call AGM_Interaction_fnc_setCaptivityStatus;
 
@@ -216,9 +218,37 @@ Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542
 
 Normally unconciousness is only simulated on AGM for players, so AI units die instantly when knocked out. However, it is possible to enable unconciousness for certain AI units setting the following variable on init field:
 
-`this setVariable ["AGM_AllowUnconcious", true];`
+```javascript
+this setVariable ["AGM_AllowUnconcious", true];
+```
 
 This is useful for AI teammates in SP and VIPs in Coop MP missions.
+
+### 2.8 Adding Logistic items to vehicles
+
+It is possible to add more [Logistic items](https://github.com/KoffeinFlummi/AGM/wiki/Classnames#logistics) (like jerry cans and spare parts (not the UAV-Battery, though)) to a vehicle.
+To do so you need to use something like the following:
+
+```javascript
+// _myVehicle is a reference to the vehicle object
+_myVehicle spawn {
+  private ["_item", "_i"];
+
+  waitUntil {!isNil "AGM_Logistics_loadedItemsDummy"};
+
+  // adds 4 spare wheels
+  for "_i" from 0 to 3 do {
+    _item = ['AGM_SpareWheel', [-1000, -1000, 100]] call AGM_Logistics_fnc_spawnObject;
+    [_this, _item] call AGM_Logistics_fnc_initLoadedObject;
+  };
+  
+  // adds 6 spare wheels
+  for "_i" from 0 to 5 do {
+    _item = ['AGM_JerryCan', [-1000, -1000, 100]] call AGM_Logistics_fnc_spawnObject;
+    [_this, _item] call AGM_Logistics_fnc_initLoadedObject;
+  };
+};
+```
 
 <hr>
 
