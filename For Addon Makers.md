@@ -5,6 +5,7 @@ Want to make sure that your mod works with AGM features, or want to prevent it f
 * [Fire Control System](#fire-control-system)
 * [Weapon Jamming and Overheating simulation](#weapon-jamming-and-overheating-simulation)
 * ["Deploy bipod" instead of resting](#deploy-bipod-instead-of-resting)
+* [Disposable Rocket Launchers](#disposable-rocket-launchers)
 
 ### Backblast & Cannon Overpressure Zone
 
@@ -60,4 +61,21 @@ class MY_Gun : Rifle_Base_F {
     AGM_Bipod = 1;
 };
 ```
+
+
+### Disposable Rocket Launchers
+
+```
+  class launch_NLAW_F: Launcher_Base_F {
+    AGM_UsedTube = "AGM_launch_NLAW_Used_F";      // The class name of the used tube.
+  };
+  class AGM_launch_NLAW_Used_F: launch_NLAW_F {   // the used tube should be a sub class of the disposable launcher
+    displayName = "$STR_AGM_Disposable_UsedTube";
+    descriptionShort = "$STR_AGM_Disposable_UsedTubeDescription";
+    magazines[] = {"AGM_UsedTube_F"};              // This will disable the used launcher class from being fired again.
+    //picture = "";              @todo
+    //model = "";                @todo
+  };
+```
+
 more coming soon.
