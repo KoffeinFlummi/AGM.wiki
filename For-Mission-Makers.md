@@ -20,6 +20,7 @@ AGM has a lot to offer for mission makers.
   6. [Replacing the setCaptive command](#26-replacing-the-setCaptive-command)
   7. [Allowing AI units to fall unconcious](#27-allowing-ai-units-to-fall-unconcious)
   8. [Adding Logistic items to vehicles](#28-adding-logistic-items-to-vehicles)
+  9. [Handcuffing units](#29-handcuffing-units)
 3. [Mission Tools](#3-mission-tools)
   1. [AGM Rally Points](#31-agm-rally-points)
 
@@ -247,6 +248,16 @@ _myVehicle spawn {
     _item = ['AGM_JerryCan', [-1000, -1000, 100]] call AGM_Logistics_fnc_spawnObject;
     [_this, _item] call AGM_Logistics_fnc_initLoadedObject;
   };
+};
+```
+
+### 2.9 Handcuffing units
+
+If you want to handcuff units use the following script in the units init field.
+
+```javascript
+if (isServer) then {
+  [this, true, true] call AGM_Interaction_fnc_setCaptive
 };
 ```
 
