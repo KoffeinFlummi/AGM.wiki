@@ -66,7 +66,7 @@ class MY_Gun : Rifle_Base_F {
 ### Disposable Rocket Launchers
 
 This requires the addon makers to add a line to their weapons class and to create a duplicate of the rocket launcher that uses a dummy magazine.
-```
+```c++
   class launch_NLAW_F: Launcher_Base_F {
     AGM_UsedTube = "AGM_launch_NLAW_Used_F";      // The class name of the used tube.
   };
