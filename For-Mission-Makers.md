@@ -316,7 +316,8 @@ this setFlagTexture 'path\to\my\texture\my_awesome_clan_logo.paa';
 
 *Note: You can't place more than one rally point of the same type.*
 
-Team leaders are able to move the rally point exit using the Self Interaction Menu. 
+All units synced to the ["Rallypoint System" module](#18-rallypoint-system) are able to move the rallypoint.
+
 To enable other units to move them add this to the unit's init line:
 
-`this setVariable ['AGM_canMoveRallypoint', true, true];`
+`this setVariable ['AGM_canMoveRallypoint', true];`
