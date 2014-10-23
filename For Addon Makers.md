@@ -6,6 +6,7 @@ Want to make sure that your mod works with AGM features, or want to prevent it f
 * [Weapon Jamming and Overheating simulation](#weapon-jamming-and-overheating-simulation)
 * ["Deploy bipod" instead of resting](#deploy-bipod-instead-of-resting)
 * [Disposable Rocket Launchers](#disposable-rocket-launchers)
+* [Adding to the Interaction Menu](#adding-to-the-interaction-menu)
 
 ### Backblast & Cannon Overpressure Zone
 
@@ -77,6 +78,60 @@ This requires the addon makers to add a line to their weapons class and to creat
     //picture = "";              @todo
     //model = "";                @todo
   };
+```
+
+
+
+### Adding to the Interaction Menu
+
+tbd.
+
+Config inheritance:
+```
+class CfgVehicles {
+  class Man;
+  class CAManBase: Man {
+    class AGM_Actions {};
+    class AGM_SelfActions {};
+  };
+
+  class LandVehicle;
+  class Car: LandVehicle {
+    class AGM_Actions {};
+    class AGM_SelfActions {};
+  };
+  class Tank: LandVehicle {
+    class AGM_Actions {};
+    class AGM_SelfActions {};
+  };
+
+  class Air;
+  class Helicopter: Air {
+    class AGM_Actions {};
+    class AGM_SelfActions {};
+  };
+  class Plane: Air {
+    class AGM_Actions {};
+    class AGM_SelfActions {};
+  };
+
+  class Ship
+  class Ship_F: Ship {
+    class AGM_Actions {};
+    class AGM_SelfActions {};
+  };
+
+  class StaticWeapon: LandVehicle {
+    class AGM_Actions {};
+    class AGM_SelfActions {};
+  };
+
+  class StaticMortar;
+  class Mortar_01_base_F: StaticMortar {
+    class AGM_Actions {};
+    class AGM_SelfActions {};
+  };
+};
 ```
 
 more coming soon.
