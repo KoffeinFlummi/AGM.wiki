@@ -7,10 +7,13 @@ AGM has a lot to offer for mission makers.
   2. [Check PBOs](#12-check-pbos)
   3. [Explosive System](#13-explosive-system)
   4. [Fatigue System (deprecated)](#14-fatigue-system-deprecated)
-  5. [Interaction](#15-interaction)
-  6. [Medical System](#16-medical-system)
-  7. [Respawn System](#17-respawn-system)
-  8. [LSD Vehicles](#18-lsd-vehicles)
+  5. [Friendly Fire Messages](#15-friendly-fire-messages)
+  6. [Interaction](#16-interaction)
+  7. [Medical System](#17-medical-system)
+  8. [Rallypoint System](#18-rallypoint-system)
+  9. [Repair System](#19-repair-system)
+  10. [Respawn System](#110-respawn-system)
+  11. [LSD Vehicles](#111-lsd-vehicles)
 2. [Scripting functions](#2-scripting-functions)
   1. [Defining a unit as a medic](#21-defining-a-unit-as-a-medic)
   2. [Defining a unit as an EOD](#22-defining-a-unit-as-an-eod)
@@ -35,6 +38,9 @@ When adding the "BlueForceTracking" module to your mission it adds map markers t
 1. Interval (Number)<br>
 How often the markers should be refreshed (in seconds).<br>
 `Default value: 5`
+2. Hide AI Groups (Boolean)<br>
+Hide markers for "AI only" groups.<br>
+`Default value: No`
 
 ### 1.2 Check PBOs
 *Part of: AGM_Core*
@@ -68,7 +74,12 @@ Increase the time it takes to complete actions for non-specialists.<br>
 **Warning**
 *This module is deprecated and only in there not to break older missions that have used this module. It will be removed in a future update. It serves no purpose.*
 
-### 1.5 Interaction
+### 1.5 Friendly Fire Messages
+*Part of: AGM_Respawn*
+
+The "Friendly Fire Messages" module triggers a message when a player kills a friendly or civilian unit. This module isn't needed on servers with a low difficulty setting.
+
+### 1.6 Interaction
 *Part of: AGM_Interaction*
 
 This module allows you to tweak the settings for player names tags.
@@ -79,7 +90,7 @@ This module allows you to tweak the settings for player names tags.
 Sets the distance (in meters) at which player name tags become visible.<br>
 `Default value: 5`
 
-### 1.6 Medical System
+### 1.7 Medical System
 *Part of: AGM_Medical*
 
 When using the medical system AGM offers you probably want to fine tune some aspects of the wounding, healing or gameplay mechanics and fit them to your needs. The "Medical System" module offers a lot of settings to do just that.
@@ -117,7 +128,32 @@ Use one bandage to heal the entire body.<br>
 Allow all players to use chat while unconcious? Admin can always use the chat regardless.<br>
 `Default value: No`
 
-### 1.7 Respawn System
+### 1.8 Rallypoint System
+*Part of: AGM_Respawn*
+
+This module was introduced with 0.94 and enables Mission Makers to specificly enable units to move a rallypoint. Every unit that is synced with that module is able to move a rallypoint.
+
+### 1.9 Repair System
+*Part of: AGM_Logistics*
+
+Placing the "Repair System" module makes it possible to define the time it takes for certain repair actions.
+
+**Settings:**
+
+1. Heavy Repair Time (Number)<br>
+Time to repair engine/turret/body/fuel components (in seconds).<br>
+`Default value: 10`
+2. Wheel Replace Time (Number)<br>
+Time to replace a wheel (in seconds).<br>
+`Default value: 10`
+3. Track Replace Time (Number)<br>
+Time to replace a track (in seconds).<br>
+`Default value: 10`
+4. Maximum Repaired Damage (Number)<br>
+Limits the amount of damage that can be repaired. 0 = Repair all damage, 1 = Cannot repair any damage.<br>
+`Default value: 0`
+
+### 1.10 Respawn System
 *Part of: AGM_Respawn*
 
 The "Respawn System" module enables players to respawn with the gear they had before dying and to remove bodies of players after a configurable interval (in seconds).
@@ -127,14 +163,8 @@ The "Respawn System" module enables players to respawn with the gear they had be
 1. Save Gear? (Boolean)<br>
 Respawn with the gear a player had just before his death.<br>
 `Default value: No`
-2. Remove bodies? (Boolean)<br>
-Remove player bodies after respawn.<br>
-`Default value: No`
-3. Time to remove bodies. (Number)<br>
-The amount of time (in seconds) after that a unit's body gets removed.<br>
-`Default value: 90`
 
-### 1.8 LSD Vehicles
+### 1.11 LSD Vehicles
 *Part of: AGM_Core*
 
 And then there's the "LSD Vehicles" module &hellip; it does 'something' to all vehicles synced to that module.
