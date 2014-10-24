@@ -250,7 +250,7 @@ Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542
 Normally unconciousness is only simulated on AGM for players, so AI units die instantly when knocked out. However, it is possible to enable unconciousness for certain AI units setting the following variable on init field:
 
 ```javascript
-this setVariable ["AGM_AllowUnconcious", true];
+this setVariable ["AGM_AllowUnconscious", true];
 ```
 
 This is useful for AI teammates in SP and VIPs in Coop MP missions.
