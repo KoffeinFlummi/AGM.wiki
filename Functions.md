@@ -476,7 +476,7 @@ Example:
  * `[5, [player], "{hint str (_this select 0)}", "Example progress bar"] call AGM_Core_fnc_progressBar;`
  * `[5, [player], "{hint str (_this select 0)}", "Example progress bar", "{hint 'Aboted'}"] call AGM_Core_fnc_progressBar;`
 
-As of v0.94.1 you can use the variable "_progress" to get the progression of the action up untill th point it was aborted. Can be between 0 and 1.
+As of v0.94.1 you can use the variable "_progress" to get the progression of the action up until the point it was aborted. Can be between 0 and 1.
  * `[5, [player], "{hint str (_this select 0)}", "Example progress bar", "{hint 'Aboted'}", "{hint str _progress}"] call AGM_Core_fnc_progressBar;`
 
 ---
