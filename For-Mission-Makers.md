@@ -287,7 +287,7 @@ If you want to handcuff units use the following script in the units init field.
 
 ```javascript
 if (isServer) then {
-  [this, true, true] call AGM_Interaction_fnc_setCaptive
+  [this, true, true] call AGM_Interaction_fnc_setCaptive;
 };
 ```
 
