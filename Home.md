@@ -138,11 +138,17 @@ No gameplay changes
 
 
 ### AGM_Map  
-*Requires: AGM_Core*
+*Requires: AGM_Core, AGM_Interaction*
 
 - Increases size of coordinates and compass on the map
 - Adds a map tool for easier measuring of distances
 - Adds a bluforce tracking module
+
+
+### AGM_Markers  
+*Requires: AGM_Core*
+
+- Expands the "Insert Marker" menu and allows to rotate map markers.
 
 
 ### AGM_Medical  
