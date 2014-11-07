@@ -43,13 +43,13 @@ When lasing a target out of range, the closest possible value is used. The Fire 
 
 By default, all weapons inheriting from `Rifle_Base_F` and `Rifle_Long_Base_F` will have default values.
 ```c++
-    AGM_Jamming_Reliability = 0.004;    // 40 malfunctions on 10,000 rounds fired.
-    AGM_Overheating_Increment = 0.012;  // How much the weapon heats up for every shot. Max temperature is 3. 250 shots for max temp.
-    AGM_Overheating_Cooldown = 0.002;   // How fast the weapon cools down every second. 1500 seconds / 25 minutes for a complete cooldown from max temp.
-    AGM_Overheating_Dispersion = 0.001; // Base dispersion in radians when the weapon is overheated. Increases the hotter the weapons gets.
+AGM_Jamming_Reliability = 0.004;    // 40 malfunctions on 10,000 rounds fired.
+AGM_Overheating_Increment = 0.012;  // How much the weapon heats up for every shot. Max temperature is 3. 250 shots for max temp.
+AGM_Overheating_Cooldown = 0.002;   // How fast the weapon cools down every second. 1500 seconds / 25 minutes for a complete cooldown from max temp.
+AGM_Overheating_Dispersion = 0.001; // Base dispersion in radians when the weapon is overheated. Increases the hotter the weapons gets.
 
-    AGM_clearJamAction = "GestureReloadMX";   // Custom jam clearing action. Default uses reload animation. Use empty string to undefine.
-    AGM_Overheating_allowSwapBarrel = 1;   // 1 to enable barrel swap. 0 to disable. Meant for machine guns where you can easily swap the barrel without dismantling the whole weapon.
+AGM_clearJamAction = "GestureReloadMX";   // Custom jam clearing action. Default uses reload animation. Use empty string to undefine.
+AGM_Overheating_allowSwapBarrel = 1;   // 1 to enable barrel swap. 0 to disable. Meant for machine guns where you can easily swap the barrel without dismantling the whole weapon.
 ```
 Some of these entries require AGM v0.94.
 
@@ -68,16 +68,16 @@ class MY_Gun : Rifle_Base_F {
 
 This requires the addon makers to add a line to their weapons class and to create a duplicate of the rocket launcher that uses a dummy magazine.
 ```c++
-  class launch_NLAW_F: Launcher_Base_F {
-    AGM_UsedTube = "AGM_launch_NLAW_Used_F";      // The class name of the used tube.
-  };
-  class AGM_launch_NLAW_Used_F: launch_NLAW_F {   // the used tube should be a sub class of the disposable launcher
-    displayName = "$STR_AGM_Disposable_UsedTube";
-    descriptionShort = "$STR_AGM_Disposable_UsedTubeDescription";
-    magazines[] = {"AGM_UsedTube_F"};              // This will disable the used launcher class from being fired again.
-    //picture = "";              @todo
-    //model = "";                @todo
-  };
+class launch_NLAW_F: Launcher_Base_F {
+  AGM_UsedTube = "AGM_launch_NLAW_Used_F";      // The class name of the used tube.
+};
+class AGM_launch_NLAW_Used_F: launch_NLAW_F {   // the used tube should be a sub class of the disposable launcher
+  displayName = "$STR_AGM_Disposable_UsedTube";
+  descriptionShort = "$STR_AGM_Disposable_UsedTubeDescription";
+  magazines[] = {"AGM_UsedTube_F"};              // This will disable the used launcher class from being fired again.
+  //picture = "";              @todo
+  //model = "";                @todo
+};
 ```
 
 
