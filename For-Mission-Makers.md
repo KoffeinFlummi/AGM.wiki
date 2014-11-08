@@ -71,7 +71,7 @@ Increase the time it takes to complete actions for non-specialists.<br>
 `Default value: Yes`
 
 ### 1.4 Fatigue System (deprecated)
-**Warning**
+**Warning:**
 *This module is deprecated and only in there not to break older missions that have used this module. It will be removed in a future update. It serves no purpose.*
 
 ### 1.5 Friendly Fire Messages
@@ -133,7 +133,7 @@ Allow all players to use chat while unconcious? Admin can always use the chat re
 
 This module was introduced with 0.94 and enables Mission Makers to specificly enable units to move a rallypoint. Every unit that is synced with that module is able to move a rallypoint.
 
-** Note **
+**Note:**
 It's important to mention that this doesn't work for player who join during a mission (JIP = Join in progress). That's something we can't change because that's the way Bohemia has implemented their module framework. To enable JIP players to move rally points have a look at [3.1 AGM Rallypoints](#31-agm-rally-points).
 
 ### 1.9 Repair System
