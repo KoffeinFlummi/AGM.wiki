@@ -133,6 +133,9 @@ Allow all players to use chat while unconcious? Admin can always use the chat re
 
 This module was introduced with 0.94 and enables Mission Makers to specificly enable units to move a rallypoint. Every unit that is synced with that module is able to move a rallypoint.
 
+** Note **
+It's important to mention that this doesn't work for player who join during a mission (JIP = Join in progress). That's something we can't change because that's the way Bohemia has implemented their module framework. To enable JIP players to move rally points have a look at [3.1 AGM Rallypoints](#31-agm-rally-points).
+
 ### 1.9 Repair System
 *Part of: AGM_Logistics*
 
@@ -295,10 +298,10 @@ if (isServer) then {
 
 ## 3. Mission Tools
 
-### 3.1 AGM Rally Points
+### 3.1 AGM Rallypoints
 *Part of: AGM_Respawn*
 
-AGM Rally Points is a two way teleport system between to positions. Usually this is used to transport units that have died during a mission back to the front line. The rally points are portrayed by flagpoles (West, East and Independant flagpoles are available) that have a "Base" and an "Exit" version.
+AGM Rallypoints is a two way teleport system between to positions. Usually this is used to transport units that have died during a mission back to the front line. The rallypoints are portrayed by flagpoles (West, East and Independant flagpoles are available) that have a "Base" and an "Exit" version.
 
 They can be found in the editor under: "Empty" >> "AGM Respawn"
 
@@ -307,17 +310,17 @@ They can be found in the editor under: "Empty" >> "AGM Respawn"
 * `AGM_Rallypoint_East`, `AGM_RallypointExit_East`
 * `AGM_Rallypoint_Independent`, `AGM_RallypointExit_Independent`
 
-Using the Interaction Menu on a rally point offers the ability to teleport from one flagpole to the other flagpole and vice versa.
+Using the Interaction Menu on a rallypoint offers the ability to teleport from one flagpole to the other flagpole and vice versa.
 
 If you want to change the texture of the flag use this line:
 ```javascript
 this setFlagTexture 'path\to\my\texture\my_awesome_clan_logo.paa';
 ```
 
-*Note: You can't place more than one rally point of the same type.*
+*Note: You can't place more than one rallypoint of the same type.*
 
 All units synced to the ["Rallypoint System" module](#18-rallypoint-system) are able to move the rallypoint.
 
-To enable other units to move them add this to the unit's init line:
+To enable other units to move them add this to the unit's initialization code:
 
-`this setVariable ['AGM_canMoveRallypoint', true];`
+`_unit setVariable ["AGM_canMoveRallypoint", true, true];`
