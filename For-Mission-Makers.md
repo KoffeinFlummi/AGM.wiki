@@ -134,7 +134,7 @@ Allow all players to use chat while unconcious? Admin can always use the chat re
 This module was introduced with 0.94 and enables Mission Makers to specificly enable units to move a rallypoint. Every unit that is synced with that module is able to move a rallypoint.
 
 **Note:**
-It's important to mention that this doesn't work for player who join during a mission (JIP = Join in progress). That's something we can't change because that's the way Bohemia has implemented their module framework. To enable JIP players to move rally points have a look at [3.1 AGM Rallypoints](#31-agm-rally-points).
+It's important to mention that this doesn't work for player who join during a mission (JIP = Join in progress). That's something we can't change because that's the way Bohemia has implemented their module framework. To enable JIP players to move rally points have a look at [3.1 AGM Rallypoints](#31-agm-rallypoints).
 
 ### 1.9 Repair System
 *Part of: AGM_Logistics*
