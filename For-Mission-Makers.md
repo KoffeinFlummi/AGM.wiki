@@ -25,7 +25,7 @@ AGM has a lot to offer for mission makers.
   8. [Adding Logistic items to vehicles](#28-adding-logistic-items-to-vehicles)
   9. [Handcuffing units](#29-handcuffing-units)
 3. [Mission Tools](#3-mission-tools)
-  1. [AGM Rally Points](#31-agm-rally-points)
+  1. [AGM Rally Points](#31-agm-rallypoints)
 
 ## 1. Modules
 ### 1.1 BlueForceTracking
