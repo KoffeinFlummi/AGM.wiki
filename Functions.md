@@ -235,7 +235,7 @@ Return value:
  * ID of the action (used to remove it later).
 
 Example:
- * `MY_Interaction_ID = [tank, "Test Action", {true}, {hint "This is a tank"}, true] call AGM_Interaction_fnc_addInteraction;`
+ * `MY_Interaction_ID = [tank, "Test Action", 5, {true}, {hint "This is a tank"}, true] call AGM_Interaction_fnc_addInteraction;`
 
 ---
 
