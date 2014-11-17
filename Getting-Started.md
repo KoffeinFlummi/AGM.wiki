@@ -126,6 +126,8 @@ AGM's fire control system allows gunners in tanks, heavy APCs and helicopters to
 
 For most vehicles, the minimum range for the FCS ranging system is 200m, the maximum distance 9990m and the interval of the measurement is 5m.
 
+With AGM's FCS, you also need to lase to update your range finder in vehicles.
+
 
 #### Stationary Targets
 
@@ -352,6 +354,22 @@ AGM makes it possible to rest your weapon on various surfaces (like rocks, windo
 You can deploy your bipod or rest your weapon with `Tab` (by default) if there is a suitable surface available. If you move away from the surface, the weapon will automatically be unrested.
 
 Rested weapons have lower aimsway and recoil. Having a bipod increases that effect, but only if the surface you're resting on is below the weapon. If you rest your machine gun on the side of a wall, you just get the rested bonus even with a bipod.
+
+
+### Scope Adjustment
+*Part of: AGM_Scopes*
+
+AGM changes some of the high-magnification scopes to use a mil-system instead of Arma's default distance settings. Whenever you have such a scope equipped, press (by default) `Page Up/Down` to adjust it vertically (elevation) and `Ctrl` + `Page Up/Down` to adjust it horizontally (windage). To find out what values to put in, you can either create range tables in a shooting range setup, or use this webapp: https://github.com/KoffeinFlummi/Arma3Spotter.
+
+AGM simulates the lenses rotating when adjusting the zeroing, so you can adjust for a range by simply firing a round and then adjusting your scope so that the center of it is over the impact point.
+
+
+### Top Down Attack
+*Part of: AGM_TopDownAttack*
+
+AGM enables some launchers to execute a top-down attack on their target instead of flying straight for it. This makes the missile less likely to end up in a bush somewhere and also increases the damage it does.
+
+If you have such a launcher equipped, press `P` (by default) to toggle the top-down mode. Then simply lock on and fire.
 
 
 ### Vector 21

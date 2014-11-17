@@ -19,6 +19,7 @@ This list shows the most prominent features of AGM, sorted by the PBO containing
 *Requires: AGM_Core*
 
 - Adjusts AI skill values to make for more interesting gameplay
+- Change firing modes to encourage AI to fire bursts and full-auto - rather than fire single-shot laser rounds - to spice up gameplay.
 
 
 ### AGM_Aircraft  
@@ -64,11 +65,17 @@ No gameplay changes
 - Adjusts the default setting for the hardest difficulty setting to more closely resemble A2 settings
 
 
+### AGM_Disposable
+*Requires: AGM_Core*
+
+- Makes the NLAW disposable and provides the tools for other addons to do the same.
+
+
 ### AGM_Explosives  
 *Requires: AGM_Core, AGM_Interaction*
 
 - Enables more precise placement of explosives
-- Offers different trigger types
+- Offers different trigger types, like clackers and dead man switches
 - Enables attaching explosives to vehicles
 
 
@@ -77,6 +84,7 @@ No gameplay changes
 
 - Offers a custom fire control system for tanks and helicopters
 - Enables engaging stationary and moving targets
+- Changes the default range finders in vehicles to require manual lasing
 
 
 ### AGM_GForces  
@@ -91,6 +99,7 @@ No gameplay changes
 
 - Provides colour effects for sunglasses
 - Dust thrown up by helicopters, explosions and gunfire
+- Other visual effects like raindrops
 
 
 ### AGM_Grenades  
@@ -98,6 +107,7 @@ No gameplay changes
 
 - Provides different modes for throwing grenades (high throw, roll...)
 - Adds hand flares
+- Adds M84 stun grenade
 - Buffs existing flares
 
 
@@ -112,6 +122,7 @@ No gameplay changes
 *Requires: AGM_Core*
 
 - Adds a new interaction system for yourself and other units/vehicles
+- Enables users to choose between a command-rose menu, and a "Flow Menu"
 - Adds team and group management options (Join fire teams, leave your group etc.)
 - Provides interaction options with civilians (sending them away etc.)
 - Introduces a hotkey for door opening and incremental door opening
@@ -126,6 +137,7 @@ No gameplay changes
 - Associates items with replacing tyres and tracks (cars come with a spare tyre)
 - Provides more options for refueling (jerrycans, draining fuel from one vehicle for another one etc.)
 - Enables cargo transport (load ammoboxes and static weapons into vehicles)
+- Enables fortification placement.
 - Advanced static weapons interaction (drag and rotate static weapons)
 - Adds the option to cut fences using the toolkit
 - Adds recharging UAVs with batteries
@@ -141,8 +153,12 @@ No gameplay changes
 *Requires: AGM_Core, AGM_Interaction*
 
 - Increases size of coordinates and compass on the map
+- Brings back the NATO symbols
+- Replaces the vanilla marker placement system to allow for faster selection of the marker symbol
 - Adds a map tool for easier measuring of distances
+- Enables players with map tools to draw lines on the map
 - Adds a bluforce tracking module
+- Displays coords on the map for players with a GPS
 
 
 ### AGM_Markers  
@@ -158,6 +174,7 @@ No gameplay changes
 - Adds pain and morphine simulation
 - Introduces unconsciousness and bleeding
 - Enables patient transport (dragging, carrying, loading into vehicles)
+- Removes differences in armor for different units
 
 
 ### AGM_Movement  
@@ -187,6 +204,13 @@ No gameplay changes
 - Introduces weapon temperature simulation and weapon jamming
 - Hot weapons are more prone to jamming
 - Adds the ability to changes barrels on machine guns
+
+
+### AGM_Parachute
+*Requires: AGM_Core*
+
+- Smoothens parachute landing animation
+- Replaces the altitude UI element with an altimeter item
 
 
 ### AGM_Ragdolls  
@@ -225,22 +249,28 @@ No gameplay changes
 - Introduces weapon resting and bipod deployment
 
 
+### AGM_Scopes
+*Requires: AGM_Core*
+
+- Enables snipers to adjust their scopes horizontally and vertically in mils.
+
+
 ### AGM_Smallarms  
 *Requires: AGM_Core*
 
 - Changes various weapon statistics to more true-to-life values
 
 
-### AGM_StriderFix  
-*Requires: AGM_Core*
-
-- Fixes the azimuth display on the commander optic of the Fennek/Strider
-
-
 ### AGM_Thermals  
 *Requires: AGM_Core*
 
 - Adjusts the thermal properties of humans making them less like torches
+
+
+### AGM_TopDownAttack
+*Requires: AGM_Core*
+
+- Adds a top-down attack mode for the compact Titan
 
 
 ### AGM_Vector  
@@ -265,5 +295,5 @@ No gameplay changes
 ### AGM_Wind  
 *Requires: AGM_Core, AGM_Interaction*
 
-- Adds wind and humidity ballistics
+- Adds ballistic influences of wind, air density and temperature
 - Introduces the Kestrel wind measuring device
