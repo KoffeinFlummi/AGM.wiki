@@ -32,6 +32,8 @@ Downloaded AGM and have no idea where to start? This page serves as a document t
 - [Overheating & Weapon Jamming](#overheating--weapon-jamming)
 - [Checking Your Ammo](#checking-your-ammo)
 - [Weapon Resting](#weapon-resting)
+- [Scope Adjustment](#scope-adjustment)
+- [Top Down Attack](#top-down-attack)
 - [Vector 21](#vector-21)
 - [Wind](#wind)
 
