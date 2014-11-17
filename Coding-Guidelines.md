@@ -93,6 +93,8 @@ All functions should include a comment at the top stating:
 - Arguments with description and type
 - Return Value
 
+If you have a very specific function you need for something like recursion, it is fine to use a local function.
+
 ---
 
 #### Disclaimer
