@@ -146,7 +146,7 @@ No gameplay changes
 ### AGM_MagazineRepack  
 *Requires: AGM_Core, AGM_Interaction*
 
-- __Repacking magazines.__
+- __Repacking magazines.__  
 	Adds ability to repack magazines of the same type. An optional module provides options to adjust the repacking time of single rounds and whole magazines to the mission maker.
 
 
@@ -163,10 +163,11 @@ No gameplay changes
 
 
 ### AGM_Markers  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- __Improved marker placement.__
-Expands the "Insert Marker" menu and allows to rotate map markers.
+- __Improved marker placement.__  
+	Expands the "Insert Marker" menu and allows to rotate map markers.
 
 
 ### AGM_Medical  
@@ -180,20 +181,30 @@ Expands the "Insert Marker" menu and allows to rotate map markers.
 
 
 ### AGM_Movement  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- __Jumping.__
+- __Jumping.__  
 	Adds the ability to jump when pressing the vault key while moving. (V - key)
-- __Minor animation tweaks.__
+- __Minor animation tweaks.__  
 	Walking slowly with the weapon lowered now has a less silly looking animation.
-- __Fatigue adjustments.__
+- __Fatigue adjustments.__  
 	Soldiers get fatigued slower, but regain their stamina slower aswell. Fatgiued soldiers have a less reduced walking speed and no longer turn into snails.
-- __Weight display.__
+- __Weight display.__  
 	Adds a weight of the current loadout display in the inventory to estimate the fatigue gain while moving in combat. Can be adjusted to display lb. instead of kg in the AGM Options Menu.
 
 
+### AGM_NameTags  
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
+
+- __Nametag and rank display.__  
+	Adds nametags and soldier ranks to friendly players in multiplayer. This can be adjusted in the AGM Options Menu to not display the rank, display all nametags of nearby soldiers instead of those who are looked directly at, to require a button press to show the nametags or to disable them altogether.
+
+
 ### AGM_NightVision  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
 - __Image quality.__  
 	Adds a post-processing effect to night vision devices making them more realistic and night battles actually harder instead of easier.
