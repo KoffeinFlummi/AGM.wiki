@@ -281,6 +281,7 @@ No gameplay changes
 
 ### AGM_Vehicles  
 *Requires: AGM_Core*
+*Fully multiplayer and Zeus compatible*
 
 - __Speedlimiter.__
 	Adds ability to limit the max. speed of any vehicle. (Delete key)
@@ -304,9 +305,16 @@ No gameplay changes
 
 ### AGM_WeaponSelect  
 *Requires: AGM_Core*
+*Fully multiplayer and Zeus compatible*
 
-- Makes it possible to select weapons using your number keys 1-5
-- Adds the option to select leathal/non-lethal grenades using 6/7
+- __Quickly select weapons.__
+	The number key can be used to quickly switch between weapons. (1 key, pistol, 2 key rifle, 3 key grenade launcher, 4 key rocket launcher, 5 key binocular)
+- __Holster weapon. 
+	Adds the ability to holster a weapon on the back. (0 key)
+- __Quickly turn engine on and off (0 key turn off, 1 key turn on)
+- __Quickly switch between vehicle weapons (1-3 key
+- __Grenade select__
+	To prevent accidents a grenade has to be selected before it can be thrown. Toggles between explosive and non-explosive grenades. When spamming the throw key, the player won't automatically switch to frag grenades when all smokes are used up. Also shows an indicator to quickly see how many grenades are left when selecting and after throwing (6 key switch between frag grenades, 7 key switch bewteen other grenades)
 
 
 ### AGM_Wind  
