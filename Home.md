@@ -282,23 +282,23 @@ No gameplay changes
 ### AGM_Vehicles  
 *Requires: AGM_Core*
 
-- Speedlimiter.
+- __Speedlimiter.__
 	Adds ability to limit the max. speed of any vehicle. (Delete key)
 - Engine start deleay.
 	The engine has to be started before the vehicle can move. Starting the engine takes aprox. 1 to 2 seconds.
-- Fuel capacity
+- __Fuel capacity.__
 	The range of all vehicle gets siginificantly reduced to reflect ranges of their real life counterparts. Scaled down to match the relative short distances in Arma. A full vehicle on mission start should still most likely never need a refueling during a mission.
-- Main gun muzzles
+- __Main gun muzzles.__
 	APCs and Tanks now share a muzzle for all ammunition types of their main guns. This prevents an exploit that skips the reloading time of a round or clip while changing the ammunition type. Also makes it possible to switch between ammunition types using the scroll wheel like in Arma 2.
-- Boat machine gun tracers
+- __Boat machine gun tracers.__
 	NATO and AAF armed boats now use their respective tracer colours like any vehicle when they fire their rear gun. (Red for BluFor, yellow for Indep)
-- Improved smoke launcher of Fennek (Strider)
+- __Improved smoke launcher of Fennek (Strider).__
 	Reduced smoke sheel count and launch angle of the AAF Fennek to match the models smoke launcher.
-- Stabilized optic of Fennek (Strider)
+- __Stabilized optic of Fennek (Strider).__
 	The commanders optic of the Fennek is fully stabilized IRL and now in Arma too.
-- Vehicle mounted machine guns ROF.
+- __Vehicle mounted machine guns ROF.__
 	The rate of fire of vehicle mounted miniguns and machine guns is adjusted to match real life values.
-- 120mm gun and mortar behavior
+- __120mm gun and mortar behavior.__
 	MBT main guns and mortars can no longer lock on enemies. The AT rounds of both now have a raised cost values to encourage the AI to not use those rounds against foot soldiers over their machine guns or HE rounds.
 
 
