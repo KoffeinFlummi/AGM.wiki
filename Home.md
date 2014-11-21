@@ -307,16 +307,16 @@ No gameplay changes
 *Requires: AGM_Core*
 *Fully multiplayer and Zeus compatible*
 
-- __Weapons select.__
-	The number key can be used to quickly switch between weapons. (1 key, pistol, 2 key rifle, 3 key grenade launcher, 4 key rocket launcher, 5 key binocular)
+- __Weapon select.__
+	The number key can be used to quickly switch between weapons. (1 key - pistol, 2 key - rifle, 3 key - grenade launcher, 4 key - rocket launcher, 5 key - binocular)
 - __Holster weapon.__
 	Adds the ability to holster a weapon on the back. (0 key)
 - __Engine select.__
-	Quickly turn engine on and off (0 key turn off, 1 key turn on)
+	Quickly turn engine on and off (1 key - turn off, 2 key - turn on)
 - __Weapon select.__
 	Quickly switch between vehicle weapons (1-3 key)
 - __Grenade select.__
-	To prevent accidents a grenade has to be selected before it can be thrown. Toggles between explosive and non-explosive grenades. When spamming the throw key, the player won't automatically switch to frag grenades when all smokes are used up. Also shows an indicator to quickly see how many grenades are left when selecting and after throwing (6 key switch between frag grenades, 7 key switch bewteen other grenades)
+	To prevent accidents a grenade has to be selected before it can be thrown. Toggles between explosive and non-explosive grenades. When spamming the throw key, the player won't automatically switch to frag grenades when all smokes are used up. Also shows an indicator to quickly see how many grenades are left when selecting and after throwing (6 key - switch between frag grenades, 7 key - switch between other grenades)
 
 
 ### AGM_Wind  
