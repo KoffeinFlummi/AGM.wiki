@@ -281,6 +281,7 @@ No gameplay changes
 
 ### AGM_Vehicles  
 *Requires: AGM_Core*
+
 *Fully multiplayer and Zeus compatible*
 
 - __Speedlimiter.__
@@ -305,6 +306,7 @@ No gameplay changes
 
 ### AGM_WeaponSelect  
 *Requires: AGM_Core*
+
 *Fully multiplayer and Zeus compatible*
 
 - __Weapon select.__
