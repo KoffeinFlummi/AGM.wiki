@@ -244,9 +244,18 @@ No gameplay changes
 
 
 ### AGM_Resting  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
 - Introduces weapon resting and bipod deployment
+
+
+### AGM_SafeMode  
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
+
+- __Safety catch.__
+	You can now use the safety catch of any weapon. Switching weapon modes takes the safety off. (Strg + ~ key)
 
 
 ### AGM_Scopes
@@ -256,27 +265,43 @@ No gameplay changes
 
 
 ### AGM_Smallarms  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Changes various weapon statistics to more true-to-life values
+- __Magazine Names.__
+	Unifies the name formating of magazines similar to Arma 2 standards.
+- __No tracers in non-tracer mags.__
+	Assault rifles no longer have tracer rounds in their non-tracer magazines. This doesn't effect the additional tracers in the last rounds of machine gun magazines.
+- __Real magazine round counts.__
+	All pistol and sub machine gun magazines now have adjusted capacaties to match their real life counterparts.
 
 
 ### AGM_Thermals  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Adjusts the thermal properties of humans making them less like torches
+- __Body Warmth.__
+	Adjusts the thermal properties of humans making them less like torches.
 
 
 ### AGM_TopDownAttack
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Adds a top-down attack mode for the compact Titan
+- __Top Down Mode__.
+	Adds a top-down attack mode for the compact Titan. (P key to toggle between direct and top down mode)
 
 
 ### AGM_Vector  
 *Requires: AGM_Core*
 
 - Adds the Vector IV rangefinder, including all real-life usage modes (distance between two points, angle between two points etc.)
+
+
+### AGM_VehicleLock  
+*Requires: AGM_Core, AGM_Interaction*
+
+- tbd
 
 
 ### AGM_Vehicles  
