@@ -146,7 +146,8 @@ No gameplay changes
 ### AGM_MagazineRepack  
 *Requires: AGM_Core, AGM_Interaction*
 
-- Adds magazine repacking funtionality
+- __Repacking magazines.__
+	Adds ability to repack magazines of the same type. An optional module provides options to adjust the repacking time of single rounds and whole magazines to the mission maker.
 
 
 ### AGM_Map  
@@ -164,7 +165,8 @@ No gameplay changes
 ### AGM_Markers  
 *Requires: AGM_Core*
 
-- Expands the "Insert Marker" menu and allows to rotate map markers.
+- __Improved marker placement.__
+Expands the "Insert Marker" menu and allows to rotate map markers.
 
 
 ### AGM_Medical  
@@ -180,9 +182,14 @@ No gameplay changes
 ### AGM_Movement  
 *Requires: AGM_Core*
 
-- Minor animation tweaks like the addition of jumping
-- Fatigue enhancements, introducing blackouts and stumbling
-- Adds a weight display in the inventory
+- __Jumping.__
+	Adds the ability to jump when pressing the vault key while moving. (V - key)
+- __Minor animation tweaks.__
+	Walking slowly with the weapon lowered now has a less silly looking animation.
+- __Fatigue adjustments.__
+	Soldiers get fatigued slower, but regain their stamina slower aswell. Fatgiued soldiers have a less reduced walking speed and no longer turn into snails.
+- __Weight display.__
+	Adds a weight of the current loadout display in the inventory to estimate the fatigue gain while moving in combat. Can be adjusted to display lb. instead of kg in the AGM Options Menu.
 
 
 ### AGM_NightVision  
