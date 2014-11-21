@@ -188,41 +188,60 @@ No gameplay changes
 ### AGM_NightVision  
 *Requires: AGM_Core*
 
-- Adds a post-processing effect to NVGs making them more realistic
-- Enables the user to manually adjust NVG brightness
+- __Image quality.__
+	Adds a post-processing effect to night vision devices making them more realistic and night battles actually harder instead of easier.
+- __Blending effects.__
+	Adds a blending effect depending on ammunition type when firing while using a night vision device. Especially tracer rounds are bright, but you can use the IR-dim tracers from AGM_Ballistics to reduce tis effect.
+- __Brightness adjustment.__
+	Enables the user to manually adjust NVG brightness. (Alt + PgUp, Alt + PgDn - key)
 
 
 ### AGM_NoRadio  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Mutes the player's automatic callouts (Enemy man - 100m - Front)
+- __Silent avatar.__
+	Mutes the player's automatic callouts (Enemy man - 100m - Front). This is very usefull in COOP and PvP. If you mainly play in single player mode you want to delete this file most likely though.
 
 
 ### AGM_Overheating  
-*Requires: AGM_Core, AGM_Interaction*
+*Requires: AGM_Core, AGM_Interaction*  
+*Fully multiplayer and Zeus compatible*  
 
-- Introduces weapon temperature simulation and weapon jamming
-- Hot weapons are more prone to jamming
-- Adds the ability to changes barrels on machine guns
+- __Weapon Jamming__
+	Adds a propability to jam a weapon when firing. Jams can be cleared by reloading or by using the clear jam-key. (shift + R key)
+- __Temperature simulation__
+	Introduces weapon temperature simulation depending on weapon and bullet mass. Hot weapons are more prone to jamming. Depending on weapon type the accuracy and in extrem cases the muzzle velocity might be reduced on high temperatues. Adds smoke puff and heat refraction effects to indicate this.
+- __Spare barrels.__
+	Adds the ability to changes barrels on machine guns to compensate for those effects.
 
 
 ### AGM_Parachute
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Smoothens parachute landing animation
-- Replaces the altitude UI element with an altimeter item
+- __Altimeter__
+	Removes the altitude and descend speed UI elements when free-falling and parachuting on higher difficulties and instead adds an altimeter watch type item.
+- __Non-steerable parachute__
+	Adds a non-steerable parachute variant for jet pilots. Model is still a place holder.
+- __Landing animation__
+	Smoothens parachute landing animation.
 
 
 ### AGM_Ragdolls  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Changes the ragdolls to react more to the force of shots and explosions
+- __Adjusted PhysiX implementation.__
+	Changes the ragdolls to react more to the force of shots and explosions.
 
 
 ### AGM_RealisticNames  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Changes the names of vehicles and weapons to their real-world counterparts whenever possible
+- __Real names.__
+	Changes the names of vehicles, magazines, weapons, grenades, explosive charges and mines to their respective real-world counterparts whenever possible.
 
 
 ### AGM_Recoil  
