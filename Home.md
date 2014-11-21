@@ -226,28 +226,43 @@ No gameplay changes
 
 
 ### AGM_Recoil  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Overhauls the recoil system reducing upwards recoil and introducing camshake when firing
+- __Recoil adjustment.__
+	Overhauls the recoil system reducing upwards recoil.
+- __Advanced cam shake.__
+	Introducing camshake when firing on foot or as vehicle gunner depending on stance and weapon type.
+- __Burst dispersion.__
+	Firing in longer burst (> 3 rounds per burst) slightly reduces the accuracy. Firing machine guns in bursts is now usefull.
 
 
 ### AGM_Reload  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Hides the display showing your current ammo count and introducing an option to check your magazine
+- __Ammo count.__
+	Hides the actual round count of magazines and removes the icon when the current magazine is emptied. The player can instead check the magazine weight, but that gives only estimated values for magazines with more than 10 rounds. (Strg + R key)
 
 
 ### AGM_Respawn  
-*Requires: AGM_Core, AGM_Interaction*
+*Requires: AGM_Core, AGM_Interaction*  
+*Fully multiplayer and Zeus compatible*  
 
-- Adds a respawn module for mission makers
+- __Respawn with same gear.__
+	Requires the Respawn Gear module to be placed. Respawned soldiers now have their loadout when killed.
+- __Friendly Fire messages.__
+	Shows friendly fire warnings in system chat if the module is placed. Works even in higher difficulties where kill messages are normally disabled.
+- __Rallypoints.__
+	Adds rallypoints to all 3 sides to enable teleportation from base spawn to FOBs. Requires some setup from the mission maker.
 
 
 ### AGM_Resting  
 *Requires: AGM_Core*  
 *Fully multiplayer and Zeus compatible*  
 
-- Introduces weapon resting and bipod deployment
+- __Weapon resting.__
+	Introduces weapon resting and bipod deployment. (Tab - key)
 
 
 ### AGM_SafeMode  
