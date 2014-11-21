@@ -284,7 +284,7 @@ No gameplay changes
 
 - __Speedlimiter.__
 	Adds ability to limit the max. speed of any vehicle. (Delete key)
-- Engine start deleay.
+- __Engine start deleay.__
 	The engine has to be started before the vehicle can move. Starting the engine takes aprox. 1 to 2 seconds.
 - __Fuel capacity.__
 	The range of all vehicle gets siginificantly reduced to reflect ranges of their real life counterparts. Scaled down to match the relative short distances in Arma. A full vehicle on mission start should still most likely never need a refueling during a mission.
