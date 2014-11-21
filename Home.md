@@ -293,7 +293,7 @@ No gameplay changes
 
 
 ### AGM_Vector  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
 
 - Adds the Vector IV rangefinder, including all real-life usage modes (distance between two points, angle between two points etc.)
 
@@ -305,9 +305,8 @@ No gameplay changes
 
 
 ### AGM_Vehicles  
-*Requires: AGM_Core*
-
-*Fully multiplayer and Zeus compatible*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
 - __Speedlimiter.__
 	Adds ability to limit the max. speed of any vehicle. (Delete key)
@@ -330,9 +329,8 @@ No gameplay changes
 
 
 ### AGM_WeaponSelect  
-*Requires: AGM_Core*
-
-*Fully multiplayer and Zeus compatible*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
 - __Weapon select.__
 	The number key can be used to quickly switch between weapons. (1 key - pistol, 2 key - rifle, 3 key - grenade launcher, 4 key - rocket launcher, 5 key - binocular)
