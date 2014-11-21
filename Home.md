@@ -144,7 +144,10 @@ No gameplay changes
 
 
 ### AGM_MagazineRepack  
-*Requires: AGM_Core, AGM_Interaction*
+*Requires: AGM_Core, AGM_Interaction*  
+*Fully multiplayer and Zeus compatible*  
+
+
 
 - Adds magazine repacking funtionality
 
@@ -162,9 +165,13 @@ No gameplay changes
 
 
 ### AGM_Markers  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully Zeus compatible*  
 
-- Expands the "Insert Marker" menu and allows to rotate map markers.
+- __Improved marker type selection.__
+	Expands the "Insert Marker" menu and allows to rotate map markers.
+
+*Note:* This might cause issues for JIP (join in progress) playes due to bugs in the Arma engine. Note that even without AGM, previously placed markers might be deleted when a JIP player places any. Vote on this Arma feedback ticked to resolve this issue: http://feedback.arma3.com/view.php?id=19879
 
 
 ### AGM_Medical  
@@ -178,22 +185,35 @@ No gameplay changes
 
 
 ### AGM_Movement  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Minor animation tweaks like the addition of jumping
-- Fatigue enhancements, introducing blackouts and stumbling
-- Adds a weight display in the inventory
+- __Jumping.__
+	The player now jumps when pressing the vaulting key while moving. (V - key)
+- __Minor animation tweaks.__
+	Slowly walking with lowered weapon now has a less silly animation.
+- __Weight display in inventory.__
+	Adds a weight display in the inventory to estimate the fatigue gains when moving in combat.
+
+
+### AGM_NameTags
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
+
+- __Name tags and unit ranks__
+	Displays the name and rank of friendly players above their head in multiplayer. This can be adjusted in the AGM Options Menu. You can disable the rank display, show the names of everyone around you instead of only those you are looking at directly, enable the player names only when pressing a button or disable them altogether.
 
 
 ### AGM_NightVision  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
 - __Image quality.__
 	Adds a post-processing effect to night vision devices making them more realistic and night battles actually harder instead of easier.
 - __Blending effects.__
-	Adds a blending effect depending on ammunition type when firing while using a night vision device. Especially tracer rounds are bright, but you can use the IR-dim tracers from AGM_Ballistics to reduce tis effect.
+	Adds a blending effect depending on ammunition type when firing while using a night vision device. Especially tracer rounds are bright, but you can use the IR-dim tracers from AGM_Ballistics to reduce this effect.
 - __Brightness adjustment.__
-	Enables the user to manually adjust NVG brightness. (Alt + PgUp, Alt + PgDn - key)
+	Enables the user to manually adjust the brightness of night vision devices. (Alt + PgUp, Alt + PgDn - key)
 
 
 ### AGM_NoRadio  
