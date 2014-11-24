@@ -155,7 +155,6 @@ No gameplay changes
 
 - Increases size of coordinates and compass on the map
 - Brings back the NATO symbols
-- Replaces the vanilla marker placement system to allow for faster selection of the marker symbol
 - Adds a map tool for easier measuring of distances
 - Enables players with map tools to draw lines on the map
 - Adds a bluforce tracking module
@@ -189,7 +188,7 @@ No gameplay changes
 - __Minor animation tweaks.__  
 	Walking slowly with the weapon lowered now has a less silly looking animation.
 - __Fatigue adjustments.__  
-	Soldiers get fatigued slower, but regain their stamina slower aswell. Fatgiued soldiers have a less reduced walking speed and no longer turn into snails.
+	Soldiers get fatigued slower, but regain their stamina slower aswell. Fatigued soldiers have a faster walking speed and no longer turn into snails.
 - __Weight display.__  
 	Adds a weight of the current loadout display in the inventory to estimate the fatigue gain while moving in combat. Can be adjusted to display lb. instead of kg in the AGM Options Menu.
 
@@ -250,7 +249,7 @@ No gameplay changes
 *Requires: AGM_Core*  
 *Fully multiplayer and Zeus compatible*  
 
-- __Adjusted PhysiX implementation.__  
+- __Adjusted Ragdolls.__  
 	Changes the ragdolls to react more to the force of shots and explosions.
 
 
@@ -306,8 +305,8 @@ No gameplay changes
 *Requires: AGM_Core*  
 *Fully multiplayer and Zeus compatible*  
 
-- __Safety catch.__  
-	You can now use the safety catch of any weapon. Switching weapon modes takes the safety off. (Strg + ~ key)
+- __Safety.__  
+	You can now use the safety mode of any weapon. Switching weapon modes takes the safety off. (Strg + ~ key)
 
 
 ### AGM_Scopes
@@ -373,7 +372,7 @@ No gameplay changes
 - __Improved smoke launcher of Fennek (Strider).__  
 	Reduced smoke sheel count and launch angle of the AAF Fennek to match the models smoke launcher.
 - __Stabilized optic of Fennek (Strider).__  
-	The commanders optic of the Fennek is fully stabilized IRL and now in Arma too.
+	Stabilizes the commander's view in the Fennek (Strider).
 - __Vehicle mounted machine guns ROF.__  
 	The rate of fire of vehicle mounted miniguns and machine guns is adjusted to match real life values.
 - __120mm gun and mortar behavior.__  
