@@ -16,8 +16,7 @@ If you downloaded AGM, but have no idea where to start, visit [this page](https:
 This list shows the most prominent features of AGM, sorted by the PBO containing them
 
 ### AGM_AI  
-*Requires: AGM_Core*  
-*Fully multiplayer and Zeus compatible*  
+*Requires: AGM_Core, Fully multiplayer and Zeus compatible*  
 
 - __Adjusted AI skill values.__  
   The idea here is to reduce the AI's godlike aiming capabilties while retaining it's high intelligence.
@@ -34,8 +33,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 
 
 ### AGM_Aircraft  
-*Requires: AGM_Core*  
-*Fully multiplayer and Zeus compatible*  
+*Requires: AGM_Core, Fully multiplayer and Zeus compatible*  
 
 - __Adjusted flight behaviour__  
   Changes the flight behaviour of various aircraft
@@ -63,8 +61,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 
 
 ### AGM_Backblast  
-*Requires: AGM_Core*  
-*Fully multiplayer and Zeus compatible*  
+*Requires: AGM_Core, Fully multiplayer and Zeus compatible*  
 
 - __AT weapon backblast__  
   Creates a backblast zone behind units firing AT weapons. The size and shape of the backblast zone depends on the launcher used.
@@ -73,16 +70,14 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 
 
 ### AGM_Backpacks  
-*Requires: AGM_Core*  
-*Fully multiplayer and Zeus compatible*  
+*Requires: AGM_Core, Fully multiplayer and Zeus compatible*  
 
 - __Lock backpack__  
   Adds the ability to lock backpacks. Locked backpacks can't be accessed by others.
 
 
 ### AGM_Ballistics  
-*Requires: AGM_Core*
-*Fully multiplayer and Zeus compatible*  
+*Requires: AGM_Core, Fully multiplayer and Zeus compatible*  
 
 - __Realistic rifle ammunition__  
   Changes include adjusted muzzle velocity, air friction and dispersion based on real life values.
