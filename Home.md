@@ -87,7 +87,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
   Silencers no longer decrease the muzzle velocity and are generally less effective when used with normal ammunition. They now only remove the muzzle blast and flash. To prevent the crack caused by super sonic projectiles, AGM introduces sub sonic ammunition. This is also fully compatible with AI. Sub sonic ammunition is available for the calibers 5.56mm, 6.5mm and 7.62mm.
 - __Armour piercing ammunition__  
   Armour piercing rounds have higher penetration values against light armoured targets or other obstacles on the battlefield. Their drawback is a slighly decreased man-stopping power. AP rounds are available for the calibers 5.56mm, 6.5mm and 7.62mm.
-- __IR-Dim tracer ammunition__
+- __IR-Dim tracer ammunition__  
   IR-Dim ammunition is similar to tracer rounds, but their tracers are only visible using night vision devices.
 - __M118 Long range ammunition__  
   The M14 EBR now uses ammunition with decreased muzzle velocity and air friction to improve precission on long ranges.
