@@ -16,47 +16,94 @@ If you downloaded AGM, but have no idea where to start, visit [this page](https:
 This list shows the most prominent features of AGM, sorted by the PBO containing them
 
 ### AGM_AI  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Adjusts AI skill values to make for more interesting gameplay
-- Change firing modes to encourage AI to fire bursts and full-auto - rather than fire single-shot laser rounds - to spice up gameplay.
+- __Adjusted AI skill values.__  
+  The idea here is to reduce the AI's godlike aiming capabilties while retaining it's high intelligence.  
+  The AI should be smart enough to move through a town, but also be 'human' in their reaction time and aim.  
+  Note: All these values can still be adjusted via scripts, these arrays just change what 0 & 1 are for setSkill.  
+- __Firing in burst mode.__  
+  AIs will now use the automatic mode of their weapons on short distances, instead of always relying on firing single shots in quick succession.
+- __Longer engagement ranges.__  
+The maximum engagement ranges are increased: AI will fire in bursts with variable length on high ranges of 500 - 700 meters, depending on their weapon and optic.
+- __No deadzones in CQB.__  
+  Some weapons had minimum engagement ranges. If you were as close as 2 meters to an AAF soldier, he wouldn't open fire, because the AI couldn't find any valid fire mode for their weapon. AGM removes this behaviour mostly notable in CQB by adding a valid firing mode.
+- __No scripting__  
+  All changes of AGM AI are config based to ensure full compatibility with advanced AI modifications like ASR AI.
 
 
 ### AGM_Aircraft  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Various adjustments to A2A, A2G and G2A munitions
-- Adds a semi-automatic flare mode
-- Changes the flight behaviour of various aircraft
-- Adds a laser marker to the copilot seat of the Wildcat
-- Fixes the HUD of the Comanche
-- Adds a HUD to the AH-9
+- __Adjusted flight behaviour__  
+  Changes the flight behaviour of various aircraft
+- __Various adjustments to A2A, A2G and G2A munitions__  
+  _- needs documentaion -_
+- __Missile lock warnings__  
+  Adds missile-lock warning systems to helicopters and planes based on the various real life capabilities.
+- __Semi-automatic flare mode__  
+  Adds the semi-automatic flare mode known from Arma 2. The key to switch the mode still exists in Arma 3's key settings, but is unused.
+- __Ejecting from pilot and copilot seats__  
+  Pilots and copilots of all helicopters can now eject.
+- __Laser marker for wildcat__  
+  Adds a laser marker to the copilot seat of the Wildcat
+- __AH-9 HUD__  
+  Adds a HUD to the AH-9 based on the comanches HUD.
 
 
 ### AGM_Attach  
 *Requires: AGM_Core, AGM_Interaction*
 
-- Enables player to attach IR strobes and chemlights to themselves
+- __Attach items to uniform__  
+  Enables player to attach IR grenades and chemlights to themselves.
+- __IR Strobe__  
+  Adds an attachable IR strobe, which is only visible using night vision devices and offers better visibility than IR grenades.
 
 
 ### AGM_Backblast  
-*Requires: AGM_Core*
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
 
-- Creates a backblast zone behind units firing AT weapons
-- Creates an overpressure zone in front of tank cannons
+- __AT weapon backblast__  
+  Creates a backblast zone behind units firing AT weapons. The size and shape of the backblast zone depends on the launcher used.
+- __120mm tank gun danger zone__  
+  Creates an overpressure zone in front of tank cannons when firing.
+
+
+### AGM_Backpacks  
+*Requires: AGM_Core*  
+*Fully multiplayer and Zeus compatible*  
+
+- __Lock backpack__  
+  Adds the ability to lock backpacks. Locked backpacks can't be accessed by others.
 
 
 ### AGM_Ballistics  
 *Requires: AGM_Core*
+*Fully multiplayer and Zeus compatible*  
 
-- Various changes to the different ammo types making them more realistic
-- Nerfs body armour to a more realistic level
+- __Realistic rifle ammunition__  
+  Changes include adjusted muzzle velocity, air friction and dispersion based on real life values.
+- __Body armour nerf__  
+  Nerfs protection values of vests, CSAT uniforms and various campaign only gear to more realistic levels comparable to Arma 2 levels.
+- __Realistic silencers and sub-sonic ammunition__  
+  Silencers no longer decrease the muzzle velocity and are generally less effective when used with normal ammunition. They now only remove the muzzle blast and flash. To prevent the crack caused by super sonic projectiles, AGM introduces sub sonic ammunition. This is also fully compatible with AI. Sub sonic ammunition is available for the calibers 5.56mm, 6.5mm and 7.62mm.
+- __Armour piercing ammunition__  
+  Armour piercing rounds have higher penetration values against light armoured targets or other obstacles on the battlefield. Their drawback is a slighly decreased man-stopping power. AP rounds are available for the calibers 5.56mm, 6.5mm and 7.62mm.
+- __IR-Dim tracer ammunition__
+  IR-Dim ammunition is similar to tracer rounds, but their tracers are only visible using night vision devices.
+- __M118 Long range ammunition__  
+  The M14 EBR now uses ammunition with decreased muzzle velocity and air friction to improve precission on long ranges.
+- __Flash suppressors__  
+  Flash suppressors are similar to sound suppressors and prevent the muzzle flash reducing visibilty without decreasing combat effectiveness. Flash suppressors are available for the calibers 5.56mm, 6.5mm, 7.62mm, .45 ACP and 9mm.
 
 
 ### AGM_Core  
 *Requires: CBA*
 
-No gameplay changes
+- The heart and mind of AGM. Provides common functions used all over the mod. No gameplay changes.
 
 
 ### AGM_Difficulties  
@@ -147,7 +194,7 @@ No gameplay changes
 *Requires: AGM_Core, AGM_Interaction*
 
 - __Repacking magazines.__  
-	Adds ability to repack magazines of the same type. An optional module provides options to adjust the repacking time of single rounds and whole magazines to the mission maker.
+  Adds ability to repack magazines of the same type. An optional module provides options to adjust the repacking time of single rounds and whole magazines to the mission maker.
 
 
 ### AGM_Map  
@@ -166,7 +213,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Improved marker placement.__  
-	Expands the "Insert Marker" menu and allows to rotate map markers.
+  Expands the "Insert Marker" menu and allows to rotate map markers.
 
 
 ### AGM_Medical  
@@ -184,13 +231,13 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Jumping.__  
-	Adds the ability to jump when pressing the vault key while moving. (V - key)
+  Adds the ability to jump when pressing the vault key while moving. (V - key)
 - __Minor animation tweaks.__  
-	Walking slowly with the weapon lowered now has a less silly looking animation.
+  Walking slowly with the weapon lowered now has a less silly looking animation.
 - __Fatigue adjustments.__  
-	Soldiers get fatigued slower, but regain their stamina slower aswell. Fatigued soldiers have a faster walking speed and no longer turn into snails.
+  Soldiers get fatigued slower, but regain their stamina slower aswell. Fatigued soldiers have a faster walking speed and no longer turn into snails.
 - __Weight display.__  
-	Adds a weight of the current loadout display in the inventory to estimate the fatigue gain while moving in combat. Can be adjusted to display lb. instead of kg in the AGM Options Menu.
+  Adds a weight of the current loadout display in the inventory to estimate the fatigue gain while moving in combat. Can be adjusted to display lb. instead of kg in the AGM Options Menu.
 
 
 ### AGM_NameTags  
@@ -198,7 +245,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Nametag and rank display.__  
-	Adds nametags and soldier ranks to friendly players in multiplayer. This can be adjusted in the AGM Options Menu to not display the rank, display all nametags of nearby soldiers instead of those who are looked directly at, to require a button press to show the nametags or to disable them altogether.
+  Adds nametags and soldier ranks to friendly players in multiplayer. This can be adjusted in the AGM Options Menu to not display the rank, display all nametags of nearby soldiers instead of those who are looked directly at, to require a button press to show the nametags or to disable them altogether.
 
 
 ### AGM_NightVision  
@@ -206,11 +253,11 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Image quality.__  
-	Adds a post-processing effect to night vision devices making them more realistic and night battles actually harder instead of easier.
+  Adds a post-processing effect to night vision devices making them more realistic and night battles actually harder instead of easier.
 - __Blending effects.__  
-	Adds a blending effect depending on ammunition type when firing while using a night vision device. Especially tracer rounds are bright, but you can use the IR-dim tracers from AGM_Ballistics to reduce tis effect.
+  Adds a blending effect depending on ammunition type when firing while using a night vision device. Especially tracer rounds are bright, but you can use the IR-dim tracers from AGM_Ballistics to reduce tis effect.
 - __Brightness adjustment.__  
-	Enables the user to manually adjust NVG brightness. (Alt + PgUp, Alt + PgDn - key)
+  Enables the user to manually adjust NVG brightness. (Alt + PgUp, Alt + PgDn - key)
 
 
 ### AGM_NoRadio  
@@ -218,7 +265,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Silent avatar.__  
-	Mutes the player's automatic callouts (Enemy man - 100m - Front). This is very usefull in COOP and PvP. If you mainly play in single player mode you want to delete this file most likely though.
+  Mutes the player's automatic callouts (Enemy man - 100m - Front). This is very usefull in COOP and PvP. If you mainly play in single player mode you want to delete this file most likely though.
 
 
 ### AGM_Overheating  
@@ -226,11 +273,11 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Weapon Jamming__  
-	Adds a propability to jam a weapon when firing. Jams can be cleared by reloading or by using the clear jam-key. (shift + R key)
+  Adds a propability to jam a weapon when firing. Jams can be cleared by reloading or by using the clear jam-key. (shift + R key)
 - __Temperature simulation__  
-	Introduces weapon temperature simulation depending on weapon and bullet mass. Hot weapons are more prone to jamming. Depending on weapon type the accuracy and in extrem cases the muzzle velocity might be reduced on high temperatues. Adds smoke puff and heat refraction effects to indicate this.
+  Introduces weapon temperature simulation depending on weapon and bullet mass. Hot weapons are more prone to jamming. Depending on weapon type the accuracy and in extrem cases the muzzle velocity might be reduced on high temperatues. Adds smoke puff and heat refraction effects to indicate this.
 - __Spare barrels.__  
-	Adds the ability to changes barrels on machine guns to compensate for those effects.
+  Adds the ability to changes barrels on machine guns to compensate for those effects.
 
 
 ### AGM_Parachute
@@ -238,11 +285,11 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Altimeter__  
-	Removes the altitude and descend speed UI elements when free-falling and parachuting on higher difficulties and instead adds an altimeter watch type item.
+  Removes the altitude and descend speed UI elements when free-falling and parachuting on higher difficulties and instead adds an altimeter watch type item.
 - __Non-steerable parachute__  
-	Adds a non-steerable parachute variant for jet pilots. Model is still a place holder.
+  Adds a non-steerable parachute variant for jet pilots. Model is still a place holder.
 - __Landing animation__  
-	Smoothens parachute landing animation.
+  Smoothens parachute landing animation.
 
 
 ### AGM_Ragdolls  
@@ -250,7 +297,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Adjusted Ragdolls.__  
-	Changes the ragdolls to react more to the force of shots and explosions.
+  Changes the ragdolls to react more to the force of shots and explosions.
 
 
 ### AGM_RealisticNames  
@@ -258,7 +305,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Real names.__  
-	Changes the names of vehicles, magazines, weapons, grenades, explosive charges and mines to their respective real-world counterparts whenever possible.
+  Changes the names of vehicles, magazines, weapons, grenades, explosive charges and mines to their respective real-world counterparts whenever possible.
 
 
 ### AGM_Recoil  
@@ -266,11 +313,11 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Recoil adjustment.__  
-	Overhauls the recoil system reducing upwards recoil.
+  Overhauls the recoil system reducing upwards recoil.
 - __Advanced cam shake.__  
-	Introducing camshake when firing on foot or as vehicle gunner depending on stance and weapon type.
+  Introducing camshake when firing on foot or as vehicle gunner depending on stance and weapon type.
 - __Burst dispersion.__  
-	Firing in longer burst (> 3 rounds per burst) slightly reduces the accuracy. Firing machine guns in bursts is now usefull.
+  Firing in longer burst (> 3 rounds per burst) slightly reduces the accuracy. Firing machine guns in bursts is now usefull.
 
 
 ### AGM_Reload  
@@ -278,7 +325,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Ammo count.__  
-	Hides the actual round count of magazines and removes the icon when the current magazine is emptied. The player can instead check the magazine weight, but that gives only estimated values for magazines with more than 10 rounds. (Strg + R key)
+  Hides the actual round count of magazines and removes the icon when the current magazine is emptied. The player can instead check the magazine weight, but that gives only estimated values for magazines with more than 10 rounds. (Strg + R key)
 
 
 ### AGM_Respawn  
@@ -286,11 +333,11 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Respawn with same gear.__  
-	Requires the Respawn Gear module to be placed. Respawned soldiers now have their loadout when killed.
+  Requires the Respawn Gear module to be placed. Respawned soldiers now have their loadout when killed.
 - __Friendly Fire messages.__  
-	Shows friendly fire warnings in system chat if the module is placed. Works even in higher difficulties where kill messages are normally disabled.
+  Shows friendly fire warnings in system chat if the module is placed. Works even in higher difficulties where kill messages are normally disabled.
 - __Rallypoints.__  
-	Adds rallypoints to all 3 sides to enable teleportation from base spawn to FOBs. Requires some setup from the mission maker.
+  Adds rallypoints to all 3 sides to enable teleportation from base spawn to FOBs. Requires some setup from the mission maker.
 
 
 ### AGM_Resting  
@@ -298,7 +345,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Weapon resting.__  
-	Introduces weapon resting and bipod deployment. (Tab - key)
+  Introduces weapon resting and bipod deployment. (Tab - key)
 
 
 ### AGM_SafeMode  
@@ -306,7 +353,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Safety.__  
-	You can now use the safety mode of any weapon. Switching weapon modes takes the safety off. (Strg + ~ key)
+  You can now use the safety mode of any weapon. Switching weapon modes takes the safety off. (Strg + ~ key)
 
 
 ### AGM_Scopes
@@ -320,11 +367,11 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Magazine Names.__  
-	Unifies the name formating of magazines similar to Arma 2 standards.
+  Unifies the name formating of magazines similar to Arma 2 standards.
 - __No tracers in non-tracer mags.__  
-	Assault rifles no longer have tracer rounds in their non-tracer magazines. This doesn't effect the additional tracers in the last rounds of machine gun magazines.
+  Assault rifles no longer have tracer rounds in their non-tracer magazines. This doesn't effect the additional tracers in the last rounds of machine gun magazines.
 - __Real magazine round counts.__  
-	All pistol and sub machine gun magazines now have adjusted capacaties to match their real life counterparts.
+  All pistol and sub machine gun magazines now have adjusted capacaties to match their real life counterparts.
 
 
 ### AGM_Thermals  
@@ -332,7 +379,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Body Warmth.__  
-	Adjusts the thermal properties of humans making them less like torches.
+  Adjusts the thermal properties of humans making them less like torches.
 
 
 ### AGM_TopDownAttack
@@ -340,7 +387,7 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Top Down Mode__.  
-	Adds a top-down attack mode for the compact Titan. (P key to toggle between direct and top down mode)
+  Adds a top-down attack mode for the compact Titan. (P key to toggle between direct and top down mode)
 
 
 ### AGM_Vector  
@@ -360,23 +407,23 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Speedlimiter.__  
-	Adds ability to limit the max. speed of any vehicle. (Delete key)
+  Adds ability to limit the max. speed of any vehicle. (Delete key)
 - __Engine start deleay.__  
-	The engine has to be started before the vehicle can move. Starting the engine takes aprox. 1 to 2 seconds.
+  The engine has to be started before the vehicle can move. Starting the engine takes aprox. 1 to 2 seconds.
 - __Fuel capacity.__  
-	The range of all vehicle gets siginificantly reduced to reflect ranges of their real life counterparts. Scaled down to match the relative short distances in Arma. A full vehicle on mission start should still most likely never need a refueling during a mission.
+  The range of all vehicle gets siginificantly reduced to reflect ranges of their real life counterparts. Scaled down to match the relative short distances in Arma. A full vehicle on mission start should still most likely never need a refueling during a mission.
 - __Main gun muzzles.__  
-	APCs and Tanks now share a muzzle for all ammunition types of their main guns. This prevents an exploit that skips the reloading time of a round or clip while changing the ammunition type. Also makes it possible to switch between ammunition types using the scroll wheel like in Arma 2.
+  APCs and Tanks now share a muzzle for all ammunition types of their main guns. This prevents an exploit that skips the reloading time of a round or clip while changing the ammunition type. Also makes it possible to switch between ammunition types using the scroll wheel like in Arma 2.
 - __Boat machine gun tracers.__  
-	NATO and AAF armed boats now use their respective tracer colours like any vehicle when they fire their rear gun. (Red for BluFor, yellow for Indep)
+  NATO and AAF armed boats now use their respective tracer colours like any vehicle when they fire their rear gun. (Red for BluFor, yellow for Indep)
 - __Improved smoke launcher of Fennek (Strider).__  
-	Reduced smoke sheel count and launch angle of the AAF Fennek to match the models smoke launcher.
+  Reduced smoke sheel count and launch angle of the AAF Fennek to match the models smoke launcher.
 - __Stabilized optic of Fennek (Strider).__  
-	Stabilizes the commander's view in the Fennek (Strider).
+  Stabilizes the commander's view in the Fennek (Strider).
 - __Vehicle mounted machine guns ROF.__  
-	The rate of fire of vehicle mounted miniguns and machine guns is adjusted to match real life values.
+  The rate of fire of vehicle mounted miniguns and machine guns is adjusted to match real life values.
 - __120mm gun and mortar behavior.__  
-	MBT main guns and mortars can no longer lock on enemies. The AT rounds of both now have raised cost values to encourage the AI to not use those rounds against foot soldiers over their machine guns or HE rounds.
+  MBT main guns and mortars can no longer lock on enemies. The AT rounds of both now have raised cost values to encourage the AI to not use those rounds against foot soldiers over their machine guns or HE rounds.
 
 
 ### AGM_WeaponSelect  
@@ -384,15 +431,15 @@ No gameplay changes
 *Fully multiplayer and Zeus compatible*  
 
 - __Weapon select.__  
-	The number key can be used to quickly switch between weapons. (1 key - pistol, 2 key - rifle, 3 key - grenade launcher, 4 key - rocket launcher, 5 key - binocular)
+  The number key can be used to quickly switch between weapons. (1 key - pistol, 2 key - rifle, 3 key - grenade launcher, 4 key - rocket launcher, 5 key - binocular)
 - __Holster weapon.__  
-	Adds the ability to holster a weapon on the back. (0 key)
+  Adds the ability to holster a weapon on the back. (0 key)
 - __Engine select.__  
-	Quickly turn engine on and off (1 key - turn off, 2 key - turn on)
+  Quickly turn engine on and off (1 key - turn off, 2 key - turn on)
 - __Weapon select.__  
-	Quickly switch between vehicle weapons (1-3 key)
+  Quickly switch between vehicle weapons (1-3 key)
 - __Grenade select.__  
-	To prevent accidents a grenade has to be selected before it can be thrown. Toggles between explosive and non-explosive grenades. When spamming the throw key, the player won't automatically switch to frag grenades when all smokes are used up. Also shows an indicator to quickly see how many grenades are left when selecting and after throwing (6 key - switch between frag grenades, 7 key - switch between other grenades)
+  To prevent accidents a grenade has to be selected before it can be thrown. Toggles between explosive and non-explosive grenades. When spamming the throw key, the player won't automatically switch to frag grenades when all smokes are used up. Also shows an indicator to quickly see how many grenades are left when selecting and after throwing (6 key - switch between frag grenades, 7 key - switch between other grenades)
 
 
 ### AGM_Wind  
