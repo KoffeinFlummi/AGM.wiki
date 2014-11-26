@@ -20,7 +20,7 @@ This list shows the most prominent features of AGM, sorted by the PBO containing
 *Fully multiplayer and Zeus compatible*  
 
 - __Adjusted AI skill values.__  
-  The idea here is to reduce the AI's godlike aiming capabilties while retaining it's high intelligence.  
+  The idea here is to reduce the AI's godlike aiming capabilties while retaining it's high intelligence.
   The AI should be smart enough to move through a town, but also be 'human' in their reaction time and aim.  
   Note: All these values can still be adjusted via scripts, these arrays just change what 0 & 1 are for setSkill.  
 - __Firing in burst mode.__  
@@ -49,7 +49,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
   Pilots and copilots of all helicopters can now eject.
 - __Laser marker for wildcat__  
   Adds a laser marker to the copilot seat of the Wildcat
-- __AH-9 HUD__  
+- __HUD for AH-9__  
   Adds a HUD to the AH-9 based on the comanches HUD.
 
 
