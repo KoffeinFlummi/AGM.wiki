@@ -45,13 +45,27 @@ When lasing a target out of range, the closest possible value is used. The Fire 
 
 By default, all weapons inheriting from `Rifle_Base_F` and `Rifle_Long_Base_F` will have default values.
 ```c++
-AGM_Jamming_Reliability = 0.004;    // 40 malfunctions on 10,000 rounds fired.
-AGM_Overheating_Increment = 0.012;  // How much the weapon heats up for every shot. Max temperature is 3. 250 shots for max temp.
-AGM_Overheating_Cooldown = 0.002;   // How fast the weapon cools down every second. 1500 seconds / 25 minutes for a complete cooldown from max temp.
-AGM_Overheating_Dispersion = 0.001; // Base dispersion in radians when the weapon is overheated. Increases the hotter the weapons gets.
+class CfgWeapons {
+  class Rifle;
+  class Rifle_Base_F : Rifle {
+    // Dispersion, SlowdownFactor and JamChance arrays have 4 values for different temperatures, which are interpolated between.
+    // These values correspond to temperatures Converted to real life values: 0: 0°C, 1: 333°C, 2: 666°C, 3: 1000°C.
+    // Dispersion in radians. First value is for temp. 0, second for temp. 1 and so on. Values inbetween get interpolated. Negative values get ignored and can be used to move the starting point to hotter temperatures.
+    AGM_Overheating_Dispersion[] = {0, 0.001, 0.002, 0.004};
+    // How much the projectile gets slowed down before leaving the barrel. 0.9 means the bullet will lose 10% velocity. Values inbetween get interpolated. Numbers greater 1 increase the velocity, smaller 1 decrease it.
+    AGM_Overheating_SlowdownFactor[] = {1, 1, 1, 0.9};
+    // Chance to jam the weapon. 0.0003 means 3 malfunctions on 10,000 rounds fired at this temperature. Values inbetween get interpolated. Negative values get ignored and can be used to move the starting point to hotter temperatures.
+    // When no reliable data exists for temperature vs. jam chance except MRBS, the following uniform criteria was adopted: [0, 1/MRBS, 5/MRBS, 25/MRBS].
+    AGM_Overheating_JamChance[] = {0, 0.0003, 0.0015, 0.0075};
+  };
+};
 
-AGM_clearJamAction = "GestureReloadMX";   // Custom jam clearing action. Default uses reload animation. Use empty string to undefine.
-AGM_Overheating_allowSwapBarrel = 1;   // 1 to enable barrel swap. 0 to disable. Meant for machine guns where you can easily swap the barrel without dismantling the whole weapon.
+class CfgAmmo {
+  class BulletCore;
+  class BulletBase : BulletCore {
+    AGM_BulletMass = 0; // Bullet mass in grams
+  };
+};
 ```
 Some of these entries require AGM v0.94.
 
