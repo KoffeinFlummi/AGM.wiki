@@ -112,7 +112,7 @@ class CfgWeapons {
 
 
 
-### Adjustment compatible scope
+### Top down attack
 
 ```c++
 class CfgWeapons {
