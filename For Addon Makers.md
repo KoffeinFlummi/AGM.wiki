@@ -6,6 +6,8 @@ Want to make sure that your mod works with AGM features, or want to prevent it f
 * [Weapon Jamming and Overheating simulation](#weapon-jamming-and-overheating-simulation)
 * ["Deploy bipod" instead of resting](#deploy-bipod-instead-of-resting)
 * [Disposable Rocket Launchers](#disposable-rocket-launchers)
+* [Adjustment compatible scope](#adjustment-compatible-scope)
+* [Top down attack](#top-down-attach)
 * [Adding to the Interaction Menu](#adding-to-the-interaction-menu)
 
 ### Backblast & Cannon Overpressure Zone
