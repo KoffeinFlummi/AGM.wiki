@@ -7,7 +7,7 @@ Want to make sure that your mod works with AGM features, or want to prevent it f
 * ["Deploy bipod" instead of resting](#deploy-bipod-instead-of-resting)
 * [Disposable Rocket Launchers](#disposable-rocket-launchers)
 * [Adjustment compatible scope](#adjustment-compatible-scope)
-* [Top down attack](#top-down-attach)
+* [Top down attack](#top-down-attack)
 * [Adding to the Interaction Menu](#adding-to-the-interaction-menu)
 
 ### Backblast & Cannon Overpressure Zone
