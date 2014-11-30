@@ -68,15 +68,61 @@ class MY_Gun : Rifle_Base_F {
 
 This requires the addon makers to add a line to their weapons class and to create a duplicate of the rocket launcher that uses a dummy magazine.
 ```c++
-class launch_NLAW_F: Launcher_Base_F {
-  AGM_UsedTube = "AGM_launch_NLAW_Used_F";      // The class name of the used tube.
+class CfgWeapons {
+  class Launcher_Base_F;
+  class launch_NLAW_F: Launcher_Base_F {
+    AGM_UsedTube = "AGM_launch_NLAW_Used_F"; // The class name of the used tube.
+    magazines[] = {"AGM_PreloadedMissileDummy"}; // The dummy magazine
+  };
+  class AGM_launch_NLAW_Used_F: launch_NLAW_F { // the used tube should be a sub class of the disposable launcher
+    author = "$STR_AGM_Core_AGMTeam";
+    displayName = "$STR_AGM_Disposable_UsedTube";
+    descriptionShort = "$STR_AGM_Disposable_UsedTubeDescription";
+    magazines[] = {"AGM_UsedTube_F"}; // This will disable the used launcher class from being fired again.
+    //picture = ""; @todo
+    //model = ""; @todo
+    weaponPoolAvailable = 0;
+  };
 };
-class AGM_launch_NLAW_Used_F: launch_NLAW_F {   // the used tube should be a sub class of the disposable launcher
-  displayName = "$STR_AGM_Disposable_UsedTube";
-  descriptionShort = "$STR_AGM_Disposable_UsedTubeDescription";
-  magazines[] = {"AGM_UsedTube_F"};              // This will disable the used launcher class from being fired again.
-  //picture = "";              @todo
-  //model = "";                @todo
+```
+
+
+
+### Adjustment compatible scope
+
+```c++
+class CfgWeapons {
+  class ItemCore;
+  class InventoryOpticsItem_Base_F;
+
+  class optic_LRPS: ItemCore {
+    AGM_ScopeAdjust_Horizontal[] = {-50,50};
+    AGM_ScopeAdjust_Vertical[] = {-70,70};
+    class ItemInfo: InventoryOpticsItem_Base_F {
+      class OpticsModes {
+        class Snip {
+          discreteDistance[] = {1};
+          discreteDistanceInitIndex = 0;
+        };
+      };
+    };
+  };
+};
+```
+
+
+
+### Adjustment compatible scope
+
+```c++
+class CfgWeapons {
+  class Launcher_Base_F;
+  class launch_Titan_base: Launcher_Base_F {
+    AGM_enableTopDownAttack = 0;  //0 to disable, disabled by default
+  };
+  class launch_Titan_short_base: launch_Titan_base {
+    AGM_enableTopDownAttack = 1;  //1 to enable
+  };
 };
 ```
 
@@ -87,7 +133,7 @@ class AGM_launch_NLAW_Used_F: launch_NLAW_F {   // the used tube should be a sub
 tbd.
 
 Config inheritance:
-```
+```c++
 class CfgVehicles {
   class Man;
   class CAManBase: Man {
