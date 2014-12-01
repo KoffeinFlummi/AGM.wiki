@@ -43,7 +43,7 @@ Downloaded AGM and have no idea where to start? This page serves as a document t
 
 Most functions that AGM adds can be accessed either over one of the two interaction menus or with a custom keybind.
 
-There are two interaction menus. One for yourself, and one for other players, units, vehicles, and everything else. The self-interaction menu can be opened using (by default) `Ctrl + App Menu`, while the regular interaction menu can be accessed with just `App Menu`, when looking at an object that can be interacted with.
+There are two interaction menus. One for yourself, and one for other players, units, vehicles, and everything else. The self-interaction menu can be opened using (by default) <kbd>Ctrl</kbd> + <kbd>Windows</kbd>, while the regular interaction menu can be accessed with just <kbd>Windows</kbd>, when looking at an object that can be interacted with.
 
 Those key bindings, and all other ones as well, can be changed using AGM's option menu, which can be found in the top left corner of the pause menu, together with some other options, like turning the name tags on/off.
 
