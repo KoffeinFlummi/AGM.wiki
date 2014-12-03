@@ -95,6 +95,20 @@ All functions should include a comment at the top stating:
 
 If you have a very specific function you need for something like recursion, it is fine to use a local function.
 
+
+### Remote/Global code execution
+
+Whenever you need to execute a command globally or on a machine where a specific vehicle/unit is local, please use `AGM_Core_fnc_execRemoteFnc`. This makes especially the second case a lot easier and reduces overhead. For documentation please consult the [function header](https://github.com/KoffeinFlummi/AGM/blob/master/AGM_Core/functions/fn_execRemoteFnc.sqf).
+
+
+### Animations
+
+Use `AGM_Core_fnc_doAnimation`. This handles edge cases like prevent your animation from breaking unconsciousness for you and also handles locality for `switchMove`. For documentation please consult the [function header](https://github.com/KoffeinFlummi/AGM/blob/master/AGM_Core/functions/fn_doAnimation.sqf).
+
+
+### player / isPlayer
+
+To make sure that your code works with Zeus remote control, please use the global variable `AGM_player` instead of `player` and use `[_myunit] call AGM_Core_fnc_isPlayer` instead of `isPlayer _myunit`.
 ---
 
 #### Disclaimer
