@@ -275,6 +275,8 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
   Soldiers get fatigued slower, but regain their stamina slower aswell. Fatigued soldiers have a faster walking speed and no longer turn into snails.
 - __Weight display__  
   Adds a weight of the current loadout display in the inventory to estimate the fatigue gain while moving in combat. Can be adjusted to display lb. instead of kg in the AGM Options Menu.
+- __Optics view in all stances__  
+  The player can now use the sights of rifles and pistols in all prone stances.
 
 
 ### AGM_NameTags  
