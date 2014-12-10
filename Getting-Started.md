@@ -170,7 +170,7 @@ The Goggles System also adds dust effects caused by helicopters, explosions and 
 ### Grenade Throw Modes
 *Part of: AGM_Grenades*
 
-To change grenade throwing modes, use <kbd>Alt + G</kbd> (by default). There are 4 options:
+To change grenade throwing modes, use <kbd>Alt</kbd> + <kbd>G</kbd> (by default). There are 4 options:
 - **Normal Throw**
 Just like normal Arma.
 - **High Throw**
