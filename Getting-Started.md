@@ -133,16 +133,16 @@ With AGM's FCS, you also need to lase to update your range finder in vehicles.
 
 #### Stationary Targets
 
-To engage a stationary target, press the `Lase Target` key (this is `Tab` by default) while looking directly at it. A hint message will pop up telling you the distance to the target. Now you are free to take the shot.
+To engage a stationary target, press the "Lase Target" key (this is <kbd>Tab</kbd> by default) while looking directly at it. A hint message will pop up telling you the distance to the target. Now you are free to take the shot.
 
 The FCS also calculates solutions for the other weapons and ammo types of your vehicle, so you can switch to another weapon and directly fire, without lasing again. This means that you can lase an enemy tank, fire your main gun and then switch to your MG to finish off the disembarking crew, as long as the target is within a decent engagement range for the MG.
 
-You can also use `Page Up` and `Page Down` (by default) to manually adjust the range by 50m, if there's e.g. an obstacle preventing a decent lase.
+You can also use <kbd>Page Up</kbd> and <kbd>Page Down</kbd> (by default) to manually adjust the range by 50m, if there's e.g. an obstacle preventing a decent lase.
 
 
 #### Moving Targets
 
-To engage moving targets, aim at the target, press down the `Lase Target` key and hold it while keeping your reticle on the target. After about 1s, release the key while still aiming at the target. You are then free to take the shot.
+To engage moving targets, aim at the target, press down the "Lase Target" key and hold it while keeping your reticle on the target. After about 1s, release the key while still aiming at the target. You are then free to take the shot.
 
 **The FCS does not calculate the offset for moving targets for all ammo types**. It will adjust all weapons to the range to the target, but only the currently selected weapon will have the offset to the side needed to hit the target. This means that if you change weapons while the target is still moving, you will need to lase again.
 
@@ -164,13 +164,13 @@ This effect is reduced both by pilot training (a jet pilot unit is less prone to
 
 With AGM, the glasses you're wearing have an effect on your vision. Most of them just slightly colour your vision, while others (like the diving goggles) obscure your screen slightly.
 
-The Goggles System also adds dust effects caused by helicopters, explosions and gunfire. You can clean your glasses using `Ctrl + Shift + T` (by default).
+The Goggles System also adds dust effects caused by helicopters, explosions and gunfire. You can clean your glasses using <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> (by default).
 
 
 ### Grenade Throw Modes
 *Part of: AGM_Grenades*
 
-To change grenade throwing modes, use `Alt + G` (by default). There are 4 options:
+To change grenade throwing modes, use <kbd>Alt + G</kbd> (by default). There are 4 options:
 - **Normal Throw**
 Just like normal Arma.
 - **High Throw**
@@ -276,7 +276,7 @@ The time it takes to repack depends on the amount of bullets that require repack
 
 AGM adds a map tool to the game. To use it, simply put the item in your inventory and open your map. You might not initially see it, but if you zoom out you usually find it at the bottom left of the map (depends on the map).
 
-It scales with the map, so you can use the rulers on the side to measure distance. To drag it, use your mouse and to rotate it, use `Ctrl` + your mouse.
+It scales with the map, so you can use the rulers on the side to measure distance. To drag it, use your mouse and to rotate it, use <kbd>Ctrl</kbd> + your mouse.
 
 This is extremely handy for e.g. marking a target that you know is x meters away to the SE or measuring the exact distance between two points of interest.
 
@@ -335,7 +335,7 @@ As the mission designer, you can place the medical module (Modules > AGM > Medic
 
 With AGM, weapons increase in temperature with sustained fire and lose accuracy the hotter they get. With extreme temperatures the weapon becomes increasingly likely to jam. While this can happen with a cold weapon as well, it is extremely rare and usually only happens with machine guns after a few hundred rounds.
 
-You can check the temperature of your weapon using self-interaction menu >> Check Weapon Temperature. Should a jam occur, you can clear it using `Shift + R` (by default).
+You can check the temperature of your weapon using self-interaction menu >> Check Weapon Temperature. Should a jam occur, you can clear it using <kbd>Shift</kbd> + <kbd>R</kbd> (by default).
 
 With machine guns you also have the option to swap out a hot barrel for a new one. This requires you to have the spare barrel in your inventory and can be done using self-interaction menu >> Swap Barrel.
 
@@ -343,7 +343,7 @@ With machine guns you also have the option to swap out a hot barrel for a new on
 ### Checking Your Ammo
 *Part of: AGM_Reload*
 
-With AGM, the standard ammo counter in the top right is hidden for infantry weapons, making it necessary to check your ammunition using `Ctrl + R` (by default) to get an estimation of the remaining rounds in your magazine. The same information will pop up after reloading.
+With AGM, the standard ammo counter in the top right is hidden for infantry weapons, making it necessary to check your ammunition using <kbd>Ctrl</kbd> + <kbd>R</kbd> (by default) to get an estimation of the remaining rounds in your magazine. The same information will pop up after reloading.
 
 Keep in mind that in Arma you can check the ammo count of a weapon with transparent magazines by simply looking at it.
 
@@ -353,7 +353,7 @@ Keep in mind that in Arma you can check the ammo count of a weapon with transpar
 
 AGM makes it possible to rest your weapon on various surfaces (like rocks, window sills etc.) and against walls and to deploy the bipod on weapons that have one.
 
-You can deploy your bipod or rest your weapon with `Tab` (by default) if there is a suitable surface available. If you move away from the surface, the weapon will automatically be unrested.
+You can deploy your bipod or rest your weapon with <kbd>Tab</kbd> (by default) if there is a suitable surface available. If you move away from the surface, the weapon will automatically be unrested.
 
 Rested weapons have lower aimsway and recoil. Having a bipod increases that effect, but only if the surface you're resting on is below the weapon. If you rest your machine gun on the side of a wall, you just get the rested bonus even with a bipod.
 
@@ -361,7 +361,7 @@ Rested weapons have lower aimsway and recoil. Having a bipod increases that effe
 ### Scope Adjustment
 *Part of: AGM_Scopes*
 
-AGM changes some of the high-magnification scopes to use a mil-system instead of Arma's default distance settings. Whenever you have such a scope equipped, press (by default) `Page Up/Down` to adjust it vertically (elevation) and `Ctrl` + `Page Up/Down` to adjust it horizontally (windage). To find out what values to put in, you can either create range tables in a shooting range setup, or use this webapp: https://github.com/KoffeinFlummi/Arma3Spotter.
+AGM changes some of the high-magnification scopes to use a mil-system instead of Arma's default distance settings. Whenever you have such a scope equipped, press (by default) `Page Up/Down` to adjust it vertically (elevation) and <kbd>Ctrl</kbd> + <kbd>Page Up/Down</kbd> to adjust it horizontally (windage). To find out what values to put in, you can either create range tables in a shooting range setup, or use this webapp: https://github.com/KoffeinFlummi/Arma3Spotter.
 
 AGM simulates the lenses rotating when adjusting the zeroing, so you can adjust for a range by simply firing a round and then adjusting your scope so that the center of it is over the impact point.
 
@@ -371,7 +371,7 @@ AGM simulates the lenses rotating when adjusting the zeroing, so you can adjust 
 
 AGM enables some launchers to execute a top-down attack on their target instead of flying straight for it. This makes the missile less likely to end up in a bush somewhere and also increases the damage it does.
 
-If you have such a launcher equipped, press `P` (by default) to toggle the top-down mode. Then simply lock on and fire.
+If you have such a launcher equipped, press <kbd>P</kbd> (by default) to toggle the top-down mode. Then simply lock on and fire.
 
 
 ### Vector 21
@@ -388,11 +388,11 @@ AGM adds a realistic depiction of the Vector 21 rangefinder to the game. Unlike 
 - Switching between degrees and mils
 ...
 
-The Vector is controlled with 2 keys: the azimuth key and the range key; `Tab` and `R` by default. First you bring it up like every other binocular in the game and then, while looking through it you can access all the different functions.
+The Vector is controlled with 2 keys: the azimuth key and the range key; <kbd>Tab</kbd> and <kbd>R</kbd> by default. First you bring it up like every other binocular in the game and then, while looking through it you can access all the different functions.
 
-To show the range to a target, hold down `R` until a red circle appears, then release it.
+To show the range to a target, hold down <kbd>R</kbd> until a red circle appears, then release it.
 
-To show the azimuth to a target, simply hold down `Tab`.
+To show the azimuth to a target, simply hold down <kbd>Tab</kbd>.
 
 If you want to use the more advanced functions of the vector, you can refer to the real-life manual [here](https://github.com/KoffeinFlummi/AGM/blob/master/.devfiles/Vector_USMC.pdf?raw=true).
 
