@@ -361,7 +361,7 @@ Rested weapons have lower aimsway and recoil. Having a bipod increases that effe
 ### Scope Adjustment
 *Part of: AGM_Scopes*
 
-AGM changes some of the high-magnification scopes to use a mil-system instead of Arma's default distance settings. Whenever you have such a scope equipped, press (by default) </kbd>Page Up/Down<kbd> to adjust it vertically (elevation) and <kbd>Ctrl</kbd> + <kbd>Page Up/Down</kbd> to adjust it horizontally (windage). To find out what values to put in, you can either create range tables in a shooting range setup, or use this webapp: https://github.com/KoffeinFlummi/Arma3Spotter.
+AGM changes some of the high-magnification scopes to use a mil-system instead of Arma's default distance settings. Whenever you have such a scope equipped, press (by default) <kbd>Page Up/Down</kbd> to adjust it vertically (elevation) and <kbd>Ctrl</kbd> + <kbd>Page Up/Down</kbd> to adjust it horizontally (windage). To find out what values to put in, you can either create range tables in a shooting range setup, or use this webapp: https://github.com/KoffeinFlummi/Arma3Spotter.
 
 AGM simulates the lenses rotating when adjusting the zeroing, so you can adjust for a range by simply firing a round and then adjusting your scope so that the center of it is over the impact point.
 
