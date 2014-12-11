@@ -246,7 +246,7 @@ It is possible to add your own actions to the Interaction and Self Interaction M
 
 *Note: To decrease traffic in MP the conditions and statements used with `AGM_Interaction_fnc_addInteraction` should be compiled on every machine on mission start:*
 
-```javascript
+```sqf
 My_Condition = {...};
 My_Script = {...};
 ...
@@ -263,7 +263,7 @@ A: Set captive is used in arma to prevent a unit from being shot at by the oppos
 
 Instead of using the vanilla setCaptive command, use the AGM variant. Syntax: (e.g. Handcuffing)
 
-```javascript
+```sqf
 // to handcuff
 [this, "MyTag_Handcuffed", true] call AGM_Interaction_fnc_setCaptivityStatus;
 
@@ -280,7 +280,7 @@ Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542
 
 Normally unconciousness is only simulated on AGM for players, so AI units die instantly when knocked out. However, it is possible to enable unconciousness for certain AI units setting the following variable on init field:
 
-```javascript
+```sqf
 this setVariable ["AGM_AllowUnconscious", true];
 ```
 
@@ -291,7 +291,7 @@ This is useful for AI teammates in SP and VIPs in Coop MP missions.
 It is possible to add more [Logistic items](https://github.com/KoffeinFlummi/AGM/wiki/Classnames#logistics) (like jerry cans and spare parts) to a vehicle.
 To do so you need to use something like the following:
 
-```javascript
+```sqf
 // _myVehicle is a reference to the vehicle object
 _myVehicle spawn {
   private ["_item", "_i"];
@@ -316,7 +316,7 @@ _myVehicle spawn {
 
 If you want to handcuff units use the following script in the units init field.
 
-```javascript
+```sqf
 if (isServer) then {
   [this, true, true] call AGM_Interaction_fnc_setCaptive;
 };
