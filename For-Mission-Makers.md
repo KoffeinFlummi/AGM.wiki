@@ -27,6 +27,7 @@ AGM has a lot to offer for mission makers.
   9. [Handcuffing units](#29-handcuffing-units)
 3. [Mission Tools](#3-mission-tools)
   1. [AGM Rally Points](#31-agm-rallypoints)
+  2. [AGM SwitchUnits](#32-agm-switchunits)
 
 ## 1. Modules
 ### 1.1 BlueForceTracking
@@ -369,4 +370,3 @@ this getVariable ["AGM_CanSwitchUnits", true];
 Once this player spawns, all controllable AI will be marked on his map and he'll be able to click on the map to switch to this unit. The initial unit will be prone to damage, but has no equipment and can't run. So it would be wise to hide or move this unit far from other players.
 
 The [module settings](#111-switchunits-system) define which side a player can control or how big the radius of the safe zone is. The safe zone is a circular zone around AI units that must be clear from players of an opposing side.
-
