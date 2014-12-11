@@ -353,5 +353,20 @@ To enable other units to move them add this to the unit's initialization code:
 
 `_unit setVariable ["AGM_canMoveRallypoint", true, true];`
 
-### 3.1 AGM Rallypoints
-*Part of: AGM_Respawn*
+### 3.2 AGM SwitchUnits
+*Part of: AGM_SwitchUnits*
+
+AGM SwitchUnits is a tool for misson makers to quickly add PvP (Player vs. Player) elements to a mission. In short it enables a player to control AI units. Allowing players to perform as enemies even during a COOP mission increases the authenticity of the enemy and thus the immersion for everyone.
+
+The most prominent feature of AGM SwitchUnits is that you can add it to nearly every existing mission and get AI control out of the box. Dynamic mission like "Enemy Assault", "Patrol Ops", "Invade & Annex", etc. don't need to be touched to make all random spawned AI's controllable.
+
+With release 0.95 you're able to switch to infantry (vehicles, etc... are planned) from all four sides (west, east, independent, civilian).
+
+To enable a player to control AI add the following to its init line:
+```sqf
+this getVariable ["AGM_CanSwitchUnits", true];
+```
+Once this player spawns, all controllable AI will be marked on his map and he'll be able to click on the map to switch to this unit. The initial unit will be prone to damage, but has no equipment and can't run. So it would be wise to hide or move this unit far from other players.
+
+The [module settings](#111-switchunits-system) define which side a player can control or how big the radius of the safe zone is. The safe zone is a circular zone around AI units that must be clear from players of an opposing side.
+
