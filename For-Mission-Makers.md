@@ -341,7 +341,7 @@ They can be found in the editor under: "Empty" >> "AGM Respawn"
 Using the Interaction Menu on a rallypoint offers the ability to teleport from one flagpole to the other flagpole and vice versa.
 
 If you want to change the texture of the flag use this line:
-```javascript
+```sqf
 this setFlagTexture 'path\to\my\texture\my_awesome_clan_logo.paa';
 ```
 
@@ -352,3 +352,6 @@ All units synced to the ["Rallypoint System" module](#18-rallypoint-system) are 
 To enable other units to move them add this to the unit's initialization code:
 
 `_unit setVariable ["AGM_canMoveRallypoint", true, true];`
+
+### 3.1 AGM Rallypoints
+*Part of: AGM_Respawn*
