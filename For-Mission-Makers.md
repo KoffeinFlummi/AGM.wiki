@@ -13,7 +13,8 @@ AGM has a lot to offer for mission makers.
   8. [Rallypoint System](#18-rallypoint-system)
   9. [Repair System](#19-repair-system)
   10. [Respawn System](#110-respawn-system)
-  11. [LSD Vehicles](#111-lsd-vehicles)
+  11. [SwitchUnits System](#111-switchunits-system)
+  12. [LSD Vehicles](#112-lsd-vehicles)
 2. [Scripting functions](#2-scripting-functions)
   1. [Defining a unit as a medic](#21-defining-a-unit-as-a-medic)
   2. [Defining a unit as an EOD](#22-defining-a-unit-as-an-eod)
@@ -167,7 +168,34 @@ The "Respawn System" module enables players to respawn with the gear they had be
 Respawn with the gear a player had just before his death.<br>
 `Default value: No`
 
-### 1.11 LSD Vehicles
+### 1.11 SwitchUnits System
+*Part of: AGM_SwitchUnits*
+
+The SwitchUnits System enables players to control certain AI units on the map. 
+
+**Settings:**
+
+1. Switch To West? (Boolean)<br>
+Allow switching to west units?<br>
+`Default value: No`
+2. Switch To East? (Boolean)<br>
+Allow switching to east units?<br>
+`Default value: No`
+3. Switch To Independent? (Boolean)<br>
+Allow switching to independent units?<br>
+`Default value: No`
+4. Switch To Civilian? (Boolean)<br>
+Allow switching to civilian units?<br>
+`Default value: No`
+5. Enable Safe Zone? (Boolean)<br>
+Enable a safe zone around enemy units? Players can't switch to units inside of the safe zone.<br>
+`Default value: Yes`
+5. Safe Zone Radius (Number)<br>
+The safe zone around players from a different team (in meters)<br>
+`Default value: 200`
+
+
+### 1.12 LSD Vehicles
 *Part of: AGM_Core*
 
 And then there's the "LSD Vehicles" module &hellip; it does 'something' to all vehicles synced to that module.
