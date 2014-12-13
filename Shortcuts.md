@@ -58,7 +58,7 @@
       <td><kbd>Alt</kbd> <kbd>Page Down</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_Overheating</td>
       <td>Clear jam</td>
       <td><kbd>Shift</kbd> <kbd>R</kbd></td>
     </tr>
@@ -68,17 +68,17 @@
       <td><kbd>O</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_Reload</td>
       <td>Check Ammo</td>
       <td><kbd>Ctrl</kbd> <kbd>R</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_Resting</td>
       <td>Rest Weapon</td>
       <td><kbd>Tab</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_SafeMode</td>
       <td>Safe Mode</td>
       <td><kbd>`</kbd>(en) | <kbd>^</kbd>(de)</td>
     </tr>
@@ -118,37 +118,37 @@
       <td><kbd>Del</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_WeaponSelect</td>
       <td>Select Pistol</td>
       <td><kbd>1</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_WeaponSelect</td>
       <td>Select Rifle</td>
       <td><kbd>2</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_WeaponSelect</td>
       <td>Select Grenade Launcher</td>
       <td><kbd>3</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_WeaponSelect</td>
       <td>Select Binoculars</td>
       <td><kbd>5</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_WeaponSelect</td>
       <td>Select Frag Grenade</td>
       <td><kbd>6</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_WeaponSelect</td>
       <td>Select Non-Frag Grenade</td>
       <td><kbd>7</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Core</td>
+      <td>AGM_WeaponSelect</td>
       <td>Holster Weapon</td>
       <td><kbd>0</kbd></td>
     </tr>
