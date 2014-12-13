@@ -28,7 +28,7 @@
       <td><kbd>Ctrl</kbd> <kbd>T</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Drag</td>
+      <td>AGM_Logistics</td>
       <td>Modifier Key</td>
       <td><kbd>Ctrl_Left</kbd></td>
     </tr>
@@ -63,7 +63,7 @@
       <td><kbd>Shift</kbd> <kbd>R</kbd></td>
     </tr>
     <tr>
-      <td>AGM_Altimeter</td>
+      <td>AGM_Parachute</td>
       <td>Show Altimeter</td>
       <td><kbd>O</kbd></td>
     </tr>
@@ -183,17 +183,17 @@
       <td><kbd>9</kbd></td>
     </tr>
     <tr>
-      <td>AGM_FCS</td>
+      <td>AGM_FireControlSsystem</td>
       <td>Lase Target / Measure Distance</td>
       <td><kbd>Tab</kbd></td>
     </tr>
     <tr>
-      <td>AGM_FCS</td>
+      <td>AGM_FireControlSsystem</td>
       <td>Adjust FCS Range (Up)</td>
       <td><kbd>Page Up</kbd></td>
     </tr>
     <tr>
-      <td>AGM_FCS</td>
+      <td>AGM_FireControlSsystem</td>
       <td>Adjust FCS Range (Down)</td>
       <td><kbd>Page Down</kbd></td>
     </tr>
