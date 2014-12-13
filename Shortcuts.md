@@ -10,7 +10,7 @@
      <tr>
       <td>AGM_Interaction</td>
       <td>Interaction Menu</td>
-      <td><kbd>WIN_LEFT</kbd></td>
+      <td><kbd>Win_Left</kbd></td>
     </tr>
     <tr>
       <td>AGM_Interaction</td>
