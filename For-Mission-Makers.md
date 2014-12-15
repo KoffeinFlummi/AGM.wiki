@@ -25,7 +25,7 @@ AGM has a lot to offer for mission makers.
   7. [Allowing AI units to fall unconcious](#27-allowing-ai-units-to-fall-unconcious)
   8. [Adding Logistic items to vehicles](#28-adding-logistic-items-to-vehicles)
   9. [Handcuffing units](#29-handcuffing-units)
-  10. [ForceWalk](#210-forceWalk)
+  10. [ForceWalk](#210-forcewalk)
 3. [Mission Tools](#3-mission-tools)
   1. [AGM Rally Points](#31-agm-rallypoints)
   2. [AGM SwitchUnits](#32-agm-switchunits)
@@ -326,7 +326,7 @@ if (isServer) then {
 
 ### 2.10 ForceWalk
 
-There are many sources that may want to make a unit to forceWalk.  In order to avoid conflict, mission scripts should use AGM_Core_fnc_setForceWalkStatus.
+There are many sources that may want to make a unit to forceWalk.  In order to avoid conflict, mission scripts should use AGM_Core_fnc_setForceWalkStatus.  (requires AGM v0.95)
 e.g. from unit's init field:
 
 ```if (isServer) then {
