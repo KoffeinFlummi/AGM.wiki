@@ -365,7 +365,7 @@ With release 0.95 you're able to switch to infantry (vehicles, etc... are planne
 
 To enable a player to control AI add the following to its init line:
 ```sqf
-this getVariable ["AGM_CanSwitchUnits", true];
+this setVariable ["AGM_CanSwitchUnits", true];
 ```
 Once this player spawns, all controllable AI will be marked on his map and he'll be able to click on the map to switch to this unit. The initial unit will be prone to damage, but has no equipment and can't run. So it would be wise to hide or move this unit far from other players.
 
