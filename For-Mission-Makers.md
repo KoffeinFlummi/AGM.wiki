@@ -332,7 +332,8 @@ e.g. from unit's init field:
 ```sqf
 if (isServer) then {
   [this, ""BrokenLeg"", true] call AGM_Core_fnc_setForceWalkStatus;
-};```
+};
+```
 
 <hr>
 
