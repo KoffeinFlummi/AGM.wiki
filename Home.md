@@ -1,6 +1,6 @@
 # Authentic Gameplay Modification
 
-The AGM mod tries to achieve the maximum amount of authenticity possible in Arma 3 without sacrificing playability. The mod is modular, so you can disable features that you don't want or are incompatible with other mods.
+The AGM tries to achieve the maximum amount of authenticity possible in Arma 3 without sacrificing playability. The mod is modular, so you can disable features that you don't want or are incompatible with other mods.
 All the code is open-source, so everyone can contribute, or fork this repo and customize it to their own needs.
 
 Below you can find lists with the features that are already included. If you want to see what we have planned, simply look at the [feature requests on the issue tracker](https://github.com/KoffeinFlummi/AGM/issues?labels=feature+request&state=open).
