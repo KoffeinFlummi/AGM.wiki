@@ -4,7 +4,7 @@ Classnames for all items, magazines, boxes etc. AGM adds.
 
 ## Ballistics
 
-```
+```sqf
 AGM_30Rnd_65x39_caseless_mag_Tracer_Dim
 AGM_30Rnd_65x39_caseless_mag_SD
 AGM_30Rnd_65x39_caseless_mag_AP
@@ -33,12 +33,12 @@ AGM_muzzle_mzls_smg_02
 
 ## Core
 
-```
+```sqf
 AGM_Box_Misc
 ```
 
 ## Explosives
-```
+```sqf
 // added in 0.93
 AGM_Clacker
 AGM_DefusalKit
@@ -48,7 +48,7 @@ AGM_M26_Clacker
 ```
 
 ## Grenades
-```
+```sqf
 // added in 0.93
 AGM_HandFlare_Green
 AGM_HandFlare_Red
@@ -61,19 +61,19 @@ AGM_M84
 
 ## Hearing
 
-```
+```sqf
 AGM_EarBuds
 ```
 
 ## Interaction
 
-```
+```sqf
 // added in 0.93
 AGM_CableTie
 ```
 ## Logistics
 
-```
+```sqf
 AGM_UAVBattery
 
 // added in 0.93
@@ -90,14 +90,14 @@ AGM_RazorWire_Crate
 
 ## Map
 
-```
+```sqf
 // added in 0.93
 AGM_MapTools
 ```
 
 ## Medical
 
-```
+```sqf
 AGM_Box_Medical
 
 AGM_Bandage
@@ -108,28 +108,30 @@ AGM_Bloodbag
 
 ## Overheating
 
-```
+```sqf
 AGM_SpareBarrel
 ```
 
 ## Parachute
-```
+```sqf
 // added in 0.95
 AGM_Altimeter
 AGM_NonSteerableParachute
 ```
 
 ## Vector
-```
+```sqf
 // added in 0.93
 AGM_Vector
 ```
 
 ## Wind
-```
+```sqf
 // added in 0.93
 AGM_ItemKestrel
 ```
+
+
 <!--
 # Table
 
