@@ -59,9 +59,9 @@ If you are worried that players haven't updated AGM to the version you're using 
 What to do with people who do not have the right PBOs.<br>
 `Default value: "Warn once"`
 
-2. **Check all addons (Option)<br>**
+2. **Check all addons (Boolean)<br>**
 Check all addons instead of only those of AGM?<br>
-`Default value: "No"`
+`Default value: false`
 
 3. **Whitelist<br>**
 You can make a whitelist of addons that don't have to be on the server. If you want to use the "Check all addons" option of this module and allow the usage of client side modifications like Blastcore or JSRS, you have to list them here.  
