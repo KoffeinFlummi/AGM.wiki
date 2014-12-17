@@ -59,6 +59,21 @@ If you are worried that players haven't updated AGM to the version you're using 
 What to do with people who do not have the right PBOs.<br>
 `Default value: "Warn once"`
 
+2. **Check all addons (Option)<br>**
+Check all addons instead of only those of AGM?<br>
+`Default value: "No"`
+
+3. **Whitelist<br>**
+You can make a whitelist of addons that don't have to be on the server. If you want to use the "Check all addons" option of this module and allow the usage of client side modifications like Blastcore or JSRS, you have to list them here.  
+The list must be in the following format: `["ADDON1","ADDON2",...]` where the addons are CfgPatches references to all PBOs of the optional mod. To fiugre these you you can use the scripting command `activatedAddons` in the editor while those mods are enabled.  
+
+Example 1: @Blastcore-A3:<br>
+`["warfxpe","blastcore_vep"]`  
+Example 2: @JSRS:<br>
+`[TBD]`  
+Example 1: @JSRS + @Blastcore-A3:<br>
+`[TBD, "warfxpe","blastcore_vep"]`  
+
 ### 1.3 Explosive System
 *Part of: AGM_Explosive*
 
