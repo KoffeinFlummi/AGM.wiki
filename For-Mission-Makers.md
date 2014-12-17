@@ -48,7 +48,7 @@ Hide markers for "AI only" groups.<br>
 ### 1.2 Check PBOs
 *Part of: AGM_Core*
 
-If you are worried that players haven't updated AGM to the version you're using on the server, you can place the "Check PBOs" module on your map. You can choose one of three posible actions that are being executed when a player joins that has a wrong version of AGM:
+If you are worried that players haven't updated AGM or other mods to the version you're using on the server, you can place the "Check PBOs" module on your map. You can choose one of three posible actions that are being executed when a player joins that has a wrong version of AGM or an other mod:
 * Warn once
 * Warn permanent
 * Kick
@@ -65,7 +65,7 @@ Check all addons instead of only those of AGM?<br>
 
 3. **Whitelist<br>**
 You can make a whitelist of addons that don't have to be on the server. If you want to use the "Check all addons" option of this module and allow the usage of client side modifications like Blastcore or JSRS, you have to list them here.  
-The list must be in the following format: `["ADDON1","ADDON2",...]` where the addons are CfgPatches references to all PBOs of the optional mod. To fiugre these out, you can use the scripting command `activatedAddons` in the editor while those mods are enabled.  
+The list must be in the following format: `["ADDON1","ADDON2",...]` where the addons are CfgPatches references to all PBOs of the optional mod. To figure these out, you can use the scripting command `activatedAddons` in the editor while those mods are enabled.  
 
 Example 1: @Blastcore-A3:<br>
 `["warfxpe","blastcore_vep"]`  
