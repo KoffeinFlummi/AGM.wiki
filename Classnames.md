@@ -123,7 +123,7 @@ AGM_Vector
 // added in 0.93
 AGM_ItemKestrel
 ```
-
+<!--
 # Table
 
 PBO          | Classname                                       | Description                    | Boxes                        | Version
@@ -170,3 +170,5 @@ Medical      |`AGM_Bloodbag`                                   | Bloodbag       
 Overheating  |`AGM_SpareBarrel`                                | Spare barrel                   | `AGM_Box_Misc`, Support, Supply | V0.92
 Vector       |`AGM_Vector`                                     | Vector                         | `AGM_Box_Misc`               | V0.93
 Wind         |`AGM_ItemKestrel`                                | Kestrel 4500                   | `AGM_Box_Misc`               | V0.93
+
+-->
