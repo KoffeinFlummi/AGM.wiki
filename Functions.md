@@ -175,7 +175,7 @@ Return value:
  * None.
 
 Example:
- * ```[soldier1, "", My_wakeUp_EHID] call AGM_Core_fnc_removeCustomEventHandler```
+ * ```[soldier1, "wokeUp", My_wakeUp_EHID] call AGM_Core_fnc_removeCustomEventHandler```
 
 ---
 
