@@ -68,11 +68,17 @@ You can make a whitelist of addons that don't have to be on the server. If you w
 The list must be in the following format: `["ADDON1","ADDON2",...]` where the addons are CfgPatches references to all PBOs of the optional mod. To figure these out, you can use the scripting command `activatedAddons` in the editor while those mods are enabled.  
 
 Example 1: @Blastcore-A3:<br>
-`["warfxpe","blastcore_vep"]`  
+```sqf
+["warfxpe","blastcore_vep"]
+```
 Example 2: @JSRS:<br>
-`[TBD]`  
-Example 1: @JSRS + @Blastcore-A3:<br>
-`[TBD, "warfxpe","blastcore_vep"]`  
+```sqf
+[TBD]
+```  
+Example 3: @JSRS + @Blastcore-A3:<br>
+```sqf
+[TBD, "warfxpe","blastcore_vep"]
+```
 
 ### 1.3 Explosive System
 *Part of: AGM_Explosive*
