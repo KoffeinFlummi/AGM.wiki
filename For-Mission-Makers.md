@@ -211,7 +211,9 @@ http://youtu.be/X3e0LTexEok
 
 You can also set individual units as medics by using the following init line:
 
-`this setVariable ["AGM_IsMedic", true];`
+```sqf
+this setVariable ["AGM_IsMedic", true];
+```
 
 You can also use this on vehicles, to turn them into medical vehicles.
 
@@ -220,21 +222,29 @@ You can also use this on vehicles, to turn them into medical vehicles.
 
 You can set individual units as EOD by using the following init line:
 
-`this setVariable ["AGM_IsEOD", true];`
+```sqf
+this setVariable ["AGM_IsEOD", true];
+```
 
 
 ### 2.3 Defining a unit as a pilot
 
 You can define set the g-loc resistance setting for any given unit by using the following init line:
 
-`this setVariable ["AGM_GForceCoef", 0.75];`
+```sqf
+this setVariable ["AGM_GForceCoef", 0.75];
+```
 
 were `0.75` is the default value used for Arma3 pilot classes.
 
 
 ### 2.4 Allowing objects to be draggable
 
-Put `[this, false] call AGM_Drag_fnc_makeDraggable;` on the init field of the object.
+Put 
+```sqf
+[this, false] call AGM_Drag_fnc_makeDraggable;
+```
+on the init field of the object.
 
 
 ### 2.5 Adding custom options to interaction menus
@@ -364,7 +374,9 @@ All units synced to the ["Rallypoint System" module](#18-rallypoint-system) are 
 
 To enable other units to move them add this to the unit's initialization code:
 
-`_unit setVariable ["AGM_canMoveRallypoint", true, true];`
+```sqf
+_unit setVariable ["AGM_canMoveRallypoint", true, true];
+```
 
 ### 3.2 AGM SwitchUnits
 *Part of: AGM_SwitchUnits*
