@@ -326,7 +326,7 @@ if (isServer) then {
 
 ### 2.10 ForceWalk
 
-There are many sources that may want to make a unit to forceWalk.  In order to avoid conflict, mission scripts should use AGM_Core_fnc_setForceWalkStatus.  (requires AGM v0.95)
+There are many sources that may want to make a unit to forceWalk. In order to avoid conflict, mission scripts should use `AGM_Core_fnc_setForceWalkStatus`. (requires AGM v0.95)
 e.g. from unit's init field:
 
 ```sqf
