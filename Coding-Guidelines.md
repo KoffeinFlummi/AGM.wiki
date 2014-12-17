@@ -108,7 +108,7 @@ Use `AGM_Core_fnc_doAnimation`. This handles edge cases like prevent your animat
 
 ### player / isPlayer
 
-To make sure that your code works with Zeus remote control, please use the global variable `AGM_player` instead of `player` and use `[_myunit] call AGM_Core_fnc_isPlayer` instead of `isPlayer _myunit`.
+To make sure that your code works with Zeus remote control, please use the global variable `AGM_player` instead of `player` and use `[_myunit] call AGM_Core_fnc_isPlayer` instead of `isPlayer _myunit`.  
 On some initilization eventhandlers like Init and Respawn you might want to use `call AGM_Core_fnc_player` in case `AGM_player` isn't reset yet.
 
 ---
