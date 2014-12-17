@@ -1,4 +1,3 @@
-#Eventhandlers
 These are similar to Bohemias Eventhandler, but are added and removed via function.   
 See:  
 https://github.com/KoffeinFlummi/AGM/wiki/Functions#agm_core_fnc_addcustomeventhandler  
