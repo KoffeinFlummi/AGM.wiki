@@ -38,10 +38,10 @@ When adding the "BlueForceTracking" module to your mission it adds map markers t
 
 **Settings:**
 
-1. Interval (Number)<br>
+1. **Interval (Number)<br>**
 How often the markers should be refreshed (in seconds).<br>
 `Default value: 5`
-2. Hide AI Groups (Boolean)<br>
+2. **Hide AI Groups (Boolean)<br>**
 Hide markers for "AI only" groups.<br>
 `Default value: No`
 
@@ -55,7 +55,7 @@ If you are worried that players haven't updated AGM to the version you're using 
 
 **Settings:**
 
-1. Action (Option)<br>
+1. **Action (Option)<br>**
 What to do with people who do not have the right PBOs.<br>
 `Default value: "Warn once"`
 
@@ -66,10 +66,10 @@ The "Explosive System" module lets you tweak the settings for the new explosive 
 
 **Settings:**
 
-1. Require explosive specialists? (Boolean)<br>
+1. **Require explosive specialists? (Boolean)<br>**
 Require explosive specialists to disable explosives.<br>
 `Default value: No`
-2. Punish non-specialists? (Boolean)<br>
+2. **Punish non-specialists? (Boolean)<br>**
 Increase the time it takes to complete actions for non-specialists.<br>
 `Default value: Yes`
 
@@ -89,7 +89,7 @@ This module allows you to tweak the settings for player names tags.
 
 **Settings:**
 
-1. Player Names View Distance (Number)<br>
+1. **Player Names View Distance (Number)<br>**
 Sets the distance (in meters) at which player name tags become visible.<br>
 `Default value: 5`
 
@@ -100,34 +100,34 @@ When using the medical system AGM offers you probably want to fine tune some asp
 
 **Settings:**
 
-1. Bleeding Speed Coefficient (Number)<br>
+1. **Bleeding Speed Coefficient (Number)<br>**
 Multiplier for the rate of bleeding.<br>
 `Default value: 1`
-2. Pain Effect Coefficient (Number)<br>
+2. **Pain Effect Coefficient (Number)<br>**
 Multiplier for the intensity of the pain effect (chromatic abberation).<br>
 `Default value: 1`
-3. Max Unconscious Time (Number)<br>
+3. **Max Unconscious Time (Number)<br>**
 Maximum time (in seconds) for a unit to be unconscious before dying. -1 disables this.<br>
 `Default value: -1`
-4. Allow non-medics? (Boolean)<br>
+4. **Allow non-medics? (Boolean)<br>**
 This setting is used to allow non-medics to use epipens and bloodbags.<br>
 `Default value: No`
-5. Punish non-medics? (Boolean)<br>
+5. **Punish non-medics? (Boolean)<br>**
 Increase the time it takes to complete actions for non-medics.<br>
 `Default value: Yes`
-6. Require diagnosis? (Boolean)<br>
+6. **Require diagnosis? (Boolean)<br>**
 Require an unconscious patient to be diagnosed before allowing treatment.<br>
 `Default value: No`
-7. Prevent instant death? (Boolean)<br>
+7. **Prevent instant death? (Boolean)<br>**
 Prevent instant death and always put players in unconscious state instead.<br>
 `Default value: No`
-8. Prevent death while unconscious? (Boolean)<br>
+8. **Prevent death while unconscious? (Boolean)<br>**
 Make unconscious units invulnerable.<br>
 `Default value: No`
-9. Single Bandage (Boolean)<br>
+9. **Single Bandage (Boolean)<br>**
 Use one bandage to heal the entire body.<br>
 `Default value: No`
-10. Unconscious can chat? (Boolean)<br>
+10. **Unconscious can chat? (Boolean)<br>**
 Allow all players to use chat while unconcious? Admin can always use the chat regardless.<br>
 `Default value: No`
 
@@ -146,16 +146,16 @@ Placing the "Repair System" module makes it possible to define the time it takes
 
 **Settings:**
 
-1. Heavy Repair Time (Number)<br>
+1. **Heavy Repair Time (Number)<br>**
 Time to repair engine/turret/body/fuel components (in seconds).<br>
 `Default value: 10`
-2. Wheel Replace Time (Number)<br>
+2. **Wheel Replace Time (Number)<br>**
 Time to replace a wheel (in seconds).<br>
 `Default value: 10`
-3. Track Replace Time (Number)<br>
+3. **Track Replace Time (Number)<br>**
 Time to replace a track (in seconds).<br>
 `Default value: 10`
-4. Maximum Repaired Damage (Number)<br>
+4. **Maximum Repaired Damage (Number)<br>**
 Limits the amount of damage that can be repaired. 0 = Repair all damage, 1 = Cannot repair any damage.<br>
 `Default value: 0`
 
@@ -166,7 +166,7 @@ The "Respawn System" module enables players to respawn with the gear they had be
 
 **Settings:**
 
-1. Save Gear? (Boolean)<br>
+1. **Save Gear? (Boolean)<br>**
 Respawn with the gear a player had just before his death.<br>
 `Default value: No`
 
@@ -177,22 +177,22 @@ The SwitchUnits System enables players to control certain AI units on the map.
 
 **Settings:**
 
-1. Switch To West? (Boolean)<br>
+1. **Switch To West? (Boolean)<br>**
 Allow switching to west units?<br>
 `Default value: No`
-2. Switch To East? (Boolean)<br>
+2. **Switch To East? (Boolean)<br>**
 Allow switching to east units?<br>
 `Default value: No`
-3. Switch To Independent? (Boolean)<br>
+3. **Switch To Independent? (Boolean)<br>**
 Allow switching to independent units?<br>
 `Default value: No`
-4. Switch To Civilian? (Boolean)<br>
+4. **Switch To Civilian? (Boolean)<br>**
 Allow switching to civilian units?<br>
 `Default value: No`
-5. Enable Safe Zone? (Boolean)<br>
+5. **Enable Safe Zone? (Boolean)<br>**
 Enable a safe zone around enemy units? Players can't switch to units inside of the safe zone.<br>
 `Default value: Yes`
-5. Safe Zone Radius (Number)<br>
+6. **Safe Zone Radius (Number)<br>**
 The safe zone around players from a different team (in meters)<br>
 `Default value: 200`
 
