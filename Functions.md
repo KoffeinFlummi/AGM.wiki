@@ -136,7 +136,7 @@ Return value:
  * ID of the event script (used to remove it later).
 
 Example: 
- * tbd
+ * `My_wakeUp_EHID = [soldier1, "wokeUp", {hint format ["%1 just woke up from unconsciousness, name (_this select 0)]}] call AGM_Core_fnc_addCustomEventHandler;`
 
 ---
 
@@ -175,7 +175,7 @@ Return value:
  * None.
 
 Example:
- * tbd
+ * [soldier1, "", My_wakeUp_EHID] call AGM_Core_fnc_removeCustomEventHandler
 
 ---
 
