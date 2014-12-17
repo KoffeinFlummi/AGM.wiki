@@ -112,6 +112,13 @@ AGM_Bloodbag
 AGM_SpareBarrel
 ```
 
+## Parachute
+```
+// added in 0.95
+AGM_Altimeter
+AGM_NonSteerableParachute
+```
+
 ## Vector
 ```
 // added in 0.93
