@@ -109,6 +109,7 @@ AGM_Bloodbag
 ## NightVision
 
 ```sqf
+// added in 0.95
 AGM_NVG_Gen1
 AGM_NVG_Gen2
 AGM_NVG_Gen4
