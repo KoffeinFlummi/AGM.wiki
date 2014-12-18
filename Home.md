@@ -291,6 +291,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 
 - __Image quality and FOV__  
   Adds different night vision devices with varying image quality and field of view.
+  New Classnames for Generations 1,2,4 NVGs (default ArmA3 NVGs represents Generation 3) and a wide view NVG.
 - __Blending effects__  
   Adds a blending effect depending on ammunition type when firing while using a night vision device. Especially tracer rounds are bright, but you can use the IR-dim tracers from AGM_Ballistics to reduce tis effect.
 - __Brightness adjustment__  
