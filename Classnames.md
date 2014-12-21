@@ -2,6 +2,11 @@ Classnames for all items, magazines, boxes etc. AGM adds.
 
 # List
 
+## Attach
+```sqf
+AGM_IR_Strobe_Item
+```
+
 ## Ballistics
 
 ```sqf
@@ -31,6 +36,12 @@ AGM_muzzle_mzls_smg_01
 AGM_muzzle_mzls_smg_02
 ```
 
+## Captives
+
+```sqf
+// added in 0.93
+AGM_CableTie
+```
 ## Core
 
 ```sqf
@@ -45,6 +56,7 @@ AGM_DefusalKit
 
 // added in 0.94
 AGM_M26_Clacker
+AGM_DeadManSwitch
 ```
 
 ## Grenades
@@ -65,12 +77,7 @@ AGM_M84
 AGM_EarBuds
 ```
 
-## Interaction
 
-```sqf
-// added in 0.93
-AGM_CableTie
-```
 ## Logistics
 
 ```sqf
