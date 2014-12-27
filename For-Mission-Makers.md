@@ -21,7 +21,7 @@ AGM has a lot to offer for mission makers.
   3. [Defining a unit as a pilot](#23-defining-a-unit-as-a-pilot)
   4. [Allowing objects to be draggable](#24-allowing-objects-to-be-draggable)
   5. [Adding custom options to interaction menus](#25-adding-custom-options-to-interaction-menus)
-  6. [Replacing the setCaptive command](#26-replacing-the-setCaptive-command)
+  6. [Replacing the setCaptive command](#26-replacing-the-setcaptive-command)
   7. [Allowing AI units to fall unconcious](#27-allowing-ai-units-to-fall-unconcious)
   8. [Adding Logistic items to vehicles](#28-adding-logistic-items-to-vehicles)
   9. [Handcuffing units](#29-handcuffing-units)
