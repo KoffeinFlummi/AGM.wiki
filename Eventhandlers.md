@@ -15,7 +15,7 @@ Execution: Any time the player opens the AGM Interaction Menu.
 ____
 
 ####Name: "killedByFriendly" ![https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![https://community.bistudio.com/wikidata/images/5/52/effects_local.gif](https://community.bistudio.com/wikidata/images/5/52/effects_local.gif)
-Assigned to: unit
+Assigned to: unit  
 Execution: Any time the unit is killed by a unit on the same side.   Requires friendly fire messages module to be placed and enabled.  
 #####Arguments:  
 0: unit the eventhandler is assigned to.  
