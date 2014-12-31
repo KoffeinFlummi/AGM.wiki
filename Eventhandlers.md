@@ -32,7 +32,7 @@ Execution: Any time the players controlled avatar changes. E.g:   After team swi
 
 ____
 
-####Name: "knockedOut" ![https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![https://community.bistudio.com/wikidata/images/5/52/effects_local.gif](https://community.bistudio.com/wikidata/images/5/52/effects_local.gif)
+####Name: "AGM_knockedOut" ![https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![https://community.bistudio.com/wikidata/images/5/52/effects_local.gif](https://community.bistudio.com/wikidata/images/5/52/effects_local.gif)
 Assigned to: unit  
 Execution: Any time the players falls unconscious.  
 #####Arguments:  
@@ -40,7 +40,7 @@ Execution: Any time the players falls unconscious.
 
 ____
 
-####Name: "wokeUp" ![https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![https://community.bistudio.com/wikidata/images/5/52/effects_local.gif](https://community.bistudio.com/wikidata/images/5/52/effects_local.gif)
+####Name: "AGM_wokeUp" ![https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![https://community.bistudio.com/wikidata/images/5/52/effects_local.gif](https://community.bistudio.com/wikidata/images/5/52/effects_local.gif)
 Assigned to: unit  
 Execution: Any time the players wakes up from unconsciousness.  
 #####Arguments:  
@@ -48,7 +48,7 @@ Execution: Any time the players wakes up from unconsciousness.
 
 ____
 
-####Name: "preventedDeath" ![https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![https://community.bistudio.com/wikidata/images/5/52/effects_local.gif](https://community.bistudio.com/wikidata/images/5/52/effects_local.gif)
+####Name: "AGM_preventedDeath" ![https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![https://community.bistudio.com/wikidata/images/5/52/effects_local.gif](https://community.bistudio.com/wikidata/images/5/52/effects_local.gif)
 Assigned to: unit  
 Execution: Any time the player is prevented from dying from a wound   by the medical module prevent death settings.  
 #####Arguments:  
