@@ -390,11 +390,61 @@ AGM adds a realistic depiction of the Vector 21 rangefinder to the game. Unlike 
 
 The Vector is controlled with 2 keys: the azimuth key and the range key; <kbd>Tab</kbd> and <kbd>R</kbd> by default. First you bring it up like every other binocular in the game and then, while looking through it you can access all the different functions.
 
-To show the range to a target, hold down <kbd>R</kbd> until a red circle appears, then release it.
+The Vector 21 rangefinder has the following usage modes:
+  1. Slope distance
+  2. Azimuth
+  3. Slope distance & Azimuth
+  4. Horizontal distance and height difference
+  5. Azimuth & Inclination
+  6. Distance between two points
+  7. Horizontal & vertical distance between two points
+  8. Horizontal distance & azimuth between two points
+  9. Fall of shot
 
-To show the azimuth to a target, simply hold down <kbd>Tab</kbd>.
+#### 1. Slope distance
+![1distance](https://cloud.githubusercontent.com/assets/1235520/5592161/95b75166-91ba-11e4-84ff-64bee31a7ce1.png)
 
-If you want to use the more advanced functions of the vector, you can refer to the real-life manual [here](https://github.com/KoffeinFlummi/AGM/blob/master/.devfiles/Vector_USMC.pdf?raw=true).
+Press and hold the "Distance" key until the red pointing circle appears. Sight the circle on the object and release the key.
+
+#### 2. Azimuth
+![2azimuth](https://cloud.githubusercontent.com/assets/1235520/5592163/e94171fe-91ba-11e4-9f07-fc7adcf6bdbc.png)
+
+Press and hold the "Azimuth" key until the red pointing circle appears. Sight the circle on the object and release the key.
+
+#### 3. Slope distance & Azimuth
+![3](https://cloud.githubusercontent.com/assets/1235520/5592171/5c029646-91bb-11e4-8ae9-f1914680215e.png)
+
+Press and hold both the "Distance" and "Azimuth" key until the red pointing circle appears. Sight the circle on the object and release both keys.
+
+#### 4. Horizontal distance and height difference
+![4](https://cloud.githubusercontent.com/assets/1235520/5592165/0f3f8418-91bb-11e4-846c-d773c2295464.png)
+
+Tap the "Distance" key once then press and hold it until the red pointing circle appears. Sight the circle on the object and release the key.
+
+#### 5. Azimuth & Inclination
+![5](https://cloud.githubusercontent.com/assets/1235520/5592173/e76206f4-91bb-11e4-9d1b-ca20cc7d4a53.png)
+
+Tap the "Azimuth" key once then press and hold it until the red pointing circle appears. Sight the circle on the object and release the key.
+
+#### 6. Distance between two points
+![6](https://cloud.githubusercontent.com/assets/1235520/5592176/1be37f70-91bc-11e4-89b2-7661724a60eb.png)
+
+Press and hold the "Distance" key until the red pointing circle appears. Sight the circle on the first object and tap the "Azimuth" key while further holding the "Distance" key. The first measurement is confirmed ("1-P" = first point). Sight the second object and release the "Distance" key.
+
+#### 7. Horizontal & vertical distance between two points
+![7](https://cloud.githubusercontent.com/assets/1235520/5592180/b8a10e90-91bc-11e4-8b20-ea729f10b315.png)
+
+Tap the "Distance" key once then press and hold it until the red pointing circle appears. Sight the circle on the object and tap the "Azimuth" key once. The first measurement is confirmed ("1-P" = first point). Sight the second object and release the "Distance" key.
+
+#### 8. Horizontal distance & azimuth between two points
+![8](https://cloud.githubusercontent.com/assets/1235520/5592192/81322b78-91bd-11e4-9e35-d3df7f9df311.png)
+
+Press and hold the "Azimuth" key until the red pointing circle appears. Sight the circle on the first object and tap the "Distance" key while further holding the "Azimuth" key. The first measurement is confirmed ("1-P" = first point). Sight the second object and release the "Azimuth" key.
+
+#### 9. Fall of shot
+![9](https://cloud.githubusercontent.com/assets/1235520/5592195/a2b3c69e-91bd-11e4-94c1-981beec9be54.png)
+
+Tap the "Azimuth" key once then press and hold it until the red pointing circle appears. Sight the circle on the object and tap the "Distance" key while further holding the "Azimuth" key. The first measurement is confirmed ("1-P" = first point). Sight the Fall of shot and release the "Azimuth" key. The left digits display the left (`L`)/right (`r`) correction value in meter and the right digits display the longer (`A` = add)/shorter (`d` = drop) correction value in meter. If the "Distance" key is tapped the height correction values will be displayed (`UP` and `dn`).
 
 
 ### Wind
