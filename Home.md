@@ -420,6 +420,16 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 
 - Adds the Vector IV rangefinder, including all real-life usage modes (distance between two points, angle between two points etc.)
 
+The Vector IV rangefinder has the following usage modes:
+1) Range
+2) Azimuth
+3) Range & Azimuth
+4) Horizontal Range and height difference
+5) Azimuth & Inclination
+6) Distance between two points
+7) Horizontal & vertical distance between two points
+8) Horizontal distance & azimuth
+9) Fall of shot
 
 ### AGM_VehicleLock  
 *Requires: AGM_Core, AGM_Interaction*
