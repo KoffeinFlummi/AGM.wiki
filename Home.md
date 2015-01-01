@@ -421,10 +421,10 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 - Adds the Vector IV rangefinder, including all real-life usage modes (distance between two points, angle between two points etc.)
 
 The Vector IV rangefinder has the following usage modes:
-1) Range
+1) Slope distance
 2) Azimuth
-3) Range & Azimuth
-4) Horizontal Range and height difference
+3) Slope distance & Azimuth
+4) Horizontal distance and height difference
 5) Azimuth & Inclination
 6) Distance between two points
 7) Horizontal & vertical distance between two points
