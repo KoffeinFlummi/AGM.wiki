@@ -194,7 +194,7 @@ Respawn with the gear a player had just before his death.<br>
 ### 1.11 SwitchUnits System
 *Part of: AGM_SwitchUnits*
 
-The SwitchUnits System enables players to control certain AI units on the map. 
+The [SwitchUnits System](#32-agm-switchunits) enables players to control certain AI units on the map. 
 
 **Settings:**
 
