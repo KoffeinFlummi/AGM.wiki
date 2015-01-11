@@ -209,7 +209,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 - __Incremental door opening__
   Introduces a hotkey for door opening and incremental door opening. (Hold Strg + Space and scroll mousewheel)
 
-####Please note: "Strg" maps directly to the "Ctrl" key on English keyboard layouts.#
+*Please note: "Strg" maps directly to the "Ctrl" key on English keyboard layouts.*
 
 ### AGM_Inventory  
 *Requires: AGM_Core*
