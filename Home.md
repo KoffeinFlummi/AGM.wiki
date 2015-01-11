@@ -350,7 +350,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 - __Advanced cam shake__  
   Introducing camshake when firing on foot or as vehicle gunner depending on stance and weapon type.
 - __Burst dispersion__  
-  Firing in longer burst (> 3 rounds per burst) slightly reduces the accuracy. Firing machine guns in bursts is now usefull.
+  Firing in longer burst (> 3 rounds per burst) slightly reduces the accuracy. Firing machine guns in bursts is now useful.
 
 
 ### AGM_Reload  
