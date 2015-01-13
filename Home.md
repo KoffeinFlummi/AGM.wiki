@@ -175,7 +175,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 *Requires: AGM_Core*
 
 - __Throw modes__  
-  Provides different modes for throwing grenades (high throw, precission throw and drop mode).
+  Provides different modes for throwing grenades (high throw, precision throw and drop mode).
 - __Hand flares__  
   Adds throwable hand flares in the colors white, red, green and yellow. Additionally buffs existing flares.
 - __M84 stun grenade__  
@@ -189,7 +189,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 ### AGM_Hearing  
 *Requires: AGM_Core, AGM_Interaction*
 
-- __Hearing damage simultaion__  
+- __Hearing damage simulation__  
   Introduces hearing damage caused by nearby explosions and large-caliber weapons.
 - __Earplugs__  
   Adds ear plugs to mitigate that effect. Soldiers with high caliber weapons or missile launchers will be equipped with those, but remember to put them in.
@@ -312,7 +312,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 - __Weapon Jamming__  
   Adds a propability to jam a weapon when firing. Jams can be cleared by reloading or by using the clear jam-key. (shift + R key)
 - __Temperature simulation__  
-  Introduces weapon temperature simulation depending on weapon and bullet mass. Hot weapons are more prone to jamming. Depending on weapon type the accuracy and in extrem cases the muzzle velocity might be reduced on high temperatues. Adds smoke puff and heat refraction effects to indicate this.
+  Introduces weapon temperature simulation depending on weapon and bullet mass. Hot weapons are more prone to jamming. Depending on weapon type the accuracy and in extreme cases the muzzle velocity might be reduced on high temperatues. Adds smoke puff and heat refraction effects to indicate this.
 - __Spare barrels__  
   Adds the ability to changes barrels on machine guns to compensate for those effects.
 
@@ -395,7 +395,7 @@ The maximum engagement ranges are increased: AI will fire in bursts with variabl
 *Requires: AGM_Core*  
 
 - __Magazine Names__  
-  Unifies the name formating of magazines similar to Arma 2 standards.
+  Unifies the name formatting of magazines similar to Arma 2 standards.
 - __No tracers in non-tracer mags__  
   Assault rifles no longer have tracer rounds in their non-tracer magazines. This doesn't effect the additional tracers in the last rounds of machine gun magazines.
 - __Real magazine round counts__  
