@@ -330,7 +330,7 @@ These task can be automated by using CBA InitPost EH. E.g., on `description.ext`
 class Extended_InitPost_EventHandlers {
   class CAManBase {
     class NoUnconsciousOnEast {
-      init = "if (((side group (_this select 0)) == east) then {(_this select 0) setVariable ["AGM_AllowUnconscious", false]};";
+      init = "if (((side group (_this select 0)) == east) then {(_this select 0) setVariable ['AGM_AllowUnconscious', false]};";
     };
   };
 };
