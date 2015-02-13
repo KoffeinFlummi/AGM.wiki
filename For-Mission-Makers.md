@@ -312,13 +312,31 @@ Check this for more information: https://github.com/KoffeinFlummi/AGM/issues/542
 
 ### 2.7 Allowing AI units to fall unconcious
 
-Normally unconciousness is only simulated on AGM for players, so AI units die instantly when knocked out. However, it is possible to enable unconciousness for certain AI units setting the following variable on init field:
+Unconciousness is usually always simulated on AGM for players; AI has a default 50/50% chance of falling unconscious/dying when knocked out. However, it is possible to enable 100% unconciousness chance for certain AI units setting the following variable on init field:
 
 ```sqf
 this setVariable ["AGM_AllowUnconscious", true];
 ```
 
-This is useful for AI teammates in SP and VIPs in Coop MP missions.
+This is useful for AI teammates in SP and VIPs in Coop MP missions. You can also force them to always die by setting:
+
+```sqf
+this setVariable ["AGM_AllowUnconscious", false];
+```
+
+These task can be automated by using CBA InitPost EH. E.g., on `description.ext`:
+
+```sqf
+class Extended_InitPost_EventHandlers {
+  class CAManBase {
+    class NoUnconsciousOnEast {
+      init = "if (((side group (_this select 0)) == east) then {(_this select 0) setVariable ["AGM_AllowUnconscious", false]};";
+    };
+  };
+};
+```
+
+which would prevent any soldier from the east side from going unconscious
 
 ### 2.8 Adding Logistic items to vehicles
 
